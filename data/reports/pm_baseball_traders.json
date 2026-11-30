@@ -1,37 +1,37 @@
 {
- "measured_at": "2026-11-29T14:30:56+00:00",
+ "measured_at": "2026-11-30T16:40:38+00:00",
  "sport": "baseball",
  "window_days": 60,
  "tours": null,
- "markets": 111,
- "matches": 111,
- "wallets": 11530,
- "ranked_wallets": 23,
+ "markets": 102,
+ "matches": 102,
+ "wallets": 8186,
+ "ranked_wallets": 18,
  "significant_wallets": 0,
  "candidate_wallets": 0,
- "maker_baseline": 0.00018,
- "maker_baseline_match_median": 0.00215,
+ "maker_baseline": 0.0,
+ "maker_baseline_match_median": 0.00264,
  "elite_wallets": 0,
  "markets_trimmed_to_bigger_trades": 0,
  "market_structure": {
-  "stake_usd": 45510439,
-  "in_play_share": 0.637,
-  "top20_share": 0.476,
-  "top20_pre_match_share": 0.577
+  "stake_usd": 38738510,
+  "in_play_share": 0.631,
+  "top20_share": 0.488,
+  "top20_pre_match_share": 0.584
  },
  "skill_persistence": {
-  "wallets": 84,
-  "corr": 0.551,
-  "rank_corr": 0.654,
-  "top_decile_next": 0.007,
-  "bottom_decile_next": -0.0269,
-  "all_next": -0.0084
+  "wallets": 72,
+  "corr": 0.516,
+  "rank_corr": 0.621,
+  "top_decile_next": 0.0008,
+  "bottom_decile_next": -0.0183,
+  "all_next": -0.0087
  },
  "polymarket_closing_calibration": {
-  "n": 111,
-  "brier": 0.2324,
-  "log_loss": 0.6546,
-  "favourite_won": 0.631,
+  "n": 102,
+  "brier": 0.2342,
+  "log_loss": 0.6581,
+  "favourite_won": 0.627,
   "bins": [
    {
     "range": "(-0.001, 0.2]",
@@ -41,21 +41,21 @@
    },
    {
     "range": "(0.2, 0.35]",
-    "n": 12,
+    "n": 10,
     "price": 0.315,
-    "won": 0.25
+    "won": 0.3
    },
    {
     "range": "(0.35, 0.5]",
-    "n": 60,
-    "price": 0.441,
-    "won": 0.417
+    "n": 55,
+    "price": 0.442,
+    "won": 0.418
    },
    {
     "range": "(0.5, 0.65]",
-    "n": 31,
-    "price": 0.574,
-    "won": 0.548
+    "n": 29,
+    "price": 0.575,
+    "won": 0.552
    },
    {
     "range": "(0.65, 0.8]",
