@@ -386,3 +386,4 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-01T03:16:01+00:00,nba,kalshi KXNBAGAME-26NOV30NOPSAC,New Orleans,Kalshi,0.535,0.565,,0.565,1.81,2026-12-01T03:30+00:00,printed
 2026-12-01T03:57:01+00:00,nba,nba-tor-hou-2026-12-01,Rockets,Polymarket,0.675,0.705,Kalshi=0.6850,0.695,1.47,2026-12-02T01:30+00:00,printed
 2026-12-01T06:25:21+00:00,nba,nba-tor-hou-2026-12-01,Raptors,Kalshi,0.3,0.335,Polymarket=0.3200,0.3275,3.12,2026-12-02T01:30+00:00,printed
+2026-12-01T12:12:47+00:00,nba,nba-uta-gsw-2026-12-01,Warriors,Kalshi,0.595,0.625,Polymarket=0.6250,0.625,1.64,2026-12-02T03:00+00:00,printed
