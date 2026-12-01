@@ -3825,3 +3825,37 @@ taken_at,match_id,date,tournament,circuit,player,venue,mid,fair,fair_source,spre
 2026-11-30T13:47:26+00:00,3391205,2026-11-30,Bogotá challenger,Challenger,Nicolas Jarry,Polymarket,0.745,0.7506,Pinnacle,0.01,14103.5551
 2026-11-30T13:47:26+00:00,3391205,2026-11-30,Bogotá challenger,Challenger,Juan Pablo Ficovich,Kalshi,0.25,0.2494,Pinnacle,0.02,933.7121999999999
 2026-11-30T13:47:26+00:00,3391205,2026-11-30,Bogotá challenger,Challenger,Nicolas Jarry,Kalshi,0.745,0.7506,Pinnacle,0.01,933.7121999999999
+2026-12-01T05:50:08+00:00,3391509,2026-12-01,Angers,Tour,Samira De Stefano,Kalshi,0.785,0.7926,Betfair,0.01,685.3106
+2026-12-01T05:50:08+00:00,3391509,2026-12-01,Angers,Tour,Mina Hodzic,Kalshi,0.215,0.2074,Betfair,0.01,685.3106
+2026-12-01T05:50:08+00:00,3393261,2026-12-01,Bogotá challenger,Challenger,Luciano Emanuel Ambrogi,Polymarket,0.695,0.7092,Betfair,0.05,2733.7569
+2026-12-01T05:50:08+00:00,3393261,2026-12-01,Bogotá challenger,Challenger,Samuel Heredia,Polymarket,0.305,0.2908,Betfair,0.05,2733.7569
+2026-12-01T05:50:08+00:00,3393261,2026-12-01,Bogotá challenger,Challenger,Luciano Emanuel Ambrogi,Kalshi,0.68,0.7092,Betfair,0.02,71.4468
+2026-12-01T05:50:08+00:00,3393261,2026-12-01,Bogotá challenger,Challenger,Samuel Heredia,Kalshi,0.305,0.2908,Betfair,0.05,71.4468
+2026-12-01T05:50:08+00:00,3390313,2026-12-01,Soma Bay 2 challenger,Challenger,Petr Bar Biryukov,Kalshi,0.545,0.5342,Pinnacle,0.01,2654.9080000000004
+2026-12-01T05:50:08+00:00,3390313,2026-12-01,Soma Bay 2 challenger,Challenger,Viktor Durasovic,Kalshi,0.455,0.4658,Pinnacle,0.01,2654.9080000000004
+2026-12-01T05:50:08+00:00,3392763,2026-12-01,Chisinau 2 challenger,Challenger,Albot R.,Polymarket,0.575,0.5703,Betfair,0.01,42086.1937
+2026-12-01T05:50:08+00:00,3392763,2026-12-01,Chisinau 2 challenger,Challenger,Ilkel C.,Polymarket,0.425,0.4297,Betfair,0.01,42086.1937
+2026-12-01T05:50:08+00:00,3392763,2026-12-01,Chisinau 2 challenger,Challenger,Albot R.,Kalshi,0.575,0.5703,Betfair,0.01,4870.0977
+2026-12-01T05:50:08+00:00,3392763,2026-12-01,Chisinau 2 challenger,Challenger,Ilkel C.,Kalshi,0.425,0.4297,Betfair,0.01,4870.0977
+2026-12-01T05:50:08+00:00,3392799,2026-12-02,Soma Bay 2 challenger,Challenger,Yanaki Milev,Polymarket,0.2775,0.2701,Betfair,0.043,2895.8802
+2026-12-01T05:50:08+00:00,3392799,2026-12-02,Soma Bay 2 challenger,Challenger,Svyatoslav Gulin,Polymarket,0.7225,0.7299,Betfair,0.043,2895.8802
+2026-12-01T05:50:08+00:00,3391911,2026-12-01,Heraklion 13 ITF,ITF,Stamatova J.,Polymarket,0.25,0.2475,Pinnacle,0.02,1924.2095
+2026-12-01T05:50:08+00:00,3391911,2026-12-01,Heraklion 13 ITF,ITF,Bayerlova M.,Polymarket,0.75,0.7525,Pinnacle,0.02,1924.2095
+2026-12-01T05:50:08+00:00,3391911,2026-12-01,Heraklion 13 ITF,ITF,Stamatova J.,Kalshi,0.235,0.2475,Pinnacle,0.01,29.4996
+2026-12-01T05:50:08+00:00,3391911,2026-12-01,Heraklion 13 ITF,ITF,Bayerlova M.,Kalshi,0.755,0.7525,Pinnacle,0.01,29.4996
+2026-12-01T05:50:08+00:00,3393109,2026-12-01,Heraklion 13 ITF,ITF,Spasova B.,Polymarket,0.555,0.5581,Pinnacle,0.01,5333.8274
+2026-12-01T05:50:08+00:00,3393109,2026-12-01,Heraklion 13 ITF,ITF,Pochtovyk K.,Polymarket,0.445,0.4419,Pinnacle,0.01,5333.8274
+2026-12-01T05:50:08+00:00,3393109,2026-12-01,Heraklion 13 ITF,ITF,Spasova B.,Kalshi,0.535,0.5581,Pinnacle,0.01,359.4492
+2026-12-01T05:50:08+00:00,3393109,2026-12-01,Heraklion 13 ITF,ITF,Pochtovyk K.,Kalshi,0.455,0.4419,Pinnacle,0.01,359.4492
+2026-12-01T05:50:08+00:00,3393113,2026-12-01,Heraklion 13 ITF,ITF,Chudejova M.,Polymarket,0.61,0.6206,Pinnacle,0.02,2598.3813
+2026-12-01T05:50:08+00:00,3393113,2026-12-01,Heraklion 13 ITF,ITF,Krznaric N.,Polymarket,0.39,0.3794,Pinnacle,0.02,2598.3813
+2026-12-01T05:50:08+00:00,3393113,2026-12-01,Heraklion 13 ITF,ITF,Chudejova M.,Kalshi,0.605,0.6206,Pinnacle,0.01,192.84
+2026-12-01T05:50:08+00:00,3393113,2026-12-01,Heraklion 13 ITF,ITF,Krznaric N.,Kalshi,0.385,0.3794,Pinnacle,0.01,192.84
+2026-12-01T05:50:08+00:00,3391909,2026-12-01,Heraklion 13 ITF,ITF,Cvetkovic A.,Polymarket,0.715,0.7295,Pinnacle,0.03,2397.6608
+2026-12-01T05:50:08+00:00,3391909,2026-12-01,Heraklion 13 ITF,ITF,Argyrokastriti M.,Polymarket,0.285,0.2705,Pinnacle,0.03,2397.6608
+2026-12-01T05:50:08+00:00,3391909,2026-12-01,Heraklion 13 ITF,ITF,Cvetkovic A.,Kalshi,0.71,0.7295,Pinnacle,0.02,115.44579999999999
+2026-12-01T05:50:08+00:00,3391909,2026-12-01,Heraklion 13 ITF,ITF,Argyrokastriti M.,Kalshi,0.28,0.2705,Pinnacle,0.02,115.44579999999999
+2026-12-01T05:50:08+00:00,3391945,2026-12-01,Selva Gardena ITF,ITF,Paganetti V.,Polymarket,0.185,0.1721,Pinnacle,0.01,1863.0681
+2026-12-01T05:50:08+00:00,3391945,2026-12-01,Selva Gardena ITF,ITF,Urgesi F.,Polymarket,0.815,0.8279,Pinnacle,0.01,1863.0681
+2026-12-01T05:50:08+00:00,3391945,2026-12-01,Selva Gardena ITF,ITF,Paganetti V.,Kalshi,0.17,0.1721,Pinnacle,0.02,146.28
+2026-12-01T05:50:08+00:00,3391945,2026-12-01,Selva Gardena ITF,ITF,Urgesi F.,Kalshi,0.815,0.8279,Pinnacle,0.01,146.28

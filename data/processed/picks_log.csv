@@ -794,3 +794,7 @@ taken_at,match_id,date,tournament,player,venue,kind,source,odds,fair_prob,ev,ref
 2026-11-27T23:29:38+00:00,3389805,2026-11-28,Trnava 8 ITF,Minnen G.,Kalshi,prediction,value,1.648,0.6125,0.0092,Pinnacle
 2026-11-27T23:29:38+00:00,3389801,2026-11-28,Sharm El Sheikh 23 ITF,Popovic K.,Polymarket,prediction,value,1.608,0.6333,0.0184,Betfair
 2026-11-27T23:29:38+00:00,3389801,2026-11-28,Sharm El Sheikh 23 ITF,Popovic K.,Kalshi,prediction,value,1.648,0.6333,0.0435,Betfair
+2026-12-01T05:50:08+00:00,3392333,2026-12-01,Quito WTA,Valeriya Strakhova,Kalshi,prediction,value,1.896,0.545,0.0332,Polymarket Mid
+2026-12-01T05:50:08+00:00,3393261,2026-12-01,Bogotá challenger,Luciano Emanuel Ambrogi,Kalshi,prediction,value,1.418,0.7092,0.006,Betfair
+2026-12-01T05:50:08+00:00,3393109,2026-12-01,Heraklion 13 ITF,Spasova B.,Kalshi,prediction,value,1.794,0.5581,0.0013,Pinnacle
+2026-12-01T05:50:08+00:00,3391945,2026-12-01,Selva Gardena ITF,Urgesi F.,Polymarket,prediction,value,1.209,0.8279,0.0007,Pinnacle
