@@ -807,3 +807,17 @@ taken_at,match_id,date,tournament,player,venue,kind,source,odds,fair_prob,ev,ref
 2026-12-02T06:58:48+00:00,3393967,2026-12-02,Quito WTA,Carolina Alves,Kalshi,prediction,value,5.254,0.205,0.0771,Polymarket Mid
 2026-12-02T06:58:48+00:00,3393809,2026-12-02,Heraklion 13 ITF,Gjorcheska L.,Polymarket,prediction,value,1.268,0.7921,0.0045,Betfair
 2026-12-02T06:58:48+00:00,3393091,2026-12-02,Boca Raton 5 ITF,Hossam Salah J.,Kalshi,prediction,value,1.233,0.814,0.0035,Betfair
+2026-12-03T11:40:39+00:00,3394889,2026-12-03,Boca Raton 5 ITF,Shcherbinina A.,1xBet,book,value,1.33,0.7687,0.0224,Betfair
+2026-12-03T11:40:39+00:00,3394889,2026-12-03,Boca Raton 5 ITF,Shcherbinina A.,Betway,book,value,1.36,0.7687,0.0455,Betfair
+2026-12-03T11:40:39+00:00,3394889,2026-12-03,Boca Raton 5 ITF,Shcherbinina A.,Interwetten,book,value,1.33,0.7687,0.0224,Betfair
+2026-12-03T11:40:39+00:00,3394889,2026-12-03,Boca Raton 5 ITF,Shcherbinina A.,William Hill,book,value,1.33,0.7687,0.0224,Betfair
+2026-12-03T11:40:39+00:00,3394889,2026-12-03,Boca Raton 5 ITF,Shcherbinina A.,Polymarket,prediction,value,1.37,0.7687,0.0529,Betfair
+2026-12-03T11:40:39+00:00,3394889,2026-12-03,Boca Raton 5 ITF,Shcherbinina A.,Kalshi,prediction,value,1.38,0.7687,0.0612,Betfair
+2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,1xBet,book,value,1.51,0.7073,0.068,Betfair
+2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,Interwetten,book,value,1.5,0.7073,0.0609,Betfair
+2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,Unibet,book,value,1.53,0.7073,0.0821,Betfair
+2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,William Hill,book,value,1.5,0.7073,0.0609,Betfair
+2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,bet-at-home,book,value,1.5,0.7073,0.0609,Betfair
+2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,bwin,book,value,1.5,0.7073,0.0609,Betfair
+2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,Polymarket,prediction,value,1.535,0.7073,0.0856,Betfair
+2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,Kalshi,prediction,value,1.502,0.7073,0.0621,Betfair
