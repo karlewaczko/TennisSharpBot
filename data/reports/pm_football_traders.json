@@ -1,37 +1,37 @@
 {
- "measured_at": "2026-12-03T04:47:57+00:00",
+ "measured_at": "2026-12-04T06:08:06+00:00",
  "sport": "football",
  "window_days": 30,
  "tours": null,
- "markets": 377,
- "matches": 377,
- "wallets": 16980,
- "ranked_wallets": 107,
+ "markets": 376,
+ "matches": 376,
+ "wallets": 17250,
+ "ranked_wallets": 106,
  "significant_wallets": 0,
  "candidate_wallets": 0,
  "maker_baseline": 0.0,
- "maker_baseline_match_median": 0.00029,
+ "maker_baseline_match_median": 0.00022,
  "elite_wallets": 0,
  "markets_trimmed_to_bigger_trades": 0,
  "market_structure": {
-  "stake_usd": 237791373,
-  "in_play_share": 0.671,
-  "top20_share": 0.534,
-  "top20_pre_match_share": 0.613
+  "stake_usd": 239745346,
+  "in_play_share": 0.666,
+  "top20_share": 0.531,
+  "top20_pre_match_share": 0.616
  },
  "skill_persistence": {
-  "wallets": 232,
-  "corr": 0.637,
-  "rank_corr": 0.589,
-  "top_decile_next": 0.005,
-  "bottom_decile_next": -0.0116,
+  "wallets": 233,
+  "corr": 0.545,
+  "rank_corr": 0.508,
+  "top_decile_next": 0.0038,
+  "bottom_decile_next": -0.0069,
   "all_next": -0.0053
  },
  "polymarket_closing_calibration": {
-  "n": 375,
-  "brier": 0.1873,
-  "log_loss": 0.556,
-  "favourite_won": 0.712,
+  "n": 374,
+  "brier": 0.1872,
+  "log_loss": 0.5558,
+  "favourite_won": 0.711,
   "bins": [
    {
     "range": "(-0.001, 0.2]",
@@ -41,15 +41,15 @@
    },
    {
     "range": "(0.2, 0.35]",
-    "n": 65,
+    "n": 64,
     "price": 0.282,
-    "won": 0.231
+    "won": 0.219
    },
    {
     "range": "(0.35, 0.5]",
-    "n": 74,
-    "price": 0.42,
-    "won": 0.473
+    "n": 75,
+    "price": 0.421,
+    "won": 0.48
    },
    {
     "range": "(0.5, 0.65]",
@@ -65,8 +65,8 @@
    },
    {
     "range": "(0.8, 1.0]",
-    "n": 28,
-    "price": 0.875,
+    "n": 27,
+    "price": 0.877,
     "won": 1.0
    }
   ]
