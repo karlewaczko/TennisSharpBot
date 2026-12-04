@@ -821,3 +821,4 @@ taken_at,match_id,date,tournament,player,venue,kind,source,odds,fair_prob,ev,ref
 2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,bwin,book,value,1.5,0.7073,0.0609,Betfair
 2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,Polymarket,prediction,value,1.535,0.7073,0.0856,Betfair
 2026-12-03T11:40:39+00:00,3395003,2026-12-03,Boca Raton 5 ITF,Chang H.,Kalshi,prediction,value,1.502,0.7073,0.0621,Betfair
+2026-12-04T08:45:57+00:00,3395563,2026-12-04,Angers,Burel C.,Polymarket,prediction,value,2.488,0.4031,0.003,Pinnacle
