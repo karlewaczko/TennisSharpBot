@@ -826,3 +826,7 @@ taken_at,match_id,date,tournament,player,venue,kind,source,odds,fair_prob,ev,ref
 2026-12-05T02:56:41+00:00,3396115,2026-12-05,Punta Cana ITF,Zantedeschi A.,bet-at-home,book,value,2.5,0.4034,0.0086,Betfair
 2026-12-05T02:56:41+00:00,3396115,2026-12-05,Punta Cana ITF,Zantedeschi A.,Polymarket,prediction,value,2.692,0.4034,0.0859,Betfair
 2026-12-05T02:56:41+00:00,3396115,2026-12-05,Punta Cana ITF,Zantedeschi A.,Kalshi,prediction,value,2.659,0.4034,0.0726,Betfair
+2026-12-05T12:01:45+00:00,3396045,2026-12-05,Quito WTA,Darja Semenistaja,Polymarket,prediction,value,1.37,0.7314,0.0019,Pinnacle
+2026-12-05T12:01:45+00:00,3396147,2026-12-05,Angers,Clara Burel,Kalshi,prediction,value,1.399,0.715,0.0004,Polymarket Mid
+2026-12-05T12:01:45+00:00,3396115,2026-12-05,Punta Cana ITF,Zantedeschi A.,Kalshi,prediction,value,3.178,0.3177,0.0095,Betfair
+2026-12-05T12:01:45+00:00,3396041,2026-12-05,Boca Raton 5 ITF,Chang H.,Polymarket,prediction,value,1.558,0.6497,0.0125,Betfair
