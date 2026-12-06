@@ -830,3 +830,14 @@ taken_at,match_id,date,tournament,player,venue,kind,source,odds,fair_prob,ev,ref
 2026-12-05T12:01:45+00:00,3396147,2026-12-05,Angers,Clara Burel,Kalshi,prediction,value,1.399,0.715,0.0004,Polymarket Mid
 2026-12-05T12:01:45+00:00,3396115,2026-12-05,Punta Cana ITF,Zantedeschi A.,Kalshi,prediction,value,3.178,0.3177,0.0095,Betfair
 2026-12-05T12:01:45+00:00,3396041,2026-12-05,Boca Raton 5 ITF,Chang H.,Polymarket,prediction,value,1.558,0.6497,0.0125,Betfair
+2026-12-06T12:00:09+00:00,3396380,2026-12-08,Nonthaburi 3 challenger,Kasidit Samrej,1xBet,book,value,1.61,0.6531,0.0515,Betfair
+2026-12-06T12:00:09+00:00,3396380,2026-12-08,Nonthaburi 3 challenger,Kasidit Samrej,bet-at-home,book,value,1.6,0.6531,0.045,Betfair
+2026-12-06T12:00:09+00:00,3396388,2026-12-08,Nonthaburi 3 challenger,Florent Bax,BetVictor,book,value,2.63,0.4137,0.088,Betfair
+2026-12-06T12:00:09+00:00,3396388,2026-12-08,Nonthaburi 3 challenger,Florent Bax,Betsson,book,value,2.65,0.4137,0.0962,Betfair
+2026-12-06T12:00:09+00:00,3396388,2026-12-08,Nonthaburi 3 challenger,Florent Bax,Coral,book,value,2.6,0.4137,0.0755,Betfair
+2026-12-06T12:00:09+00:00,3396388,2026-12-08,Nonthaburi 3 challenger,Florent Bax,Interwetten,book,value,2.65,0.4137,0.0962,Betfair
+2026-12-06T12:00:09+00:00,3396388,2026-12-08,Nonthaburi 3 challenger,Florent Bax,Ladbrokes,book,value,2.6,0.4137,0.0755,Betfair
+2026-12-06T12:00:09+00:00,3396388,2026-12-08,Nonthaburi 3 challenger,Florent Bax,bet-at-home,book,value,2.65,0.4137,0.0962,Betfair
+2026-12-06T12:00:09+00:00,3396388,2026-12-08,Nonthaburi 3 challenger,Florent Bax,bwin,book,value,2.6,0.4137,0.0755,Betfair
+2026-12-06T12:00:09+00:00,3396654,2026-12-08,Copenhagen challenger,Daniel Rincon,Betsson,book,value,1.37,0.7343,0.006,Betfair
+2026-12-06T12:00:09+00:00,3396654,2026-12-08,Copenhagen challenger,Daniel Rincon,Interwetten,book,value,1.37,0.7343,0.006,Betfair
