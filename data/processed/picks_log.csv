@@ -841,3 +841,4 @@ taken_at,match_id,date,tournament,player,venue,kind,source,odds,fair_prob,ev,ref
 2026-12-06T12:00:09+00:00,3396388,2026-12-08,Nonthaburi 3 challenger,Florent Bax,bwin,book,value,2.6,0.4137,0.0755,Betfair
 2026-12-06T12:00:09+00:00,3396654,2026-12-08,Copenhagen challenger,Daniel Rincon,Betsson,book,value,1.37,0.7343,0.006,Betfair
 2026-12-06T12:00:09+00:00,3396654,2026-12-08,Copenhagen challenger,Daniel Rincon,Interwetten,book,value,1.37,0.7343,0.006,Betfair
+2026-12-06T22:25:27+00:00,3396862,2026-12-08,Rio de Janeiro challenger,Oriol Roca Batalla,Polymarket,prediction,value,1.181,0.8481,0.0016,Betfair
