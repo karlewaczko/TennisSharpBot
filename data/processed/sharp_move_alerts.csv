@@ -443,3 +443,7 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-05T09:50:32+00:00,nba,kalshi KXNBAGAME-26DEC05BOSDET,Boston,Kalshi,0.625,0.655,,0.655,1.56,2026-12-06T01:00+00:00,printed
 2026-12-05T15:48:51+00:00,nba,nba-mem-por-2026-12-05,Trail Blazers,Polymarket,0.615,0.645,Kalshi=0.6350,0.64,1.6,2026-12-06T03:00+00:00,printed
 2026-12-05T21:09:13+00:00,nba,nba-mem-por-2026-12-05,Grizzlies,Polymarket,0.365,0.395,Kalshi=0.3850,0.39,2.62,2026-12-06T03:00+00:00,printed
+2026-12-06T00:31:34+00:00,nba,kalshi KXNBAGAME-26DEC05BOSDET,Detroit,Kalshi,0.345,0.375,,0.375,2.72,2026-12-06T01:00+00:00,printed
+2026-12-06T00:45:54+00:00,nba,kalshi KXNBAGAME-26DEC05BOSDET,Boston,Kalshi,0.645,0.675,,0.675,1.52,2026-12-06T01:00+00:00,printed
+2026-12-06T03:14:34+00:00,nba,kalshi KXNBAGAME-26DEC05MEMPOR,Memphis,Kalshi,0.405,0.435,,0.435,2.35,2026-12-06T03:30+00:00,printed
+2026-12-06T03:17:14+00:00,nba,kalshi KXNBAGAME-26DEC05MEMPOR,Portland,Kalshi,0.595,0.625,,0.625,1.64,2026-12-06T03:30+00:00,printed
