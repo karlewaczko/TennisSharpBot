@@ -1,76 +1,76 @@
 {
- "measured_at": "2026-12-05T13:42:52+00:00",
+ "measured_at": "2026-12-06T13:49:41+00:00",
  "sport": "tennis",
  "window_days": 30,
  "tours": [
   "atp",
   "wta"
  ],
- "markets": 1558,
- "matches": 1558,
- "wallets": 19112,
- "ranked_wallets": 141,
+ "markets": 1551,
+ "matches": 1551,
+ "wallets": 18855,
+ "ranked_wallets": 128,
  "significant_wallets": 1,
- "candidate_wallets": 1,
- "maker_baseline": 0.00408,
- "maker_baseline_match_median": 0.00408,
+ "candidate_wallets": 2,
+ "maker_baseline": 0.00411,
+ "maker_baseline_match_median": 0.00411,
  "elite_wallets": 1,
  "markets_trimmed_to_bigger_trades": 0,
  "market_structure": {
-  "stake_usd": 281305128,
-  "in_play_share": 0.92,
-  "top20_share": 0.428,
-  "top20_pre_match_share": 0.323
+  "stake_usd": 275563490,
+  "in_play_share": 0.922,
+  "top20_share": 0.43,
+  "top20_pre_match_share": 0.327
  },
  "skill_persistence": {
-  "wallets": 368,
-  "corr": 0.41,
-  "rank_corr": 0.496,
-  "top_decile_next": 0.0056,
-  "bottom_decile_next": -0.0122,
-  "all_next": -0.0045
+  "wallets": 359,
+  "corr": 0.387,
+  "rank_corr": 0.485,
+  "top_decile_next": 0.0093,
+  "bottom_decile_next": -0.0084,
+  "all_next": -0.0037
  },
  "polymarket_closing_calibration": {
-  "n": 1551,
-  "brier": 0.1842,
-  "log_loss": 0.5427,
-  "favourite_won": 0.713,
+  "n": 1543,
+  "brier": 0.1841,
+  "log_loss": 0.5428,
+  "favourite_won": 0.715,
   "bins": [
    {
     "range": "(-0.001, 0.2]",
     "n": 181,
-    "price": 0.118,
-    "won": 0.077
+    "price": 0.117,
+    "won": 0.088
    },
    {
     "range": "(0.2, 0.35]",
-    "n": 255,
+    "n": 257,
     "price": 0.283,
-    "won": 0.259
+    "won": 0.268
    },
    {
     "range": "(0.35, 0.5]",
-    "n": 309,
-    "price": 0.429,
-    "won": 0.44
+    "n": 301,
+    "price": 0.428,
+    "won": 0.425
    },
    {
     "range": "(0.5, 0.65]",
-    "n": 287,
-    "price": 0.577,
+    "n": 282,
+    "price": 0.578,
     "won": 0.571
    },
    {
     "range": "(0.65, 0.8]",
-    "n": 290,
+    "n": 288,
     "price": 0.725,
-    "won": 0.728
+    "won": 0.733
    },
    {
     "range": "(0.8, 1.0]",
-    "n": 229,
-    "price": 0.894,
-    "won": 0.878
+    "n": 234,
+    "price": 0.896,
+    "won": 0.88
    }
   ]
  },
@@ -80,34 +80,34 @@
    "name": "mymilly",
    "wallet": "0xf393a3f0a34a0a3c082fb999d80ee7d049029f39",
    "elite": true,
-   "markets": 551,
-   "pre_markets": 551,
-   "stake": 2394.0742,
-   "pnl": 327.404,
-   "roi": 0.1368,
-   "fees": 4.2068,
-   "clv_edge_mean": 0.0173,
-   "clv_edge_t": 6.5625,
+   "markets": 552,
+   "pre_markets": 552,
+   "stake": 2421.7219,
+   "pnl": 347.9155,
+   "roi": 0.1437,
+   "fees": 4.266,
+   "clv_edge_mean": 0.0178,
+   "clv_edge_t": 6.7964,
    "significant": true,
    "candidate": false,
-   "clv_net_first": 0.0161,
-   "clv_net_second": 0.0184,
+   "clv_net_first": 0.0165,
+   "clv_net_second": 0.0191,
    "consistent": true,
-   "alltime_pnl": 1082.3239,
-   "alltime_vol": 49891.853,
-   "pi_pnl": 1074.2598,
-   "pi_win_rate": 51.099,
-   "pi_closed": 7552.0,
-   "clv_net_mean": 0.0233,
-   "clv_net_t": 8.7754,
-   "clv_mean": 0.0247,
-   "clv_t": 9.3231,
-   "win_share": 0.539,
+   "alltime_pnl": 1094.4107,
+   "alltime_vol": 50637.1787,
+   "pi_pnl": 1075.4895,
+   "pi_win_rate": 51.1322,
+   "pi_closed": 7596.0,
+   "clv_net_mean": 0.0237,
+   "clv_net_t": 8.9282,
+   "clv_mean": 0.0251,
+   "clv_t": 9.4749,
+   "win_share": 0.5435,
    "live_share": 0.0,
-   "taker_share": 0.0859,
-   "maker_share": 0.9141,
+   "taker_share": 0.0855,
+   "maker_share": 0.9145,
    "two_sided_share": 0.0272,
-   "directional": 0.9811
+   "directional": 0.9812
   }
  ],
  "gap_to_sharp": {
@@ -121,15 +121,15 @@
    "median_spread_c": 1.0
   },
   "Polymarket": {
-   "sides": 2396,
-   "matches": 632,
-   "median_gap_pp": 0.92,
-   "mean_gap_pp": 1.76,
-   "share_within_1pp": 0.523,
+   "sides": 2408,
+   "matches": 638,
+   "median_gap_pp": 0.93,
+   "mean_gap_pp": 1.78,
+   "share_within_1pp": 0.522,
    "liquid_median_gap_pp": 0.5,
    "median_spread_c": 2.0
   },
   "first_logged": "2026-10-22T22:02:17+00:00",
-  "last_logged": "2026-12-05T12:01:45+00:00"
+  "last_logged": "2026-12-06T12:00:09+00:00"
  }
 }
