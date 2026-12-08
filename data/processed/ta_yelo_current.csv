@@ -1,1144 +1,1229 @@
 yelo_rank,player,yelo_wins,yelo_losses,yelo,tour,ta_updated
-1,Jannik Sinner,44,3,2321.4,atp,2026-11-30
-2,Carlos Alcaraz,49,5,2287.0,atp,2026-11-30
-3,Alexander Zverev,71,20,2120.0,atp,2026-11-30
-4,Alejandro Davidovich Fokina,33,16,2059.8,atp,2026-11-30
-5,Taylor Fritz,47,25,2033.8,atp,2026-11-30
-6,Ben Shelton,47,21,2004.9,atp,2026-11-30
-7,Lorenzo Musetti,33,15,2004.7,atp,2026-11-30
-8,Alex De Minaur,48,23,2004.3,atp,2026-11-30
-9,Daniil Medvedev,54,22,2004.0,atp,2026-11-30
-10,Tommy Paul,49,22,1986.1,atp,2026-11-30
-11,Jiri Lehecka,42,22,1982.4,atp,2026-11-30
-12,Arthur Fils,42,18,1961.1,atp,2026-11-30
-13,Valentin Vacherot,29,19,1956.5,atp,2026-11-30
-14,Sebastian Korda,16,7,1952.9,atp,2026-11-30
-15,Novak Djokovic,21,10,1946.2,atp,2026-11-30
-16,Joao Fonseca,20,13,1939.6,atp,2026-11-30
-17,Casper Ruud,37,22,1936.0,atp,2026-11-30
-18,Rafael Jodar,58,24,1933.5,atp,2026-11-30
-19,Stefanos Tsitsipas,43,23,1927.2,atp,2026-11-30
-20,Frances Tiafoe,45,23,1923.6,atp,2026-11-30
-21,Hubert Hurkacz,40,25,1914.8,atp,2026-11-30
-22,Felix Auger Aliassime,38,20,1905.7,atp,2026-11-30
-23,Alex Michelsen,41,26,1898.8,atp,2026-11-30
-24,Jan Lennard Struff,29,28,1880.0,atp,2026-11-30
-25,Brandon Nakashima,36,23,1878.5,atp,2026-11-30
-26,Nuno Borges,35,31,1877.7,atp,2026-11-30
-27,Arthur Gea,48,19,1877.1,atp,2026-11-30
-28,Learner Tien,34,22,1877.0,atp,2026-11-30
-29,Daniel Merida Aguilar,46,23,1873.8,atp,2026-11-30
-30,Matteo Berrettini,25,20,1867.3,atp,2026-11-30
-31,Karen Khachanov,28,24,1867.0,atp,2026-11-30
-32,Luca Van Assche,47,26,1864.5,atp,2026-11-30
-33,Alexander Bublik,31,22,1860.9,atp,2026-11-30
-34,Alexander Blockx,37,19,1854.7,atp,2026-11-30
-35,Dylan Dietrich,25,7,1848.1,atp,2026-11-30
-36,Jakub Mensik,38,24,1842.3,atp,2026-11-30
-37,Roman Safiullin,39,18,1834.8,atp,2026-11-30
-38,Alex Molcan,38,21,1829.9,atp,2026-11-30
-39,Quentin Halys,40,32,1829.5,atp,2026-11-30
-40,Botic Van De Zandschulp,31,27,1815.0,atp,2026-11-30
-41,Tallon Griekspoor,21,26,1814.0,atp,2026-11-30
-42,Francisco Cerundolo,38,23,1812.4,atp,2026-11-30
-43,Rinky Hijikata,40,33,1811.1,atp,2026-11-30
-44,Thiago Agustin Tirante,37,26,1809.8,atp,2026-11-30
-45,Terence Atmane,24,27,1807.6,atp,2026-11-30
-46,Denis Shapovalov,22,22,1805.6,atp,2026-11-30
-47,Francesco Passaro,33,18,1801.8,atp,2026-11-30
-48,Thiago Seyboth Wild,49,18,1798.8,atp,2026-11-30
-49,Soon Woo Kwon,34,10,1798.8,atp,2026-11-30
-50,Toby Samuel,46,20,1789.8,atp,2026-11-30
-51,Cameron Norrie,25,26,1789.6,atp,2026-11-30
-52,Ethan Quinn,24,18,1789.5,atp,2026-11-30
-53,Arthur Fery,32,21,1785.3,atp,2026-11-30
-54,Juan Manuel Cerundolo,39,28,1784.9,atp,2026-11-30
-55,Ignacio Buse,33,25,1780.2,atp,2026-11-30
-56,Titouan Droguet,50,24,1777.3,atp,2026-11-30
-57,Alejandro Tabilo,40,31,1775.4,atp,2026-11-30
-58,Flavio Cobolli,37,31,1772.3,atp,2026-11-30
-59,Andrey Rublev,33,23,1770.3,atp,2026-11-30
-60,Ugo Humbert,29,27,1769.1,atp,2026-11-30
-61,Tomas Machac,22,20,1768.8,atp,2026-11-30
-62,Holger Rune,6,4,1767.0,atp,2026-11-30
-63,Otto Virtanen,46,28,1765.9,atp,2026-11-30
-64,Jerome Kym,31,19,1762.3,atp,2026-11-30
-65,Nishesh Basavareddy,40,19,1761.4,atp,2026-11-30
-66,Luciano Darderi,36,27,1759.0,atp,2026-11-30
-67,Facundo Diaz Acosta,53,21,1757.6,atp,2026-11-30
-68,Eliot Spizzirri,7,5,1757.1,atp,2026-11-30
-69,Clement Chidekh,54,25,1755.3,atp,2026-11-30
-70,Raphael Collignon,36,19,1755.2,atp,2026-11-30
-71,Jenson Brooksby,21,25,1755.0,atp,2026-11-30
-72,Zizou Bergs,33,30,1753.6,atp,2026-11-30
-73,Jaume Munar,21,23,1750.0,atp,2026-11-30
-74,Nikoloz Basilashvili,35,34,1748.3,atp,2026-11-30
-75,Adrian Mannarino,28,37,1745.8,atp,2026-11-30
-76,Pablo Carreno Busta,32,23,1745.2,atp,2026-11-30
-77,Mariano Navone,29,27,1745.2,atp,2026-11-30
-78,Kamil Majchrzak,22,23,1738.7,atp,2026-11-30
-79,Yannick Hanfmann,30,26,1737.0,atp,2026-11-30
-80,Coleman Wong,51,32,1733.0,atp,2026-11-30
-81,Mattia Bellucci,34,30,1731.2,atp,2026-11-30
-82,Dalibor Svrcina,40,28,1727.1,atp,2026-11-30
-83,Fabian Marozsan,24,24,1723.7,atp,2026-11-30
-84,Bu Yunchaokete,31,21,1723.2,atp,2026-11-30
-85,Adolfo Daniel Vallejo,46,27,1721.5,atp,2026-11-30
-86,Laslo Djere,35,20,1720.9,atp,2026-11-30
-87,Dino Prizmic,39,22,1720.7,atp,2026-11-30
-88,Benjamin Bonzi,39,30,1719.6,atp,2026-11-30
-89,Daniel Altmaier,28,35,1716.2,atp,2026-11-30
-90,Yosuke Watanuki,16,12,1714.9,atp,2026-11-30
-91,Arthur Rinderknech,21,27,1713.1,atp,2026-11-30
-92,Kyrian Jacquet,38,22,1711.8,atp,2026-11-30
-93,Lloyd Harris,35,17,1709.6,atp,2026-11-30
-94,Tomas Martin Etcheverry,29,28,1708.9,atp,2026-11-30
-95,Matej Dodig,40,24,1706.9,atp,2026-11-30
-96,Rei Sakamoto,41,26,1705.7,atp,2026-11-30
-97,Jan Kumstat,23,7,1705.7,atp,2026-11-30
-98,Jaime Faria,51,30,1702.6,atp,2026-11-30
-99,Camilo Ugo Carabelli,29,26,1702.0,atp,2026-11-30
-100,Jacob Fearnley,35,28,1700.5,atp,2026-11-30
-101,Jack Draper,8,7,1699.0,atp,2026-11-30
-102,Emilio Nava,27,21,1695.8,atp,2026-11-30
-103,Jan Choinski,34,24,1694.0,atp,2026-11-30
-104,Borna Gojo,40,18,1692.3,atp,2026-11-30
-105,Andrea Vavassori,7,3,1691.5,atp,2026-11-30
-106,Martin Damm,33,28,1689.6,atp,2026-11-30
-107,Hamad Medjedovic,22,17,1688.7,atp,2026-11-30
-108,Lorenzo Sonego,19,25,1685.3,atp,2026-11-30
-109,Pavel Kotov,30,13,1685.2,atp,2026-11-30
-110,Ilia Simakin,39,17,1682.8,atp,2026-11-30
-111,Oliver Tarvet,17,6,1682.4,atp,2026-11-30
-112,Jurij Rodionov,47,28,1682.0,atp,2026-11-30
-113,Matteo Arnaldi,20,21,1681.0,atp,2026-11-30
-114,Alexander Ritschard,8,3,1680.4,atp,2026-11-30
-115,Alexei Popyrin,13,23,1679.4,atp,2026-11-30
-116,Zsombor Piros,52,24,1673.9,atp,2026-11-30
-117,Joao Lucas Reis Da Silva,34,27,1667.9,atp,2026-11-30
-118,Michael Zheng,33,19,1666.7,atp,2026-11-30
-119,Christopher Oconnell,24,23,1665.8,atp,2026-11-30
-120,Miomir Kecmanovic,25,31,1660.9,atp,2026-11-30
-121,Harold Mayot,32,20,1659.0,atp,2026-11-30
-122,Sascha Gueymard Wayenburg,30,28,1657.5,atp,2026-11-30
-123,Kilian Feldbausch,34,15,1656.3,atp,2026-11-30
-124,Marco Trungelliti,37,30,1654.0,atp,2026-11-30
-125,Arthur Cazaux,3,2,1653.2,atp,2026-11-30
-126,Roman Andres Burruchaga,26,23,1652.5,atp,2026-11-30
-127,Leandro Riedi,17,12,1652.1,atp,2026-11-30
-128,Chris Rodesch,23,12,1650.6,atp,2026-11-30
-129,Liam Draxl,40,27,1645.3,atp,2026-11-30
-130,Zachary Svajda,29,25,1643.1,atp,2026-11-30
-131,Sebastian Baez,39,31,1642.8,atp,2026-11-30
-132,Marton Fucsovics,9,17,1642.6,atp,2026-11-30
-133,Federico Cina,37,27,1641.9,atp,2026-11-30
-134,Reilly Opelka,6,8,1640.2,atp,2026-11-30
-135,Andrea Guerrieri,28,18,1636.8,atp,2026-11-30
-136,Mark Lajal,32,23,1636.7,atp,2026-11-30
-137,Damir Dzumhur,26,32,1635.8,atp,2026-11-30
-138,Jesper De Jong,28,27,1635.3,atp,2026-11-30
-139,Alexander Shevchenko,32,35,1635.2,atp,2026-11-30
-140,Marin Cilic,14,18,1632.4,atp,2026-11-30
-141,Adam Walton,39,31,1628.2,atp,2026-11-30
-142,Aleksandar Kovacevic,23,36,1624.6,atp,2026-11-30
-143,Matheus Pucinelli De Almeida,36,21,1622.7,atp,2026-11-30
-144,Gael Monfils,5,10,1622.6,atp,2026-11-30
-145,Gabriel Diallo,12,21,1622.5,atp,2026-11-30
-146,Moise Kouame,23,23,1621.8,atp,2026-11-30
-147,James Duckworth,28,31,1620.6,atp,2026-11-30
-148,Oleksandr Ovcharenko,8,2,1619.2,atp,2026-11-30
-149,Sho Shimabukuro,34,31,1618.0,atp,2026-11-30
-150,Patrick Kypson,13,17,1617.7,atp,2026-11-30
-151,Pablo Llamas Ruiz,36,21,1617.1,atp,2026-11-30
-152,Yibing Wu,27,21,1616.6,atp,2026-11-30
-153,Hugo Dellien,54,29,1614.8,atp,2026-11-30
-154,Pedro Martinez,36,31,1612.3,atp,2026-11-30
-155,Inaki Montes De La Torre,25,16,1606.6,atp,2026-11-30
-156,Clement Tabur,37,29,1606.1,atp,2026-11-30
-157,Tristan Boyer,29,21,1603.2,atp,2026-11-30
-158,Sebastian Gorzny,16,12,1602.8,atp,2026-11-30
-159,Billy Harris,30,36,1602.7,atp,2026-11-30
-160,Vit Kopriva,26,31,1602.7,atp,2026-11-30
-161,Tom Gentzsch,43,27,1602.5,atp,2026-11-30
-162,Dominic Stricker,16,12,1601.0,atp,2026-11-30
-163,Luka Mikrut,23,13,1600.5,atp,2026-11-30
-164,Corentin Moutet,12,22,1600.4,atp,2026-11-30
-165,Cristian Garin,11,17,1598.4,atp,2026-11-30
-166,Mika Brunold,24,14,1597.7,atp,2026-11-30
-167,Daniel Vallejo,3,1,1597.2,atp,2026-11-30
-168,Gabriel Debru,12,4,1597.2,atp,2026-11-30
-169,Matteo Martineau,27,24,1597.0,atp,2026-11-30
-170,Marat Sharipov,18,12,1595.5,atp,2026-11-30
-171,Grigor Dimitrov,13,21,1592.4,atp,2026-11-30
-172,Hugo Gaston,35,33,1591.1,atp,2026-11-30
-173,Nikolas Sanchez Izquierdo,40,28,1588.9,atp,2026-11-30
-174,Jordan Thompson,3,2,1588.8,atp,2026-11-30
-175,Nicolai Budkov Kjaer,35,35,1588.7,atp,2026-11-30
-176,Sebastian Ofner,29,25,1587.9,atp,2026-11-30
-177,Jay Dylan Hara Friend,27,16,1585.8,atp,2026-11-30
-178,Lukas Klein,4,3,1585.6,atp,2026-11-30
-179,Marvin Moeller,29,14,1585.4,atp,2026-11-30
-180,Gustavo Heide,43,25,1583.9,atp,2026-11-30
-181,Andres Andrade,34,26,1583.1,atp,2026-11-30
-182,Abedallah Shelbayh,23,26,1582.6,atp,2026-11-30
-183,Lukas Neumayer,37,28,1581.0,atp,2026-11-30
-184,Taro Daniel,32,20,1580.4,atp,2026-11-30
-185,Juan Manuel La Serna,45,24,1580.1,atp,2026-11-30
-186,Felipe Meligeni Alves,21,21,1579.9,atp,2026-11-30
-187,Pierre Hugues Herbert,22,22,1578.2,atp,2026-11-30
-188,Ilya Ivashka,22,13,1576.2,atp,2026-11-30
-189,Felix Balshaw,24,16,1575.0,atp,2026-11-30
-190,Aidan Mayo,25,18,1574.9,atp,2026-11-30
-191,Marcos Giron,26,31,1572.8,atp,2026-11-30
-192,Giovanni Mpetshi Perricard,17,24,1572.0,atp,2026-11-30
-193,Jack Pinnington Jones,22,22,1571.3,atp,2026-11-30
-194,Kei Nishikori,7,10,1570.7,atp,2026-11-30
-195,Jason Kubler,6,3,1570.5,atp,2026-11-30
-196,Bernard Tomic,33,26,1569.9,atp,2026-11-30
-197,Omar Jasika,22,21,1569.9,atp,2026-11-30
-198,Martin Landaluce,26,31,1569.0,atp,2026-11-30
-199,Mees Rottgering,15,11,1567.4,atp,2026-11-30
-200,Tristan Schoolkate,41,30,1566.9,atp,2026-11-30
-201,Marc Andrea Huesler,16,15,1565.5,atp,2026-11-30
-202,Henrique Rocha,37,27,1564.7,atp,2026-11-30
-203,Matyas Fuele,3,2,1564.6,atp,2026-11-30
-204,Giorgio Tabacco,5,3,1564.5,atp,2026-11-30
-205,Aleksandar Vukic,25,30,1563.9,atp,2026-11-30
-206,Michele Ribecai,25,24,1562.8,atp,2026-11-30
-207,Max Basing,16,9,1562.3,atp,2026-11-30
-208,Darwin Blanch,35,30,1561.6,atp,2026-11-30
-209,Shunsuke Mitsui,4,2,1561.2,atp,2026-11-30
-210,Arthur Bouquier,4,5,1560.6,atp,2026-11-30
-211,Guido Ivan Justo,47,29,1560.4,atp,2026-11-30
-212,Stefanos Sakellaridis,39,27,1559.7,atp,2026-11-30
-213,Vilius Gaubas,33,30,1557.4,atp,2026-11-30
-214,Stefan Kozlov,23,25,1556.1,atp,2026-11-30
-215,Lucas Poullain,14,10,1553.9,atp,2026-11-30
-216,Cruz Hewitt,12,10,1553.4,atp,2026-11-30
-217,Marco Cecchinato,42,31,1551.6,atp,2026-11-30
-218,Tuncay Duran,7,4,1549.8,atp,2026-11-30
-219,Michael Mmoh,34,23,1548.5,atp,2026-11-30
-220,Stan Wawrinka,11,26,1548.5,atp,2026-11-30
-221,Dane Sweeny,31,25,1547.4,atp,2026-11-30
-222,Elmer Moller,31,31,1545.5,atp,2026-11-30
-223,Guy Den Ouden,15,19,1545.5,atp,2026-11-30
-224,Sander Jong,4,3,1544.6,atp,2026-11-30
-225,Luca Nardi,17,21,1544.0,atp,2026-11-30
-226,Valentin Royer,25,33,1542.3,atp,2026-11-30
-227,Edas Butvilas,32,30,1542.1,atp,2026-11-30
-228,Maxim Mrva,33,27,1539.5,atp,2026-11-30
-229,Dusan Lajovic,29,30,1539.3,atp,2026-11-30
-230,Roberto Bautista Agut,9,19,1538.9,atp,2026-11-30
-231,Alexandre Muller,20,28,1538.8,atp,2026-11-30
-232,Jordan Lee,4,3,1538.4,atp,2026-11-30
-233,Matthew William Donald,12,9,1537.4,atp,2026-11-30
-234,Luis Carlos Alvarez,7,3,1537.3,atp,2026-11-30
-235,Juncheng Shang,9,13,1537.1,atp,2026-11-30
-236,George Loffhagen,9,9,1536.7,atp,2026-11-30
-237,J J Wolf,17,14,1536.4,atp,2026-11-30
-238,Rodrigo Pacheco Mendez,28,21,1535.9,atp,2026-11-30
-239,Kimmer Coppejans,35,30,1535.6,atp,2026-11-30
-240,Seong Chan Hong,3,6,1535.2,atp,2026-11-30
-241,Timo Legout,16,9,1533.8,atp,2026-11-30
-242,Daniil Glinka,34,33,1531.4,atp,2026-11-30
-243,Keisuke Saitoh,3,1,1529.7,atp,2026-11-30
-244,Max Alcala Gurri,35,17,1527.8,atp,2026-11-30
-245,Philip Henning,23,19,1527.4,atp,2026-11-30
-246,Daniel Masur,8,9,1526.8,atp,2026-11-30
-247,Giles Hussey,15,12,1526.1,atp,2026-11-30
-248,Henry Searle,19,13,1525.7,atp,2026-11-30
-249,Keegan Rice,5,5,1525.3,atp,2026-11-30
-250,Daniel Milavsky,21,20,1524.8,atp,2026-11-30
-251,Thijs Boogaard,4,5,1521.9,atp,2026-11-30
-252,Spencer Johnson,8,6,1521.2,atp,2026-11-30
-253,Vitaliy Sachko,25,27,1521.0,atp,2026-11-30
-254,Genaro Alberto Olivieri,32,33,1518.1,atp,2026-11-30
-255,Carlo Alberto Caniato,20,20,1517.6,atp,2026-11-30
-256,Nerman Fatic,8,10,1516.9,atp,2026-11-30
-257,Alibek Kachmazov,6,3,1516.8,atp,2026-11-30
-258,Sebastian Dominko,5,3,1516.7,atp,2026-11-30
-259,Aziz Dougaz,13,15,1516.1,atp,2026-11-30
-260,Mikhail Kukushkin,17,16,1515.4,atp,2026-11-30
-261,Pedro Vives Marcos,9,6,1515.1,atp,2026-11-30
-262,Sumit Nagal,27,29,1514.1,atp,2026-11-30
-263,Nicolas Mejia,33,29,1512.9,atp,2026-11-30
-264,Andrea Pellegrino,31,26,1512.1,atp,2026-11-30
-265,Christoph Negritu,5,4,1510.9,atp,2026-11-30
-266,Igor Ribeiro Marcondes,22,20,1509.8,atp,2026-11-30
-267,Lautaro Midon,40,27,1509.5,atp,2026-11-30
-268,Franco Roncadelli,39,26,1509.5,atp,2026-11-30
-269,Stefano Travaglia,30,30,1508.9,atp,2026-11-30
-270,Gonzalo Bueno,39,32,1508.0,atp,2026-11-30
-271,August Holmgren,31,32,1507.8,atp,2026-11-30
-272,Yi Zhou,28,26,1507.6,atp,2026-11-30
-273,Bryce Nakashima,3,3,1507.0,atp,2026-11-30
-274,Thanasi Kokkinakis,4,7,1506.1,atp,2026-11-30
-275,Jonas Forejtek,21,23,1505.9,atp,2026-11-30
-276,Juan Carlos Prado Angelo,34,29,1504.7,atp,2026-11-30
-277,Maks Kasnikowski,28,28,1502.8,atp,2026-11-30
-278,Paul Inchauspe,7,4,1502.6,atp,2026-11-30
-279,Benjamin Hassan,17,19,1502.1,atp,2026-11-30
-280,Timofey Skatov,33,30,1500.6,atp,2026-11-30
-281,Andre Ilagan,28,24,1500.2,atp,2026-11-30
-282,Matisse Bobichon,5,5,1499.5,atp,2026-11-30
-283,Diego Dedura Palomero,32,29,1499.3,atp,2026-11-30
-284,Alejo Sanchez Quilez,14,17,1497.7,atp,2026-11-30
-285,Francesco Maestrelli,25,31,1495.9,atp,2026-11-30
-286,Tommaso Compagnucci,11,7,1494.7,atp,2026-11-30
-287,Yaroslav Demin,7,5,1493.4,atp,2026-11-30
-288,Hyeon Chung,5,7,1492.4,atp,2026-11-30
-289,Federico Agustin Gomez,20,24,1492.2,atp,2026-11-30
-290,Luka Pavlovic,25,25,1492.1,atp,2026-11-30
-291,Giulio Zeppieri,4,5,1490.9,atp,2026-11-30
-292,Alejandro Moro Canas,34,28,1490.5,atp,2026-11-30
-293,Charles Broom,19,18,1490.2,atp,2026-11-30
-294,Diego Duran,3,2,1489.1,atp,2026-11-30
-295,Stefan Dostanic,18,11,1489.0,atp,2026-11-30
-296,Francisco Comesana,22,30,1489.0,atp,2026-11-30
-297,Valerio Aboian,26,23,1488.7,atp,2026-11-30
-298,Norbert Gombos,15,21,1488.5,atp,2026-11-30
-299,Henry Bernet,9,16,1488.1,atp,2026-11-30
-300,Felix Gill,27,25,1487.9,atp,2026-11-30
-301,Duncan Chan,4,8,1487.9,atp,2026-11-30
-302,Daniel Rincon,28,27,1487.5,atp,2026-11-30
-303,Thiago Monteiro,27,24,1485.7,atp,2026-11-30
-304,Jamie Mackenzie,4,6,1485.3,atp,2026-11-30
-305,Joshua Sheehy,3,2,1484.6,atp,2026-11-30
-306,Joaquin Aguilar Cardozo,14,14,1484.0,atp,2026-11-30
-307,Adrian Andreev,7,4,1483.8,atp,2026-11-30
-308,Cosme Rolland De Ravel,5,4,1482.8,atp,2026-11-30
-309,Filip Misolic,6,10,1478.7,atp,2026-11-30
-310,Masamichi Imamura,14,16,1478.0,atp,2026-11-30
-311,Ryan Seggerman,7,5,1476.6,atp,2026-11-30
-312,Quinn Vandecasteele,7,7,1476.3,atp,2026-11-30
-313,Max Hans Rehberg,24,23,1476.2,atp,2026-11-30
-314,Ugo Blanchet,17,25,1475.7,atp,2026-11-30
-315,Lilian Marmousez,4,4,1474.3,atp,2026-11-30
-316,Kriish Tyagi,4,2,1473.5,atp,2026-11-30
-317,Tibo Colson,6,5,1472.8,atp,2026-11-30
-318,Shintaro Mochizuki,22,38,1472.7,atp,2026-11-30
-319,Emilien Demanet,3,2,1472.7,atp,2026-11-30
-320,Remy Bertola,27,31,1472.7,atp,2026-11-30
-321,Kasidit Samrej,18,16,1472.1,atp,2026-11-30
-322,Dhakshineswar Suresh,13,11,1472.1,atp,2026-11-30
-323,Rio Noguchi,34,26,1472.1,atp,2026-11-30
-324,Oliver Crawford,14,14,1471.9,atp,2026-11-30
-325,Yu Hsiou Hsu,23,26,1471.6,atp,2026-11-30
-326,Nicolas Kicker,22,24,1470.2,atp,2026-11-30
-327,Juan Pablo Varillas,33,28,1468.8,atp,2026-11-30
-328,Facundo Mena,24,23,1466.9,atp,2026-11-30
-329,Enrico Dalla Valle,23,23,1466.4,atp,2026-11-30
-330,Thomas Faurel,19,23,1464.8,atp,2026-11-30
-331,Zhizhen Zhang,18,27,1464.7,atp,2026-11-30
-332,Massimo Giunta,12,14,1464.0,atp,2026-11-30
-333,Alex Barrena,32,33,1463.9,atp,2026-11-30
-334,Max Houkes,14,19,1463.8,atp,2026-11-30
-335,Justin Boulais,11,15,1463.8,atp,2026-11-30
-336,Khololwam Montsi,3,3,1462.0,atp,2026-11-30
-337,Alexis Galarneau,37,30,1461.6,atp,2026-11-30
-338,Oriol Roca Batalla,17,21,1461.5,atp,2026-11-30
-339,Harry Wendelken,30,25,1460.5,atp,2026-11-30
-340,Svyatoslav Gulin,12,15,1460.4,atp,2026-11-30
-341,Samuele Pieri,11,16,1458.3,atp,2026-11-30
-342,Joel Schwaerzler,36,32,1458.2,atp,2026-11-30
-343,Li Tu,15,13,1456.5,atp,2026-11-30
-344,Jack Kennedy,12,12,1456.4,atp,2026-11-30
-345,Alex Bolt,24,23,1456.4,atp,2026-11-30
-346,Eero Vasa,5,9,1455.2,atp,2026-11-30
-347,Liam Broady,30,27,1453.7,atp,2026-11-30
-348,Philip Sekulic,15,17,1452.6,atp,2026-11-30
-349,Cezar Cretu,18,17,1452.2,atp,2026-11-30
-350,Nick Hardt,19,15,1452.1,atp,2026-11-30
-351,Max Purcell,6,5,1452.1,atp,2026-11-30
-352,Yunseong Chung,3,3,1451.7,atp,2026-11-30
-353,Mats Rosenkranz,3,3,1450.6,atp,2026-11-30
-354,Hayato Matsuoka,21,24,1450.5,atp,2026-11-30
-355,Buvaysar Gadamauri,23,20,1449.4,atp,2026-11-30
-356,Luis Guto Miguel,15,12,1447.4,atp,2026-11-30
-357,Hunter Heck,3,3,1447.3,atp,2026-11-30
-358,Tomas Barrios Vera,30,33,1446.2,atp,2026-11-30
-359,Braden Shick,18,17,1446.2,atp,2026-11-30
-360,Jie Cui,13,19,1445.1,atp,2026-11-30
-361,Colton Smith,25,26,1443.6,atp,2026-11-30
-362,Manish Sureshkumar,3,4,1443.3,atp,2026-11-30
-363,Chun Hsin Tseng,27,27,1443.3,atp,2026-11-30
-364,Murphy Cassone,16,24,1443.0,atp,2026-11-30
-365,Martin Krumich,26,26,1441.6,atp,2026-11-30
-366,Rudolf Molleker,5,6,1441.5,atp,2026-11-30
-367,Hamish Stewart,12,8,1440.7,atp,2026-11-30
-368,Calvin Hemery,25,25,1440.5,atp,2026-11-30
-369,Carlos Maria Zarate,12,16,1439.4,atp,2026-11-30
-370,Moez Echargui,17,35,1438.8,atp,2026-11-30
-371,Radu Mihai Papoe,10,8,1438.4,atp,2026-11-30
-372,Mackenzie Mcdonald,17,27,1438.0,atp,2026-11-30
-373,Gauthier Onclin,24,23,1437.3,atp,2026-11-30
-374,Nikolai Barsukov,3,4,1435.9,atp,2026-11-30
-375,Yanaki Milev,9,7,1435.9,atp,2026-11-30
-376,Henri Squire,20,25,1435.4,atp,2026-11-30
-377,Anton Matusevich,8,10,1435.3,atp,2026-11-30
-378,Lukas Pokorny,3,5,1435.0,atp,2026-11-30
-379,Christian Langmo,13,18,1434.7,atp,2026-11-30
-380,Nicolas Jarry,5,12,1432.2,atp,2026-11-30
-381,Dali Blanch,24,19,1432.2,atp,2026-11-30
-382,Mika Petkovic,6,13,1432.2,atp,2026-11-30
-383,Mario Gonzalez Fernandez,3,3,1431.5,atp,2026-11-30
-384,Miguel Tobon,15,21,1431.4,atp,2026-11-30
-385,Lucas Andrade Da Silva,6,7,1431.2,atp,2026-11-30
-386,Pol Martin Tiffon,29,25,1430.5,atp,2026-11-30
-387,Naoya Honda,8,8,1429.8,atp,2026-11-30
-388,Fajing Sun,31,28,1429.2,atp,2026-11-30
-389,Lui Maxted,8,9,1428.3,atp,2026-11-30
-390,Dimitar Kuzmanov,20,24,1427.3,atp,2026-11-30
-391,James Trotter,9,15,1426.5,atp,2026-11-30
-392,Luca Potenza,4,7,1425.9,atp,2026-11-30
-393,Akira Santillan,18,20,1425.9,atp,2026-11-30
-394,Alexander Donski,7,6,1425.0,atp,2026-11-30
-395,Roberto Carballes Baena,22,24,1424.8,atp,2026-11-30
-396,Yanki Erel,11,10,1424.5,atp,2026-11-30
-397,Mathys Erhard,14,18,1424.5,atp,2026-11-30
-398,Timofei Derepasko,3,3,1423.7,atp,2026-11-30
-399,Carlos Sanchez Jover,16,20,1423.4,atp,2026-11-30
-400,Hynek Barton,27,27,1423.3,atp,2026-11-30
-401,Axel Nefve,3,2,1422.7,atp,2026-11-30
-402,Alan Magadan,11,14,1422.3,atp,2026-11-30
-403,Patrick Maloney,4,6,1421.5,atp,2026-11-30
-404,Lorenzo Giustino,31,32,1421.1,atp,2026-11-30
-405,Andres Santamarta Roig,4,6,1420.6,atp,2026-11-30
-406,Stefan Palosi,7,8,1419.8,atp,2026-11-30
-407,Ryo Tabata,3,4,1419.8,atp,2026-11-30
-408,Milos Karol,3,6,1419.5,atp,2026-11-30
-409,Yuta Shimizu,21,21,1418.9,atp,2026-11-30
-410,Mitchell Krueger,12,21,1418.8,atp,2026-11-30
-411,Max Dahlin,3,5,1416.8,atp,2026-11-30
-412,Gijs Brouwer,6,7,1415.4,atp,2026-11-30
-413,Eduardo Ribeiro,20,24,1415.2,atp,2026-11-30
-414,Georgii Kravchenko,9,11,1413.1,atp,2026-11-30
-415,Gianluca Cadenasso,21,21,1410.9,atp,2026-11-30
-416,David Jorda Sanchis,20,25,1410.5,atp,2026-11-30
-417,Petr Nesterov,14,13,1409.5,atp,2026-11-30
-418,Daniil Ostapenkov,6,6,1408.9,atp,2026-11-30
-419,Juan Cruz Martin Manzano,14,15,1408.7,atp,2026-11-30
-420,Ozan Baris,5,8,1407.6,atp,2026-11-30
-421,Lorenzo Claverie,3,4,1407.5,atp,2026-11-30
-422,Frederico Ferreira Silva,19,25,1406.5,atp,2026-11-30
-423,Alex Martinez,6,7,1406.0,atp,2026-11-30
-424,Petr Bar Biryukov,24,25,1406.0,atp,2026-11-30
-425,Jay Clarke,25,30,1404.2,atp,2026-11-30
-426,Paul Jubb,9,10,1401.7,atp,2026-11-30
-427,Izan Almazan Valiente,7,8,1399.0,atp,2026-11-30
-428,Johan Nikles,8,10,1398.4,atp,2026-11-30
-429,David Goffin,3,12,1397.2,atp,2026-11-30
-430,Johannus Monday,14,13,1397.1,atp,2026-11-30
-431,Zdenek Kolar,28,35,1396.9,atp,2026-11-30
-432,Eliakim Coulibaly,14,13,1396.2,atp,2026-11-30
-433,Federico Bondioli,16,18,1396.1,atp,2026-11-30
-434,Andrej Nedic,25,21,1394.5,atp,2026-11-30
-435,Alec Beckley,3,3,1393.4,atp,2026-11-30
-436,Filippo Romano,19,20,1393.2,atp,2026-11-30
-437,Arthur Weber,7,8,1392.5,atp,2026-11-30
-438,Olle Wallin,8,13,1391.5,atp,2026-11-30
-439,Ivan Marrero Curbelo,9,9,1390.4,atp,2026-11-30
-440,Daniel Elahi Galan,19,28,1389.7,atp,2026-11-30
-441,Nicolas Zanellato,3,4,1389.2,atp,2026-11-30
-442,Marek Gengel,8,7,1389.0,atp,2026-11-30
-443,Duje Ajdukovic,16,21,1387.7,atp,2026-11-30
-444,Erik Arutiunian,4,6,1387.5,atp,2026-11-30
-445,Karim Bennani,5,6,1387.2,atp,2026-11-30
-446,Yannick Alexandrescou,3,5,1386.9,atp,2026-11-30
-447,Corentin Denolly,4,8,1385.9,atp,2026-11-30
-448,Miguel Damas,20,28,1385.1,atp,2026-11-30
-449,Dusan Obradovic,3,3,1384.8,atp,2026-11-30
-450,Oleksii Krutykh,4,9,1384.2,atp,2026-11-30
-451,Juan Bautista Torres,24,27,1384.1,atp,2026-11-30
-452,Luca Staeheli,6,8,1383.8,atp,2026-11-30
-453,Patrick Brady,4,4,1383.3,atp,2026-11-30
-454,Bor Artnak,5,6,1382.4,atp,2026-11-30
-455,Benito Sanchez Martinez,3,5,1381.8,atp,2026-11-30
-456,Santiago Fa Rodriguez Taverna,12,18,1381.7,atp,2026-11-30
-457,Laurent Lokoli,6,10,1381.3,atp,2026-11-30
-458,Alastair Gray,19,21,1380.7,atp,2026-11-30
-459,Alex Marti Pujolras,3,6,1380.0,atp,2026-11-30
-460,Matias Soto,25,21,1379.6,atp,2026-11-30
-461,Blake Ellis,16,16,1379.4,atp,2026-11-30
-462,Conner Huertas Del Pino,7,7,1379.2,atp,2026-11-30
-463,Max Schoenhaus,16,19,1378.7,atp,2026-11-30
-464,Hugo Grenier,11,22,1378.7,atp,2026-11-30
-465,Marc Polmans,5,9,1378.1,atp,2026-11-30
-466,Ryan Nijboer,7,9,1377.5,atp,2026-11-30
-467,Andres Martin,20,27,1376.9,atp,2026-11-30
-468,Francesco Forti,14,17,1376.8,atp,2026-11-30
-469,Carlos Taberner,9,13,1374.4,atp,2026-11-30
-470,Johan Alexander Rodriguez Rodriguez,4,5,1374.1,atp,2026-11-30
-471,Yasutaka Uchiyama,9,9,1373.6,atp,2026-11-30
-472,Stefano Napolitano,17,19,1373.1,atp,2026-11-30
-473,Sandro Kopp,19,27,1373.0,atp,2026-11-30
-474,Gilles Arnaud Bailly,15,25,1372.9,atp,2026-11-30
-475,Semen Pankin,8,11,1372.7,atp,2026-11-30
-476,Raul Brancaccio,27,29,1371.7,atp,2026-11-30
-477,Federico Coria,9,15,1371.6,atp,2026-11-30
-478,Filip Jeff Planinsek,4,4,1370.9,atp,2026-11-30
-479,Jacopo Vasami,11,16,1370.7,atp,2026-11-30
-480,Nicolas Moreno De Alboran,3,7,1369.6,atp,2026-11-30
-481,Moerani Bouzige,5,11,1369.5,atp,2026-11-30
-482,Gerard Campana Lee,7,9,1368.6,atp,2026-11-30
-483,Marko Topo,8,18,1367.9,atp,2026-11-30
-484,Elias Ymer,16,25,1367.4,atp,2026-11-30
-485,Gabriel Ghetu,3,7,1367.3,atp,2026-11-30
-486,Mili Poljicak,14,17,1366.8,atp,2026-11-30
-487,Carl Emil Overbeck,4,11,1365.8,atp,2026-11-30
-488,Radu Albot,7,10,1365.8,atp,2026-11-30
-489,Trevor Svajda,7,15,1364.3,atp,2026-11-30
-490,Tiago Torres,4,9,1361.0,atp,2026-11-30
-491,Maxime Chazal,5,8,1359.9,atp,2026-11-30
-492,Enzo Aguiard,7,9,1358.9,atp,2026-11-30
-493,Pedro Boscardin Dias,25,31,1358.4,atp,2026-11-30
-494,Pavel Lagutin,3,6,1357.6,atp,2026-11-30
-495,Ioannis Xilas,8,11,1356.9,atp,2026-11-30
-496,Olukayode Alafia Damina Ayeni,8,12,1356.5,atp,2026-11-30
-497,Keegan Smith,27,28,1356.4,atp,2026-11-30
-498,Petr Brunclik,12,14,1355.0,atp,2026-11-30
-499,Ognjen Milic,18,20,1353.9,atp,2026-11-30
-500,Melios Efstathiou,3,6,1353.9,atp,2026-11-30
-501,Alex Rybakov,6,12,1353.5,atp,2026-11-30
-502,Javier Barranco Cosano,4,7,1351.4,atp,2026-11-30
-503,Luciano Emanuel Ambrogi,16,18,1349.8,atp,2026-11-30
-504,Khumoun Sultanov,7,7,1348.1,atp,2026-11-30
-505,Florent Bax,20,19,1345.2,atp,2026-11-30
-506,Gabriele Piraino,9,16,1344.9,atp,2026-11-30
-507,Mert Alkaya,15,18,1343.7,atp,2026-11-30
-508,Justin Engel,6,14,1343.6,atp,2026-11-30
-509,Ivan Gakhov,8,10,1343.4,atp,2026-11-30
-510,Lorenzo Carboni,5,13,1342.2,atp,2026-11-30
-511,Lorenzo Angelini,3,6,1340.6,atp,2026-11-30
-512,Ergi Kirkin,3,7,1340.4,atp,2026-11-30
-513,Tiago Pereira,10,26,1338.8,atp,2026-11-30
-514,Robin Bertrand,10,16,1338.2,atp,2026-11-30
-515,Antoine Ghibaudo,13,15,1335.2,atp,2026-11-30
-516,Andrea Collarini,9,11,1331.5,atp,2026-11-30
-517,Hiroki Moriya,12,15,1329.5,atp,2026-11-30
-518,Dan Martin,4,8,1327.7,atp,2026-11-30
-519,Tung Lin Wu,12,15,1327.4,atp,2026-11-30
-520,Cannon Kingsley,7,10,1327.0,atp,2026-11-30
-521,Daniel Michalski,15,21,1325.1,atp,2026-11-30
-522,Hernan Casanova,16,16,1319.9,atp,2026-11-30
-523,Vadym Ursu,5,10,1317.9,atp,2026-11-30
-524,Niels Visker,9,14,1317.4,atp,2026-11-30
-525,Alexander Vasilev,5,9,1316.9,atp,2026-11-30
-526,Colin Sinclair,3,6,1316.8,atp,2026-11-30
-527,Lucio Ratti,8,12,1316.2,atp,2026-11-30
-528,Ryan Dickerson,3,5,1315.2,atp,2026-11-30
-529,Beibit Zhukayev,9,13,1314.0,atp,2026-11-30
-530,Ivan Ivanov,6,14,1312.7,atp,2026-11-30
-531,Matthew Dellavedova,6,11,1311.3,atp,2026-11-30
-532,Yusuke Takahashi,3,6,1310.4,atp,2026-11-30
-533,Juan Alejandro Hernandez Serrano,9,17,1310.0,atp,2026-11-30
-534,Raphael Perot,6,13,1306.9,atp,2026-11-30
-535,Arda Azkara,4,6,1305.2,atp,2026-11-30
-536,Federico Iannaccone,5,7,1303.7,atp,2026-11-30
-537,Ignacio Monzon,3,7,1302.7,atp,2026-11-30
-538,Karl Poling,5,10,1301.6,atp,2026-11-30
-539,James Mccabe,15,24,1301.2,atp,2026-11-30
-540,Sasi Kumar Mukund,4,7,1300.6,atp,2026-11-30
-541,Florian Broska,11,12,1298.3,atp,2026-11-30
-542,Kaichi Uchida,12,28,1297.1,atp,2026-11-30
-543,Anton Shepp,3,9,1294.3,atp,2026-11-30
-544,San Hui Sin,3,8,1293.5,atp,2026-11-30
-545,Blaise Bicknell,12,20,1293.4,atp,2026-11-30
-546,Manas Dhamne,15,21,1291.1,atp,2026-11-30
-547,Max Wiskandt,7,13,1290.7,atp,2026-11-30
-548,Filip Cristian Jianu,10,22,1290.5,atp,2026-11-30
-549,Edward Winter,14,19,1290.5,atp,2026-11-30
-550,Gabi Adrian Boitan,5,10,1290.5,atp,2026-11-30
-551,Gonzalo Villanueva,17,26,1289.2,atp,2026-11-30
-552,Niels Mcdonald,8,15,1287.9,atp,2026-11-30
-553,Andrej Martin,7,12,1287.6,atp,2026-11-30
-554,Robert Strombachs,5,11,1287.0,atp,2026-11-30
-555,Oleg Prihodko,6,10,1286.2,atp,2026-11-30
-556,Filip Peliwo,4,9,1284.6,atp,2026-11-30
-557,Garrett Johns,8,16,1283.1,atp,2026-11-30
-558,Andrew Fenty,4,12,1283.1,atp,2026-11-30
-559,Tyler Zink,12,23,1282.3,atp,2026-11-30
-560,Luca Castelnuovo,7,14,1280.8,atp,2026-11-30
-561,Alexandr Binda,7,13,1279.9,atp,2026-11-30
-562,Maximus Jones,13,20,1278.4,atp,2026-11-30
-563,Jelle Sels,3,9,1276.2,atp,2026-11-30
-564,Kenta Miyoshi,9,12,1276.0,atp,2026-11-30
-565,Samuel Heredia,5,10,1275.6,atp,2026-11-30
-566,Jake Delaney,5,17,1272.4,atp,2026-11-30
-567,Mitsuki Wei Kang Leong,10,16,1270.8,atp,2026-11-30
-568,Constantin Bittoun Kouzmine,6,12,1269.9,atp,2026-11-30
-569,Juan Pablo Ficovich,14,26,1264.5,atp,2026-11-30
-570,Pierluigi Basile,5,11,1264.4,atp,2026-11-30
-571,Amit Vales,4,8,1260.6,atp,2026-11-30
-572,Daniel Dutra Da Silva,5,17,1257.5,atp,2026-11-30
-573,Murkel Alejandro Dellien Velasco,14,21,1254.8,atp,2026-11-30
-574,Nicolas Villalon,4,7,1254.6,atp,2026-11-30
-575,Joao Eduardo Schiessl,4,12,1251.9,atp,2026-11-30
-576,Dan Added,8,22,1247.1,atp,2026-11-30
-577,Franco Ribero,3,7,1242.9,atp,2026-11-30
-578,Tai Sach,3,7,1239.3,atp,2026-11-30
-579,Michael Geerts,11,22,1234.7,atp,2026-11-30
-580,Denis Yevseyev,8,15,1231.9,atp,2026-11-30
-581,Patrick Zahraj,5,14,1227.7,atp,2026-11-30
-582,Geoffrey Blancaneaux,6,18,1227.1,atp,2026-11-30
-583,Thiago Cigarran,4,11,1208.5,atp,2026-11-30
-584,Sergey Fomin,15,19,1208.0,atp,2026-11-30
-585,Viktor Durasovic,3,15,1204.4,atp,2026-11-30
-586,Juan Estevez,8,18,1202.4,atp,2026-11-30
-587,Maximo Zeitune,3,12,1199.3,atp,2026-11-30
-588,Franco Agamenone,16,25,1198.9,atp,2026-11-30
-589,Lorenzo Joaquin Rodriguez,6,13,1187.8,atp,2026-11-30
-590,Alvaro Guillen Meza,14,27,1177.0,atp,2026-11-30
-591,Pedro Sakamoto,4,17,1175.9,atp,2026-11-30
-592,Koki Matsuda,6,14,1168.8,atp,2026-11-30
-593,Bruno Fernandez,3,15,1146.7,atp,2026-11-30
-594,Paulo Andre Saraiva Dos Santos,5,13,1143.5,atp,2026-11-30
-595,Dominik Palan,4,12,1108.0,atp,2026-11-30
-1,Elena Rybakina,54,14,2166.8,wta,2026-11-30
-2,Mirra Andreeva,55,16,2146.1,wta,2026-11-30
-3,Coco Gauff,49,16,2144.0,wta,2026-11-30
-4,Linda Noskova,42,17,2091.7,wta,2026-11-30
-5,Jessica Pegula,52,16,2086.4,wta,2026-11-30
-6,Iga Swiatek,42,16,2072.3,wta,2026-11-30
-7,Qinwen Zheng,25,14,2049.1,wta,2026-11-30
-8,Elina Svitolina,53,19,2035.3,wta,2026-11-30
-9,Diana Shnaider,39,23,2034.5,wta,2026-11-30
-10,Karolina Muchova,43,14,2032.7,wta,2026-11-30
-11,Naomi Osaka,31,13,2017.0,wta,2026-11-30
-12,Aryna Sabalenka,48,13,2012.0,wta,2026-11-30
-13,Alexandra Eala,48,25,1974.3,wta,2026-11-30
-14,Victoria Mboko,24,10,1971.4,wta,2026-11-30
-15,Maja Chwalinska,39,17,1965.1,wta,2026-11-30
-16,Iva Jovic,42,22,1961.9,wta,2026-11-30
-17,Madison Keys,35,15,1960.6,wta,2026-11-30
-18,Sonay Kartal,19,9,1960.6,wta,2026-11-30
-19,Leylah Fernandez,31,27,1959.8,wta,2026-11-30
-20,Amanda Anisimova,22,12,1952.5,wta,2026-11-30
-21,Emma Navarro,25,20,1945.5,wta,2026-11-30
-22,Marta Kostyuk,36,15,1942.2,wta,2026-11-30
-23,Taylor Townsend,22,13,1927.3,wta,2026-11-30
-24,Marie Bouzkova,37,23,1916.3,wta,2026-11-30
-25,Katerina Siniakova,23,19,1912.7,wta,2026-11-30
-26,Hailey Baptiste,18,13,1906.8,wta,2026-11-30
-27,Nikola Bartunkova,39,23,1905.2,wta,2026-11-30
-28,Anna Kalinskaya,27,19,1903.5,wta,2026-11-30
-29,Ann Li,31,27,1894.4,wta,2026-11-30
-30,Sorana Cirstea,42,18,1883.4,wta,2026-11-30
-31,Elise Mertens,35,23,1882.3,wta,2026-11-30
-32,Karolina Pliskova,22,13,1876.0,wta,2026-11-30
-33,Ekaterina Alexandrova,23,26,1875.7,wta,2026-11-30
-34,Kristina Liutova,22,3,1873.2,wta,2026-11-30
-35,Ashlyn Krueger,39,23,1869.6,wta,2026-11-30
-36,Belinda Bencic,29,15,1869.2,wta,2026-11-30
-37,Bianca Andreescu,36,18,1867.4,wta,2026-11-30
-38,Maria Sakkari,29,23,1867.3,wta,2026-11-30
-39,Jelena Ostapenko,27,22,1865.9,wta,2026-11-30
-40,Sara Bejlek,26,20,1853.9,wta,2026-11-30
-41,Jasmine Paolini,22,19,1850.0,wta,2026-11-30
-42,Anastasia Potapova,30,21,1846.8,wta,2026-11-30
-43,Barbora Krejcikova,24,12,1841.2,wta,2026-11-30
-44,Aliaksandra Sasnovich,41,27,1838.5,wta,2026-11-30
-45,Yulia Putintseva,35,24,1832.6,wta,2026-11-30
-46,Caty Mcnally,29,24,1819.2,wta,2026-11-30
-47,Alina Korneeva,40,17,1818.4,wta,2026-11-30
-48,Lilli Tagger,36,22,1817.2,wta,2026-11-30
-49,Xiyu Wang,34,11,1814.6,wta,2026-11-30
-50,Harriet Dart,42,22,1814.1,wta,2026-11-30
-51,Elena Gabriela Ruse,26,23,1811.7,wta,2026-11-30
-52,Jaqueline Cristian,17,16,1808.1,wta,2026-11-30
-53,Maria Timofeeva,39,20,1802.1,wta,2026-11-30
-54,Kamilla Rakhimova,30,31,1801.5,wta,2026-11-30
-55,Claire Liu,40,22,1793.3,wta,2026-11-30
-56,Emma Raducanu,11,10,1787.6,wta,2026-11-30
-57,Mia Pohankova,27,16,1786.8,wta,2026-11-30
-58,Tatjana Maria,32,29,1784.1,wta,2026-11-30
-59,Alina Charaeva,40,26,1779.9,wta,2026-11-30
-60,Kaitlin Quevedo,42,21,1778.9,wta,2026-11-30
-61,Tereza Valentova,30,22,1774.7,wta,2026-11-30
-62,Varvara Gracheva,8,7,1774.5,wta,2026-11-30
-63,Sinja Kraus,49,29,1772.8,wta,2026-11-30
-64,Clara Burel,17,10,1771.2,wta,2026-11-30
-65,Daria Snigur,46,20,1771.0,wta,2026-11-30
-66,Katie Boulter,26,23,1768.8,wta,2026-11-30
-67,Magda Linette,26,24,1768.1,wta,2026-11-30
-68,Han Shi,29,17,1767.6,wta,2026-11-30
-69,Maya Joint,22,28,1767.0,wta,2026-11-30
-70,Mayar Sherif,33,20,1765.1,wta,2026-11-30
-71,Paula Badosa,29,23,1763.2,wta,2026-11-30
-72,Diane Parry,31,25,1761.3,wta,2026-11-30
-73,Zeynep Sonmez,35,26,1758.7,wta,2026-11-30
-74,Katie Volynets,43,28,1758.6,wta,2026-11-30
-75,Sloane Stephens,17,18,1756.2,wta,2026-11-30
-76,Mary Stoiana,41,25,1753.7,wta,2026-11-30
-77,Janice Tjen,21,30,1748.2,wta,2026-11-30
-78,Hanne Vandewinkel,41,20,1744.1,wta,2026-11-30
-79,Liudmila Samsonova,21,27,1742.6,wta,2026-11-30
-80,Robin Montgomery,22,13,1740.9,wta,2026-11-30
-81,Anna Blinkova,38,33,1735.1,wta,2026-11-30
-82,Alexandra Shubladze,22,11,1734.9,wta,2026-11-30
-83,Xinran Sun,7,4,1732.1,wta,2026-11-30
-84,Talia Gibson,37,30,1730.7,wta,2026-11-30
-85,Camila Osorio,27,23,1726.2,wta,2026-11-30
-86,Lanlana Tararudee,45,24,1724.0,wta,2026-11-30
-87,Polina Kudermetova,43,26,1716.6,wta,2026-11-30
-88,Magdalena Frech,22,27,1713.8,wta,2026-11-30
-89,Donna Vekic,27,23,1711.2,wta,2026-11-30
-90,Antonia Ruzic,25,30,1711.0,wta,2026-11-30
-91,Lucrezia Stefanini,38,28,1710.6,wta,2026-11-30
-92,Alice Tubello,31,20,1710.0,wta,2026-11-30
-93,Viktorija Golubic,29,27,1708.8,wta,2026-11-30
-94,Daria Kasatkina,24,23,1707.7,wta,2026-11-30
-95,Mccartney Kessler,18,21,1707.6,wta,2026-11-30
-96,Peyton Stearns,25,24,1706.9,wta,2026-11-30
-97,Tatiana Prozorova,38,19,1705.6,wta,2026-11-30
-98,Jil Teichmann,17,12,1705.5,wta,2026-11-30
-99,Jessica Bouzas Maneiro,27,29,1705.2,wta,2026-11-30
-100,Kimberly Birrell,30,28,1703.1,wta,2026-11-30
-101,Leolia Jeanjean,32,25,1701.9,wta,2026-11-30
-102,Dayana Yastremska,22,25,1698.2,wta,2026-11-30
-103,Laura Siegemund,8,13,1694.2,wta,2026-11-30
-104,Anna Bondar,31,30,1691.8,wta,2026-11-30
-105,Gabriela Andrea Knutson,36,29,1689.8,wta,2026-11-30
-106,Guiomar Maristany Zuleta De Reales,39,24,1687.3,wta,2026-11-30
-107,Shuai Zhang,22,29,1686.8,wta,2026-11-30
-108,Taylah Preston,39,26,1685.1,wta,2026-11-30
-109,Marina Stakusic,6,5,1684.8,wta,2026-11-30
-110,Elisabetta Cocciaretto,22,17,1683.7,wta,2026-11-30
-111,Leyre Romero Gormaz,47,30,1683.6,wta,2026-11-30
-112,Xin Yu Wang,26,26,1681.8,wta,2026-11-30
-113,Greet Minnen,28,17,1679.2,wta,2026-11-30
-114,Clara Tauson,16,23,1676.5,wta,2026-11-30
-115,Anhelina Kalinina,42,24,1673.4,wta,2026-11-30
-116,Yuliia Starodubtseva,29,28,1673.2,wta,2026-11-30
-117,Rositsa Dencheva,22,8,1671.8,wta,2026-11-30
-118,Ajla Tomljanovic,15,17,1669.5,wta,2026-11-30
-119,Francesca Jones,34,23,1668.9,wta,2026-11-30
-120,Celine Naef,30,12,1668.1,wta,2026-11-30
-121,Mariam Bolkvadze,13,9,1666.7,wta,2026-11-30
-122,Olga Danilovic,4,3,1666.4,wta,2026-11-30
-123,Anastasia Zakharova,38,34,1665.1,wta,2026-11-30
-124,Storm Hunter,20,15,1664.8,wta,2026-11-30
-125,Tamara Korpatsch,28,23,1664.1,wta,2026-11-30
-126,Reese Brantmeier,17,10,1661.6,wta,2026-11-30
-127,Jana Kovackova,13,5,1660.3,wta,2026-11-30
-128,Rebeka Masarova,35,26,1659.9,wta,2026-11-30
-129,Fiona Crawley,24,11,1659.3,wta,2026-11-30
-130,Alycia Parks,32,34,1658.4,wta,2026-11-30
-131,Julia Grabher,34,30,1656.9,wta,2026-11-30
-132,Fiona Ferro,38,20,1656.4,wta,2026-11-30
-133,Cristina Bucsa,15,23,1655.6,wta,2026-11-30
-134,Darja Vidmanova,36,25,1654.4,wta,2026-11-30
-135,Katarzyna Kawa,29,25,1652.0,wta,2026-11-30
-136,Mananchaya Sawangkaew,49,24,1651.6,wta,2026-11-30
-137,Julia Riera,38,24,1650.8,wta,2026-11-30
-138,Martyna Kubka,39,17,1650.2,wta,2026-11-30
-139,Carol Young Suh Lee,40,27,1643.4,wta,2026-11-30
-140,Caroline Dolehide,13,11,1641.9,wta,2026-11-30
-141,Renata Zarazua,33,33,1640.9,wta,2026-11-30
-142,Teodora Kostovic,42,27,1637.2,wta,2026-11-30
-143,Elina Avanesyan,29,17,1636.9,wta,2026-11-30
-144,Vera Zvonareva,11,10,1636.8,wta,2026-11-30
-145,Lisa Pigato,39,18,1636.1,wta,2026-11-30
-146,Rebecca Sramkova,23,24,1635.2,wta,2026-11-30
-147,Joanna Garland,16,14,1634.3,wta,2026-11-30
-148,Harmony Tan,28,17,1632.9,wta,2026-11-30
-149,Petra Marcinko,20,24,1632.0,wta,2026-11-30
-150,Himeno Sakatsume,36,27,1631.8,wta,2026-11-30
-151,Ayla Aksu,32,21,1631.0,wta,2026-11-30
-152,Nadia Podoroska,14,12,1630.8,wta,2026-11-30
-153,Katie Swan,13,12,1629.1,wta,2026-11-30
-154,Noma Noha Akugue,49,26,1627.3,wta,2026-11-30
-155,Vendula Valdmannova,42,19,1627.2,wta,2026-11-30
-156,Kayla Day,30,20,1625.8,wta,2026-11-30
-157,Jeline Vandromme,41,19,1623.7,wta,2026-11-30
-158,Hanyu Guo,18,14,1623.6,wta,2026-11-30
-159,Maddison Inglis,16,17,1621.8,wta,2026-11-30
-160,Jessika Ponchet,16,13,1621.7,wta,2026-11-30
-161,Panna Udvardy,23,29,1620.8,wta,2026-11-30
-162,Marina Bassols Ribera,33,25,1619.5,wta,2026-11-30
-163,Lucie Havlickova,26,21,1618.8,wta,2026-11-30
-164,Laura Samson,38,23,1617.4,wta,2026-11-30
-165,Irina Camelia Begu,4,5,1617.2,wta,2026-11-30
-166,Dominika Salkova,30,27,1616.5,wta,2026-11-30
-167,Julieta Pareja,12,8,1613.9,wta,2026-11-30
-168,Alicia Herrero Linana,28,17,1613.5,wta,2026-11-30
-169,Samira De Stefano,23,14,1613.3,wta,2026-11-30
-170,Iryna Shymanovich,26,24,1612.0,wta,2026-11-30
-171,Francesca Curmi,32,14,1610.8,wta,2026-11-30
-172,Tereza Martincova,23,11,1610.7,wta,2026-11-30
-173,Andrea Lazaro Garcia,37,22,1610.3,wta,2026-11-30
-174,Mai Hontama,39,31,1604.5,wta,2026-11-30
-175,Carole Monnet,30,32,1604.4,wta,2026-11-30
-176,Lin Zhu,21,16,1603.9,wta,2026-11-30
-177,Polina Iatcenko,32,25,1603.7,wta,2026-11-30
-178,Ariana Geerlings,7,3,1602.1,wta,2026-11-30
-179,Aliona Falei,26,17,1601.5,wta,2026-11-30
-180,Sara Sorribes Tormo,25,21,1593.9,wta,2026-11-30
-181,Elena Pridankina,35,27,1593.8,wta,2026-11-30
-182,Oleksandra Oliynykova,27,24,1593.1,wta,2026-11-30
-183,Elizabeth Mandlik,23,22,1592.0,wta,2026-11-30
-184,Erika Andreeva,31,24,1591.7,wta,2026-11-30
-185,Zhuoxuan Bai,13,9,1591.6,wta,2026-11-30
-186,Elvina Kalieva,36,28,1590.2,wta,2026-11-30
-187,Nauhany Vitoria Leme Da Silva,6,4,1590.2,wta,2026-11-30
-188,Anouk Koevermans,26,17,1586.6,wta,2026-11-30
-189,Solana Sierra,24,28,1586.6,wta,2026-11-30
-190,Lois Boisson,7,16,1585.0,wta,2026-11-30
-191,Tamara Zidansek,32,23,1580.0,wta,2026-11-30
-192,Elizara Yaneva,32,22,1579.8,wta,2026-11-30
-193,Veronika Erjavec,27,26,1578.4,wta,2026-11-30
-194,En Shuo Liang,18,12,1576.8,wta,2026-11-30
-195,Emerson Jones,27,25,1576.0,wta,2026-11-30
-196,Oksana Selekhmeteva,26,29,1575.5,wta,2026-11-30
-197,Dalma Galfi,23,28,1575.0,wta,2026-11-30
-198,Mona Barthel,32,23,1575.0,wta,2026-11-30
-199,Emma Dong,5,2,1574.2,wta,2026-11-30
-200,Nastasja Schunk,23,13,1573.5,wta,2026-11-30
-201,Noemi Basiletti,20,15,1570.1,wta,2026-11-30
-202,Mia Ristic,47,31,1569.7,wta,2026-11-30
-203,Heather Watson,12,15,1568.7,wta,2026-11-30
-204,Berfu Cengiz,16,14,1568.6,wta,2026-11-30
-205,Sofya Lansere,19,18,1568.1,wta,2026-11-30
-206,Irene Burillo Escorihuela,34,25,1566.5,wta,2026-11-30
-207,Simona Waltert,27,31,1565.7,wta,2026-11-30
-208,Lucia Bronzetti,38,33,1564.8,wta,2026-11-30
-209,Matilde Paoletti,3,1,1563.8,wta,2026-11-30
-210,Martina Trevisan,18,19,1563.5,wta,2026-11-30
-211,Kaja Juvan,5,9,1563.4,wta,2026-11-30
-212,Nao Hibino,31,23,1563.4,wta,2026-11-30
-213,Alisa Oktiabreva,8,5,1562.6,wta,2026-11-30
-214,Veronika Podrez,28,17,1561.9,wta,2026-11-30
-215,Joelle Lilly Sophie Steur,12,7,1560.1,wta,2026-11-30
-216,Alevtina Ibragimova,30,21,1559.9,wta,2026-11-30
-217,Ekaterine Gorgodze,34,32,1559.2,wta,2026-11-30
-218,Yeon Woo Ku,17,18,1558.5,wta,2026-11-30
-219,Carson Branstine,3,4,1557.9,wta,2026-11-30
-220,Darya Astakhova,25,18,1555.3,wta,2026-11-30
-221,Anastasiya Soboleva,28,18,1554.6,wta,2026-11-30
-222,Susan Bandecchi,31,25,1554.1,wta,2026-11-30
-223,Kyoka Okamura,24,21,1552.0,wta,2026-11-30
-224,Savannah Broadus,15,7,1548.9,wta,2026-11-30
-225,Malaika Rapolu,11,6,1547.3,wta,2026-11-30
-226,Daria Khomutsianskaya,15,9,1546.2,wta,2026-11-30
-227,Mika Stojsavljevic,9,13,1544.6,wta,2026-11-30
-228,Alena Kovackova,10,5,1544.0,wta,2026-11-30
-229,Moyuka Uchijima,27,29,1543.8,wta,2026-11-30
-230,Akasha Urhobo,13,11,1543.5,wta,2026-11-30
-231,Hannah Klugman,8,10,1543.5,wta,2026-11-30
-232,Yue Yuan,23,28,1539.5,wta,2026-11-30
-233,Lea Boskovic,20,21,1538.6,wta,2026-11-30
-234,Xinyu Gao,24,20,1536.2,wta,2026-11-30
-235,Naiktha Bains,19,9,1535.8,wta,2026-11-30
-236,Rada Zolotareva,18,8,1531.5,wta,2026-11-30
-237,Eva Lys,8,19,1530.3,wta,2026-11-30
-238,Tyra Caterina Grant,23,15,1527.7,wta,2026-11-30
-239,Sonja Zhiyenbayeva,9,7,1527.2,wta,2026-11-30
-240,Anna Siskova,28,18,1526.2,wta,2026-11-30
-241,Ida Wobker,9,6,1525.1,wta,2026-11-30
-242,Ipek Oz,15,12,1523.4,wta,2026-11-30
-243,Gina Feistel,21,15,1517.4,wta,2026-11-30
-244,Anastasia Kulikova,22,15,1516.8,wta,2026-11-30
-245,Francisca Jorge,23,21,1515.8,wta,2026-11-30
-246,Olivia Gadecki,5,6,1513.3,wta,2026-11-30
-247,Elsa Jacquemot,16,33,1513.2,wta,2026-11-30
-248,Caijsa Wilda Hennemann,16,13,1512.6,wta,2026-11-30
-249,Allura Zamarripa,5,3,1510.9,wta,2026-11-30
-250,Kayla Cross,16,17,1510.2,wta,2026-11-30
-251,Barbora Palicova,23,25,1510.0,wta,2026-11-30
-252,Deniz Dilek,4,3,1507.8,wta,2026-11-30
-253,Mathilde Lollia,6,5,1507.6,wta,2026-11-30
-254,Shilin Xu,4,2,1507.2,wta,2026-11-30
-255,Aliona Bolsova,4,7,1506.6,wta,2026-11-30
-256,Anastasia Gasanova,23,20,1506.1,wta,2026-11-30
-257,Lulu Sun,8,16,1505.6,wta,2026-11-30
-258,Valentina Steiner,9,8,1504.8,wta,2026-11-30
-259,Wushuang Zheng,14,11,1504.6,wta,2026-11-30
-260,Luna Vujovic,7,4,1503.5,wta,2026-11-30
-261,Alicia Dudeney,17,14,1502.9,wta,2026-11-30
-262,Sofia Kenin,8,27,1500.8,wta,2026-11-30
-263,Varvara Lepchenko,22,27,1500.5,wta,2026-11-30
-264,Laima Vladson,6,3,1499.9,wta,2026-11-30
-265,Nuria Brancaccio,21,27,1499.7,wta,2026-11-30
-266,Ilinca Dalina Amariei,3,2,1499.7,wta,2026-11-30
-267,Polona Hercog,27,22,1498.6,wta,2026-11-30
-268,Chloe Noel,4,3,1497.8,wta,2026-11-30
-269,Anna Kubareva,8,3,1492.7,wta,2026-11-30
-270,Viktoriya Tomova,9,15,1492.6,wta,2026-11-30
-271,Luisina Giovannini,12,13,1492.2,wta,2026-11-30
-272,Yuki Naito,13,10,1492.0,wta,2026-11-30
-273,Elena Malygina,16,15,1491.4,wta,2026-11-30
-274,Valentina Ryser,21,16,1490.6,wta,2026-11-30
-275,Gergana Topalova,3,1,1490.3,wta,2026-11-30
-276,Fangran Tian,18,16,1490.2,wta,2026-11-30
-277,Lucciana Perez Alarcon,4,2,1489.8,wta,2026-11-30
-278,Rebecca Marino,6,6,1488.8,wta,2026-11-30
-279,Suzan Lamens,17,25,1488.3,wta,2026-11-30
-280,Madison Brengle,17,19,1487.0,wta,2026-11-30
-281,Aoi Ito,11,24,1486.8,wta,2026-11-30
-282,Lucie Nguyen Tan,25,15,1485.4,wta,2026-11-30
-283,Jazmin Ortenzi,19,17,1482.8,wta,2026-11-30
-284,Irina Balus,5,3,1481.8,wta,2026-11-30
-285,Elena Milovanovic,6,3,1480.9,wta,2026-11-30
-286,Katarina Zavatska,29,18,1479.9,wta,2026-11-30
-287,Eryn Cayetano,5,5,1478.0,wta,2026-11-30
-288,Arantxa Rus,17,22,1476.1,wta,2026-11-30
-289,Kylie Collins,16,10,1473.8,wta,2026-11-30
-290,Eva Vedder,24,14,1471.7,wta,2026-11-30
-291,Emiliana Arango,14,28,1471.2,wta,2026-11-30
-292,Sada Nahimana,12,13,1469.7,wta,2026-11-30
-293,Linda Fruhvirtova,20,27,1469.2,wta,2026-11-30
-294,Elsa Bonelli,3,3,1468.3,wta,2026-11-30
-295,Jenny Lim,10,7,1467.6,wta,2026-11-30
-296,Ru Xi Wu,4,2,1467.2,wta,2026-11-30
-297,Jennifer Ruggeri,18,13,1467.1,wta,2026-11-30
-298,Laura Pigossi,22,24,1466.2,wta,2026-11-30
-299,Viktoria Hruncakova,27,27,1465.9,wta,2026-11-30
-300,Yasmine Kabbaj,20,21,1465.4,wta,2026-11-30
-301,Hong Yi Cody Wong,9,8,1465.1,wta,2026-11-30
-302,Daria Egorova,5,3,1464.6,wta,2026-11-30
-303,Ellie Schoppe,4,3,1463.5,wta,2026-11-30
-304,Maria Lourdes Carle,23,26,1462.8,wta,2026-11-30
-305,Lidia Encheva,14,10,1462.1,wta,2026-11-30
-306,Lea Nilsson,5,5,1461.9,wta,2026-11-30
-307,Julia Avdeeva,24,16,1461.8,wta,2026-11-30
-308,Ye Xin Ma,26,26,1461.5,wta,2026-11-30
-309,Marta Lombardini,3,5,1459.3,wta,2026-11-30
-310,Tiantsoa Sarah Rakotomanga Rajaonah,4,15,1459.2,wta,2026-11-30
-311,Federica Urgesi,15,11,1458.2,wta,2026-11-30
-312,Carmen Andreea Herea,6,3,1458.2,wta,2026-11-30
-313,Kajsa Rinaldo Persson,19,19,1457.9,wta,2026-11-30
-314,Viola Turini,7,4,1455.6,wta,2026-11-30
-315,Daria Kuczer,3,2,1455.4,wta,2026-11-30
-316,Britt Du Pree,9,7,1455.3,wta,2026-11-30
-317,Ane Mintegi Del Olmo,11,15,1454.2,wta,2026-11-30
-318,Martha Matoula,19,15,1453.7,wta,2026-11-30
-319,Oceane Dodin,15,18,1453.4,wta,2026-11-30
-320,Ella Seidel,13,28,1452.7,wta,2026-11-30
-321,Adrienn Nagy,7,10,1452.7,wta,2026-11-30
-322,Ayana Akli,16,22,1447.7,wta,2026-11-30
-323,Sofia Costoulas,31,29,1446.5,wta,2026-11-30
-324,Lea Ma,12,12,1446.3,wta,2026-11-30
-325,Charo Esquiva Banuls,3,2,1445.0,wta,2026-11-30
-326,Darja Semenistaja,24,31,1444.9,wta,2026-11-30
-327,Sakura Hosogi,16,11,1444.0,wta,2026-11-30
-328,Maria Aran Teixido Garcia,7,8,1442.8,wta,2026-11-30
-329,Angelina Voloshchuk,21,16,1441.8,wta,2026-11-30
-330,Lucija Ciric Bagaric,17,20,1441.4,wta,2026-11-30
-331,Ayano Shimizu,5,6,1441.1,wta,2026-11-30
-332,Sara Daavettila,3,3,1441.0,wta,2026-11-30
-333,Weronika Falkowska,22,17,1440.0,wta,2026-11-30
-334,Aneta Kladivova,10,9,1438.6,wta,2026-11-30
-335,Anchisa Chanta,3,2,1438.2,wta,2026-11-30
-336,Dalayna Hewitt,6,3,1435.0,wta,2026-11-30
-337,Aurora Zantedeschi,10,11,1434.8,wta,2026-11-30
-338,Ella Mcdonald,5,5,1433.7,wta,2026-11-30
-339,Daria Yesypchuk,6,4,1432.7,wta,2026-11-30
-340,Elena Ruxandra Bertea,21,22,1431.8,wta,2026-11-30
-341,Angela Fita Boluda,14,18,1431.7,wta,2026-11-30
-342,Whitney Osuigwe,21,23,1431.5,wta,2026-11-30
-343,Gaia Maduzzi,4,4,1429.2,wta,2026-11-30
-344,Franziska Sziedat,4,3,1428.6,wta,2026-11-30
-345,Anna Lena Friedsam,16,24,1427.9,wta,2026-11-30
-346,Loes Ebeling Koning,9,6,1426.9,wta,2026-11-30
-347,Katherine Sebov,22,23,1426.2,wta,2026-11-30
-348,Matilde Jorge,19,20,1425.3,wta,2026-11-30
-349,Julie Struplova,15,12,1424.6,wta,2026-11-30
-350,Petra Sedlackova,4,4,1423.6,wta,2026-11-30
-351,Sara Saito,24,20,1423.0,wta,2026-11-30
-352,Justina Mikulskyte,21,23,1421.8,wta,2026-11-30
-353,Isis Louise Van Den Broek,3,3,1420.9,wta,2026-11-30
-354,Tessa Johanna Brockmann,21,25,1420.4,wta,2026-11-30
-355,Victoria Rodriguez,6,5,1420.2,wta,2026-11-30
-356,Esther Adeshina,6,6,1419.3,wta,2026-11-30
-357,Rasheeda Mcadoo,7,10,1418.7,wta,2026-11-30
-358,Ekaterina Perelygina,3,4,1418.0,wta,2026-11-30
-359,Valeriya Strakhova,11,16,1417.8,wta,2026-11-30
-360,Julia Stusek,6,7,1416.3,wta,2026-11-30
-361,Vivian Wolff,17,16,1416.1,wta,2026-11-30
-362,Elena Micic,15,22,1415.8,wta,2026-11-30
-363,Margaux Maquet,4,3,1415.5,wta,2026-11-30
-364,Julie Belgraver,12,12,1414.8,wta,2026-11-30
-365,Xiaodi You,18,20,1414.2,wta,2026-11-30
-366,Jule Niemeier,11,16,1413.0,wta,2026-11-30
-367,Martina Capurro Taborda,12,11,1412.0,wta,2026-11-30
-368,Eunhye Lee,6,8,1410.9,wta,2026-11-30
-369,Maria Garcia Cid,4,6,1410.5,wta,2026-11-30
-370,Misaki Matsuda,7,5,1410.0,wta,2026-11-30
-371,Xinxin Yao,23,22,1409.4,wta,2026-11-30
-372,Merel Hoedt,5,4,1409.4,wta,2026-11-30
-373,Miho Kuramochi,13,9,1408.7,wta,2026-11-30
-374,Ksenia Zaytseva,7,10,1408.6,wta,2026-11-30
-375,Jessica Pieri,11,18,1404.9,wta,2026-11-30
-376,Kristiana Sidorova,11,10,1402.9,wta,2026-11-30
-377,Madison Sieg,9,11,1402.9,wta,2026-11-30
-378,Eva Bennemann,7,13,1398.1,wta,2026-11-30
-379,Cadence Brace,10,16,1398.1,wta,2026-11-30
-380,Enola Chiesa,6,4,1396.4,wta,2026-11-30
-381,Jiayi Wang,4,4,1396.2,wta,2026-11-30
-382,Tilwith Di Girolami,4,4,1396.0,wta,2026-11-30
-383,Liv Boulard,3,4,1395.8,wta,2026-11-30
-384,Hiromi Abe,10,9,1395.1,wta,2026-11-30
-385,Kristina Kroitor,3,4,1395.0,wta,2026-11-30
-386,Zhibek Kulambayeva,14,16,1394.9,wta,2026-11-30
-387,Caroline Uebelhoer,22,29,1394.8,wta,2026-11-30
-388,Hibah Shaikh,9,9,1394.5,wta,2026-11-30
-389,Chloe Paquet,21,27,1394.5,wta,2026-11-30
-390,Denisa Zoldakova,5,6,1394.1,wta,2026-11-30
-391,Jia Jing Lu,6,9,1393.2,wta,2026-11-30
-392,Maria Sara Popa,9,9,1392.8,wta,2026-11-30
-393,Linda Klimovicova,12,20,1392.5,wta,2026-11-30
-394,Victoria Brand,3,3,1391.7,wta,2026-11-30
-395,Dayeon Back,7,8,1391.5,wta,2026-11-30
-396,Victoria Jimenez Kasintseva,13,26,1390.8,wta,2026-11-30
-397,Melisa Ercan,4,5,1390.3,wta,2026-11-30
-398,Ena Koike,11,13,1390.3,wta,2026-11-30
-399,Bella Payne,4,3,1390.0,wta,2026-11-30
-400,Lucia Cortez Llorca,6,8,1389.8,wta,2026-11-30
-401,Dalila Spiteri,24,18,1389.3,wta,2026-11-30
-402,Miriana Tona,13,16,1388.1,wta,2026-11-30
-403,Marie Vogt,6,4,1387.8,wta,2026-11-30
-404,Hayu Kinoshita,24,21,1386.9,wta,2026-11-30
-405,Lola Radivojevic,17,25,1386.6,wta,2026-11-30
-406,Selena Janicijevic,15,20,1386.4,wta,2026-11-30
-407,Kira Pavlova,8,9,1385.6,wta,2026-11-30
-408,Cristina Diaz Adrover,4,4,1385.3,wta,2026-11-30
-409,Amelia Rajecki,8,11,1385.2,wta,2026-11-30
-410,Camilla Rosatello,4,10,1385.2,wta,2026-11-30
-411,Amandine Hesse,10,12,1380.8,wta,2026-11-30
-412,Yelyzaveta Kotliar,15,14,1380.1,wta,2026-11-30
-413,Nina Vargova,4,5,1379.5,wta,2026-11-30
-414,Varvara Panshina,18,13,1377.8,wta,2026-11-30
-415,Despina Papamichail,18,28,1376.9,wta,2026-11-30
-416,Beatriz Haddad Maia,4,19,1376.3,wta,2026-11-30
-417,Sohyun Park,10,13,1375.8,wta,2026-11-30
-418,Mariia Tkacheva,3,8,1375.1,wta,2026-11-30
-419,Anastasia Zolotareva,15,14,1374.6,wta,2026-11-30
-420,Yidi Yang,12,15,1371.8,wta,2026-11-30
-421,Lizette Cabrera,9,16,1371.8,wta,2026-11-30
-422,Chelsea Fontenel,3,4,1371.1,wta,2026-11-30
-423,Yufei Ren,14,12,1370.5,wta,2026-11-30
-424,Celia Cervino Ruiz,5,8,1367.9,wta,2026-11-30
-425,Alana Smith,10,15,1367.6,wta,2026-11-30
-426,Meiqi Guo,5,5,1365.8,wta,2026-11-30
-427,Lina Glushko,5,5,1365.8,wta,2026-11-30
-428,Haruka Kaji,17,19,1365.0,wta,2026-11-30
-429,Lisa Zaar,18,19,1364.3,wta,2026-11-30
-430,Priscilla Hon,8,22,1364.2,wta,2026-11-30
-431,Victoria Allen,5,8,1363.5,wta,2026-11-30
-432,Katrina Scott,17,20,1363.0,wta,2026-11-30
-433,Eva Guerrero Alvarez,5,7,1362.2,wta,2026-11-30
-434,Briana Szabo,3,6,1359.7,wta,2026-11-30
-435,Haley Giavara,3,6,1358.0,wta,2026-11-30
-436,Anastasiia Firman,3,5,1357.3,wta,2026-11-30
-437,Hanna Chang,4,6,1356.6,wta,2026-11-30
-438,Alina Granwehr,12,10,1356.5,wta,2026-11-30
-439,Amandine Monnot,22,16,1356.3,wta,2026-11-30
-440,Ekaterina Ovcharenko,5,10,1355.9,wta,2026-11-30
-441,Ruth Roura Llaverias,7,7,1355.3,wta,2026-11-30
-442,Amarissa Kiara Toth,16,16,1355.1,wta,2026-11-30
-443,Sijia Wei,7,10,1355.0,wta,2026-11-30
-444,Dasha Plekhanova,4,4,1353.7,wta,2026-11-30
-445,Anastasia Tikhonova,18,27,1353.0,wta,2026-11-30
-446,Gabriela Lee,3,6,1351.3,wta,2026-11-30
-447,Vaishnavi Adkar,7,10,1349.4,wta,2026-11-30
-448,Sofia Elena Cabezas Dominguez,4,4,1349.1,wta,2026-11-30
-449,Carlota Martinez Cirez,8,12,1348.7,wta,2026-11-30
-450,Indianna Spink,5,6,1348.6,wta,2026-11-30
-451,Sarah Van Emst,4,5,1348.0,wta,2026-11-30
-452,Margaux Rouvroy,14,12,1347.7,wta,2026-11-30
-453,Julie Pastikova,4,7,1347.7,wta,2026-11-30
-454,Maria Golovina,4,6,1346.9,wta,2026-11-30
-455,Miriam Bianca Bulgaru,9,23,1346.8,wta,2026-11-30
-456,Beatrise Zeltina,5,9,1344.5,wta,2026-11-30
-457,Weronika Ewald,7,7,1344.5,wta,2026-11-30
-458,Katerina Tsygourova,13,14,1343.9,wta,2026-11-30
-459,Kathinka Von Deichmann,17,18,1342.5,wta,2026-11-30
-460,Mei Yamaguchi,19,24,1342.1,wta,2026-11-30
-461,Clervie Ngounoue,4,9,1341.2,wta,2026-11-30
-462,Mina Hodzic,20,27,1340.8,wta,2026-11-30
-463,Raluka Serban,18,24,1340.3,wta,2026-11-30
-464,Katarina Kuzmova,12,11,1339.4,wta,2026-11-30
-465,Deborah Chiesa,11,14,1337.2,wta,2026-11-30
-466,Erika Sema,3,5,1336.9,wta,2026-11-30
-467,Fernanda Labrana,3,6,1335.5,wta,2026-11-30
-468,Sofia Johnson,7,13,1334.5,wta,2026-11-30
-469,Valeria Savinykh,6,8,1334.0,wta,2026-11-30
-470,Ranah Akua Stoiber,4,5,1333.6,wta,2026-11-30
-471,Georgia Pedone,4,9,1332.9,wta,2026-11-30
-472,Ekaterina Maklakova,5,7,1331.8,wta,2026-11-30
-473,Zongyu Li,17,16,1330.3,wta,2026-11-30
-474,Reina Goto,4,5,1329.4,wta,2026-11-30
-475,Lola Giza,4,5,1327.6,wta,2026-11-30
-476,Emily Appleton,5,14,1327.4,wta,2026-11-30
-477,Natsumi Kawaguchi,8,9,1326.2,wta,2026-11-30
-478,Francesca Pace,3,7,1322.5,wta,2026-11-30
-479,Maria Florencia Urrutia,5,6,1322.5,wta,2026-11-30
-480,Cagla Buyukakcay,7,16,1322.5,wta,2026-11-30
-481,Zuzanna Pawlikowska,9,10,1320.2,wta,2026-11-30
-482,Eri Shimizu,4,8,1319.9,wta,2026-11-30
-483,Lina Gjorcheska,12,18,1318.9,wta,2026-11-30
-484,Diletta Cherubini,10,18,1318.5,wta,2026-11-30
-485,Manon Leonard,11,23,1316.1,wta,2026-11-30
-486,Alice Rame,7,22,1315.3,wta,2026-11-30
-487,Yujia Huang,12,11,1315.3,wta,2026-11-30
-488,Denislava Glushkova,6,10,1314.3,wta,2026-11-30
-489,Carolyn Ansari,16,20,1311.7,wta,2026-11-30
-490,Viktoria Morvayova,18,23,1311.5,wta,2026-11-30
-491,Dalila Jakupovic,20,25,1308.7,wta,2026-11-30
-492,Meritxell Teixido Garcia,3,4,1304.9,wta,2026-11-30
-493,Iva Primorac,9,9,1303.2,wta,2026-11-30
-494,Ekaterina Kazionova,11,19,1301.8,wta,2026-11-30
-495,Gabriela Ce,7,14,1301.7,wta,2026-11-30
-496,Andreea Prisacariu,3,7,1298.4,wta,2026-11-30
-497,Anouck Vrancken Peeters,13,14,1296.9,wta,2026-11-30
-498,Momoko Kobori,12,14,1296.7,wta,2026-11-30
-499,Radka Zelnickova,5,12,1296.0,wta,2026-11-30
-500,Ilay Yoruk,6,10,1295.8,wta,2026-11-30
-501,Ariana Arseneault,7,15,1294.5,wta,2026-11-30
-502,Chenting Zhu,3,5,1294.2,wta,2026-11-30
-503,Jiaqi Wang,5,9,1291.8,wta,2026-11-30
-504,Diana Martynov,12,19,1288.8,wta,2026-11-30
-505,Lia Karatancheva,9,20,1282.4,wta,2026-11-30
-506,Hina Inoue,5,8,1279.6,wta,2026-11-30
-507,Alessandra Mazzola,4,7,1279.5,wta,2026-11-30
-508,Peangtarn Plipuech,11,10,1278.1,wta,2026-11-30
-509,Tatiana Pieri,7,12,1276.4,wta,2026-11-30
-510,Antonia Vergara Rivera,3,6,1274.0,wta,2026-11-30
-511,Laura Hietaranta,5,9,1273.9,wta,2026-11-30
-512,Chengyiyi Yuan,8,10,1269.9,wta,2026-11-30
-513,Jana Otzipka,5,11,1268.6,wta,2026-11-30
-514,Rina Saigo,13,25,1267.1,wta,2026-11-30
-515,Tena Lukas,7,15,1262.0,wta,2026-11-30
-516,Sahaja Yamalapalli,8,16,1260.4,wta,2026-11-30
-517,Martina Colmegna,4,12,1260.2,wta,2026-11-30
-518,Victoria Bosio,6,12,1258.5,wta,2026-11-30
-519,Yasmine Mansouri,8,10,1256.9,wta,2026-11-30
-520,Yuriko Miyazaki,3,10,1256.1,wta,2026-11-30
-521,Carol Zhao,3,13,1244.3,wta,2026-11-30
-522,Ena Shibahara,6,14,1244.1,wta,2026-11-30
-523,Isabella Maria Serban,7,15,1241.0,wta,2026-11-30
-524,Nuria Parrizas Diaz,6,16,1239.1,wta,2026-11-30
-525,Ying Zhang,4,7,1237.6,wta,2026-11-30
-526,Ankita Raina,4,10,1236.4,wta,2026-11-30
-527,Ana Sofia Sanchez,9,16,1236.3,wta,2026-11-30
-528,Tiphanie Fiquet,4,14,1236.3,wta,2026-11-30
-529,Nika Radisic,3,6,1235.4,wta,2026-11-30
-530,Nadiia Kolb,3,6,1233.2,wta,2026-11-30
-531,Ana Grubor,4,7,1232.5,wta,2026-11-30
-532,Jasmijn Gimbrere,3,9,1229.3,wta,2026-11-30
-533,Anna Sinclair Rogers,4,14,1227.4,wta,2026-11-30
-534,Isabella Shinikova,15,24,1227.3,wta,2026-11-30
-535,Sara Cakarevic,3,9,1226.4,wta,2026-11-30
-536,Berta Bonardi,3,6,1221.8,wta,2026-11-30
-537,Laura Mair,3,10,1217.1,wta,2026-11-30
-538,Aneta Laboutkova,10,15,1216.9,wta,2026-11-30
-539,Stephanie Judith Visscher,5,9,1216.4,wta,2026-11-30
-540,Victoria Hu,4,7,1214.9,wta,2026-11-30
-541,Priska Madelyn Nugroho,6,14,1213.0,wta,2026-11-30
-542,Gina Marie Dittmann,4,10,1212.0,wta,2026-11-30
-543,Mell Elizabeth Reasco Gonzalez,6,11,1205.8,wta,2026-11-30
-544,Astrid Lew Yan Foon,3,11,1205.5,wta,2026-11-30
-545,Carolina Alves,6,17,1203.7,wta,2026-11-30
-546,Alja Senica,3,11,1141.6,wta,2026-11-30
-547,Ekaterina Yashina,4,16,1141.2,wta,2026-11-30
-548,Maria Martinez Vaquero,8,17,1138.6,wta,2026-11-30
+1,Jannik Sinner,44,3,2321.4,atp,2026-12-07
+2,Carlos Alcaraz,49,5,2287.0,atp,2026-12-07
+3,Alexander Zverev,71,20,2120.2,atp,2026-12-07
+4,Alejandro Davidovich Fokina,33,16,2059.1,atp,2026-12-07
+5,Taylor Fritz,47,25,2033.8,atp,2026-12-07
+6,Ben Shelton,47,21,2004.8,atp,2026-12-07
+7,Lorenzo Musetti,33,15,2004.4,atp,2026-12-07
+8,Alex De Minaur,48,23,2003.6,atp,2026-12-07
+9,Daniil Medvedev,54,22,2003.4,atp,2026-12-07
+10,Tommy Paul,49,22,1986.0,atp,2026-12-07
+11,Jiri Lehecka,42,22,1981.9,atp,2026-12-07
+12,Arthur Fils,42,18,1960.9,atp,2026-12-07
+13,Valentin Vacherot,29,19,1956.3,atp,2026-12-07
+14,Sebastian Korda,16,7,1952.9,atp,2026-12-07
+15,Novak Djokovic,21,10,1946.8,atp,2026-12-07
+16,Joao Fonseca,20,13,1939.3,atp,2026-12-07
+17,Casper Ruud,37,22,1936.8,atp,2026-12-07
+18,Rafael Jodar,58,24,1933.7,atp,2026-12-07
+19,Stefanos Tsitsipas,43,23,1926.7,atp,2026-12-07
+20,Frances Tiafoe,45,23,1923.5,atp,2026-12-07
+21,Hubert Hurkacz,40,25,1914.3,atp,2026-12-07
+22,Felix Auger Aliassime,38,20,1905.1,atp,2026-12-07
+23,Alex Michelsen,41,26,1899.7,atp,2026-12-07
+24,Jan Lennard Struff,29,28,1879.8,atp,2026-12-07
+25,Nuno Borges,35,31,1877.4,atp,2026-12-07
+26,Brandon Nakashima,36,23,1877.4,atp,2026-12-07
+27,Learner Tien,34,22,1876.9,atp,2026-12-07
+28,Arthur Gea,49,20,1874.1,atp,2026-12-07
+29,Daniel Merida Aguilar,46,23,1873.5,atp,2026-12-07
+30,Karen Khachanov,28,24,1866.8,atp,2026-12-07
+31,Luca Van Assche,47,26,1865.0,atp,2026-12-07
+32,Matteo Berrettini,25,21,1862.4,atp,2026-12-07
+33,Alexander Bublik,31,22,1860.8,atp,2026-12-07
+34,Alexander Blockx,37,19,1854.5,atp,2026-12-07
+35,Dylan Dietrich,25,7,1852.3,atp,2026-12-07
+36,Jakub Mensik,38,24,1842.8,atp,2026-12-07
+37,Roman Safiullin,39,18,1835.8,atp,2026-12-07
+38,Alex Molcan,38,21,1830.2,atp,2026-12-07
+39,Quentin Halys,40,32,1830.1,atp,2026-12-07
+40,Botic Van De Zandschulp,31,27,1814.6,atp,2026-12-07
+41,Tallon Griekspoor,21,26,1813.9,atp,2026-12-07
+42,Francisco Cerundolo,38,23,1812.2,atp,2026-12-07
+43,Thiago Agustin Tirante,37,26,1811.8,atp,2026-12-07
+44,Rinky Hijikata,40,33,1809.7,atp,2026-12-07
+45,Denis Shapovalov,22,22,1805.4,atp,2026-12-07
+46,Francesco Passaro,33,18,1801.9,atp,2026-12-07
+47,Soon Woo Kwon,34,10,1798.7,atp,2026-12-07
+48,Thiago Seyboth Wild,49,18,1798.6,atp,2026-12-07
+49,Ethan Quinn,24,18,1789.6,atp,2026-12-07
+50,Cameron Norrie,25,26,1788.0,atp,2026-12-07
+51,Arthur Fery,32,21,1785.7,atp,2026-12-07
+52,Mattia Bellucci,42,31,1785.6,atp,2026-12-07
+53,Toby Samuel,49,22,1785.3,atp,2026-12-07
+54,Terence Atmane,24,28,1785.2,atp,2026-12-07
+55,Juan Manuel Cerundolo,39,28,1784.8,atp,2026-12-07
+56,Ignacio Buse,33,25,1780.1,atp,2026-12-07
+57,Titouan Droguet,50,24,1778.1,atp,2026-12-07
+58,Alejandro Tabilo,40,31,1775.5,atp,2026-12-07
+59,Tomas Machac,24,21,1772.0,atp,2026-12-07
+60,Flavio Cobolli,37,31,1771.8,atp,2026-12-07
+61,Andrey Rublev,33,23,1770.3,atp,2026-12-07
+62,Ugo Humbert,29,27,1768.0,atp,2026-12-07
+63,Holger Rune,6,4,1765.3,atp,2026-12-07
+64,Otto Virtanen,46,28,1764.2,atp,2026-12-07
+65,Jerome Kym,31,19,1761.9,atp,2026-12-07
+66,Nishesh Basavareddy,40,19,1761.0,atp,2026-12-07
+67,Luciano Darderi,36,27,1758.4,atp,2026-12-07
+68,Lloyd Harris,40,17,1758.2,atp,2026-12-07
+69,Eliot Spizzirri,7,5,1757.1,atp,2026-12-07
+70,Jenson Brooksby,21,25,1755.8,atp,2026-12-07
+71,Raphael Collignon,36,19,1755.0,atp,2026-12-07
+72,Zizou Bergs,33,30,1753.5,atp,2026-12-07
+73,Clement Chidekh,54,26,1752.9,atp,2026-12-07
+74,Jaume Munar,21,23,1751.0,atp,2026-12-07
+75,Pablo Carreno Busta,32,23,1749.1,atp,2026-12-07
+76,Nikoloz Basilashvili,35,34,1747.5,atp,2026-12-07
+77,Adrian Mannarino,28,37,1746.6,atp,2026-12-07
+78,Yosuke Watanuki,18,13,1746.1,atp,2026-12-07
+79,Mariano Navone,29,27,1744.2,atp,2026-12-07
+80,Kamil Majchrzak,22,23,1740.2,atp,2026-12-07
+81,Bu Yunchaokete,35,21,1738.7,atp,2026-12-07
+82,Yannick Hanfmann,30,26,1737.5,atp,2026-12-07
+83,Facundo Diaz Acosta,53,22,1734.4,atp,2026-12-07
+84,Coleman Wong,51,32,1732.7,atp,2026-12-07
+85,Fabian Marozsan,24,24,1721.8,atp,2026-12-07
+86,Laslo Djere,35,20,1721.2,atp,2026-12-07
+87,Adolfo Daniel Vallejo,46,27,1721.0,atp,2026-12-07
+88,Dino Prizmic,39,22,1720.3,atp,2026-12-07
+89,Benjamin Bonzi,39,30,1720.1,atp,2026-12-07
+90,Daniel Altmaier,28,35,1716.1,atp,2026-12-07
+91,Dalibor Svrcina,40,29,1715.4,atp,2026-12-07
+92,Arthur Rinderknech,21,27,1715.2,atp,2026-12-07
+93,Tomas Martin Etcheverry,29,28,1711.1,atp,2026-12-07
+94,Kyrian Jacquet,38,23,1708.6,atp,2026-12-07
+95,Matej Dodig,40,24,1708.5,atp,2026-12-07
+96,Jacob Fearnley,39,29,1707.9,atp,2026-12-07
+97,Jan Kumstat,23,7,1707.8,atp,2026-12-07
+98,Rei Sakamoto,41,26,1705.0,atp,2026-12-07
+99,Jaime Faria,51,30,1702.9,atp,2026-12-07
+100,Camilo Ugo Carabelli,29,26,1701.9,atp,2026-12-07
+101,Jack Draper,8,7,1698.7,atp,2026-12-07
+102,Emilio Nava,27,21,1694.8,atp,2026-12-07
+103,Jan Choinski,34,24,1693.4,atp,2026-12-07
+104,Borna Gojo,40,18,1692.5,atp,2026-12-07
+105,Andrea Vavassori,7,3,1688.6,atp,2026-12-07
+106,Hamad Medjedovic,22,17,1688.5,atp,2026-12-07
+107,Martin Damm,33,28,1688.1,atp,2026-12-07
+108,Oliver Tarvet,19,7,1688.0,atp,2026-12-07
+109,Lorenzo Sonego,19,25,1687.8,atp,2026-12-07
+110,Jurij Rodionov,47,28,1681.8,atp,2026-12-07
+111,Alexander Ritschard,8,3,1681.7,atp,2026-12-07
+112,Matteo Arnaldi,20,21,1680.3,atp,2026-12-07
+113,Alexei Popyrin,13,23,1678.6,atp,2026-12-07
+114,Zsombor Piros,52,24,1672.5,atp,2026-12-07
+115,Liam Draxl,43,28,1671.2,atp,2026-12-07
+116,Joao Lucas Reis Da Silva,34,27,1670.0,atp,2026-12-07
+117,Leandro Riedi,18,12,1668.7,atp,2026-12-07
+118,Ilia Simakin,39,18,1659.6,atp,2026-12-07
+119,Christopher Oconnell,24,24,1659.6,atp,2026-12-07
+120,Alexander Shevchenko,34,36,1659.5,atp,2026-12-07
+121,Harold Mayot,32,20,1658.3,atp,2026-12-07
+122,Pavel Kotov,30,14,1657.8,atp,2026-12-07
+123,Sascha Gueymard Wayenburg,30,28,1657.8,atp,2026-12-07
+124,Marco Trungelliti,37,30,1653.9,atp,2026-12-07
+125,Arthur Cazaux,3,2,1653.2,atp,2026-12-07
+126,Roman Andres Burruchaga,26,23,1652.4,atp,2026-12-07
+127,Federico Cina,39,28,1643.5,atp,2026-12-07
+128,Mark Lajal,34,24,1643.2,atp,2026-12-07
+129,Zachary Svajda,29,25,1642.7,atp,2026-12-07
+130,Sebastian Baez,39,31,1642.4,atp,2026-12-07
+131,Marton Fucsovics,9,17,1641.8,atp,2026-12-07
+132,Reilly Opelka,6,8,1640.0,atp,2026-12-07
+133,Miomir Kecmanovic,25,32,1640.0,atp,2026-12-07
+134,Michael Zheng,34,21,1639.7,atp,2026-12-07
+135,Chris Rodesch,23,13,1637.6,atp,2026-12-07
+136,Mees Rottgering,20,11,1636.8,atp,2026-12-07
+137,Kilian Feldbausch,37,16,1636.7,atp,2026-12-07
+138,Andrea Guerrieri,29,19,1636.4,atp,2026-12-07
+139,Damir Dzumhur,26,32,1635.7,atp,2026-12-07
+140,Jesper De Jong,28,27,1635.2,atp,2026-12-07
+141,Aleksandar Kovacevic,23,36,1623.5,atp,2026-12-07
+142,Matheus Pucinelli De Almeida,36,21,1623.2,atp,2026-12-07
+143,Gael Monfils,5,10,1622.5,atp,2026-12-07
+144,Gabriel Diallo,12,21,1622.3,atp,2026-12-07
+145,Oleksandr Ovcharenko,8,2,1619.9,atp,2026-12-07
+146,Martin Landaluce,30,32,1619.8,atp,2026-12-07
+147,Marin Cilic,15,19,1618.6,atp,2026-12-07
+148,Sho Shimabukuro,34,31,1617.8,atp,2026-12-07
+149,Pablo Llamas Ruiz,36,21,1617.7,atp,2026-12-07
+150,Patrick Kypson,13,17,1616.9,atp,2026-12-07
+151,Hugo Dellien,54,29,1615.9,atp,2026-12-07
+152,Yibing Wu,27,21,1615.7,atp,2026-12-07
+153,Moise Kouame,23,24,1614.3,atp,2026-12-07
+154,Pedro Martinez,36,31,1611.9,atp,2026-12-07
+155,Adam Walton,40,33,1607.6,atp,2026-12-07
+156,Clement Tabur,37,29,1607.3,atp,2026-12-07
+157,Tristan Boyer,29,21,1604.8,atp,2026-12-07
+158,Inaki Montes De La Torre,25,16,1604.4,atp,2026-12-07
+159,Sebastian Gorzny,16,12,1603.3,atp,2026-12-07
+160,Dominic Stricker,16,12,1602.4,atp,2026-12-07
+161,Corentin Moutet,12,22,1601.8,atp,2026-12-07
+162,Tom Gentzsch,43,28,1601.3,atp,2026-12-07
+163,Luka Mikrut,23,13,1601.2,atp,2026-12-07
+164,Billy Harris,31,37,1600.6,atp,2026-12-07
+165,James Duckworth,28,32,1599.4,atp,2026-12-07
+166,Mika Brunold,24,14,1597.6,atp,2026-12-07
+167,Gabriel Debru,12,4,1597.5,atp,2026-12-07
+168,Daniel Vallejo,3,1,1597.2,atp,2026-12-07
+169,Cristian Garin,11,17,1596.5,atp,2026-12-07
+170,Matteo Martineau,27,24,1596.4,atp,2026-12-07
+171,Vit Kopriva,27,32,1595.8,atp,2026-12-07
+172,Grigor Dimitrov,13,21,1592.9,atp,2026-12-07
+173,Hugo Gaston,35,33,1590.2,atp,2026-12-07
+174,Sebastian Ofner,29,25,1589.4,atp,2026-12-07
+175,Nikolas Sanchez Izquierdo,40,28,1588.8,atp,2026-12-07
+176,Jordan Thompson,3,2,1588.8,atp,2026-12-07
+177,Lukas Neumayer,42,28,1586.9,atp,2026-12-07
+178,Nicolai Budkov Kjaer,35,36,1586.8,atp,2026-12-07
+179,Jay Dylan Hara Friend,28,17,1586.6,atp,2026-12-07
+180,Lukas Klein,4,3,1585.6,atp,2026-12-07
+181,Marvin Moeller,29,14,1585.0,atp,2026-12-07
+182,Gustavo Heide,43,25,1584.2,atp,2026-12-07
+183,Andres Andrade,34,26,1582.7,atp,2026-12-07
+184,Abedallah Shelbayh,23,26,1582.1,atp,2026-12-07
+185,Juan Manuel La Serna,45,24,1581.2,atp,2026-12-07
+186,Taro Daniel,32,20,1581.2,atp,2026-12-07
+187,Pierre Hugues Herbert,22,22,1577.6,atp,2026-12-07
+188,Stefan Kozlov,27,26,1575.5,atp,2026-12-07
+189,Aidan Mayo,25,18,1574.8,atp,2026-12-07
+190,Felix Balshaw,24,16,1574.2,atp,2026-12-07
+191,Ilya Ivashka,23,14,1574.2,atp,2026-12-07
+192,Valerio Aboian,31,23,1572.0,atp,2026-12-07
+193,Marcos Giron,26,31,1571.9,atp,2026-12-07
+194,Giovanni Mpetshi Perricard,17,24,1571.7,atp,2026-12-07
+195,Jack Pinnington Jones,23,23,1571.6,atp,2026-12-07
+196,Bernard Tomic,35,27,1570.9,atp,2026-12-07
+197,Darwin Blanch,37,31,1570.6,atp,2026-12-07
+198,Jason Kubler,6,3,1570.3,atp,2026-12-07
+199,Kei Nishikori,7,10,1570.1,atp,2026-12-07
+200,Luka Talan Lopatic,4,1,1569.5,atp,2026-12-07
+201,Felipe Meligeni Alves,23,22,1567.4,atp,2026-12-07
+202,Omar Jasika,22,22,1566.3,atp,2026-12-07
+203,Dane Sweeny,37,28,1566.2,atp,2026-12-07
+204,Marc Andrea Huesler,16,15,1565.7,atp,2026-12-07
+205,Federico Agustin Gomez,25,24,1565.6,atp,2026-12-07
+206,Aleksandar Vukic,26,31,1565.1,atp,2026-12-07
+207,Michele Ribecai,29,25,1564.6,atp,2026-12-07
+208,Matyas Fuele,3,2,1563.7,atp,2026-12-07
+209,Giorgio Tabacco,5,3,1563.4,atp,2026-12-07
+210,Max Basing,16,9,1563.1,atp,2026-12-07
+211,Shunsuke Mitsui,4,2,1562.2,atp,2026-12-07
+212,Guido Ivan Justo,47,29,1561.2,atp,2026-12-07
+213,Arthur Bouquier,4,5,1560.6,atp,2026-12-07
+214,Svyatoslav Gulin,17,15,1560.5,atp,2026-12-07
+215,Henrique Rocha,38,28,1560.2,atp,2026-12-07
+216,Tristan Schoolkate,42,32,1557.9,atp,2026-12-07
+217,Vilius Gaubas,33,30,1557.2,atp,2026-12-07
+218,Lucas Poullain,14,10,1554.3,atp,2026-12-07
+219,Marat Sharipov,19,14,1553.0,atp,2026-12-07
+220,Cruz Hewitt,12,10,1551.9,atp,2026-12-07
+221,Marco Cecchinato,43,32,1551.2,atp,2026-12-07
+222,Stan Wawrinka,11,26,1549.9,atp,2026-12-07
+223,Michael Mmoh,34,23,1548.2,atp,2026-12-07
+224,Thomas Faurel,24,23,1547.1,atp,2026-12-07
+225,Elmer Moller,31,31,1546.3,atp,2026-12-07
+226,Sander Jong,4,3,1546.2,atp,2026-12-07
+227,Lui Maxted,13,9,1546.1,atp,2026-12-07
+228,Guy Den Ouden,15,19,1545.5,atp,2026-12-07
+229,Edas Butvilas,32,30,1542.4,atp,2026-12-07
+230,Valentin Royer,25,33,1541.7,atp,2026-12-07
+231,Juncheng Shang,9,13,1541.5,atp,2026-12-07
+232,Jordan Lee,4,3,1539.7,atp,2026-12-07
+233,Dusan Lajovic,29,30,1539.2,atp,2026-12-07
+234,George Loffhagen,9,9,1538.4,atp,2026-12-07
+235,J J Wolf,17,14,1538.4,atp,2026-12-07
+236,Roberto Bautista Agut,9,19,1538.3,atp,2026-12-07
+237,Maxim Mrva,33,28,1538.0,atp,2026-12-07
+238,Kimmer Coppejans,37,31,1537.4,atp,2026-12-07
+239,Luis Carlos Alvarez,7,3,1537.3,atp,2026-12-07
+240,Rodrigo Pacheco Mendez,28,21,1535.8,atp,2026-12-07
+241,Luca Nardi,17,22,1535.3,atp,2026-12-07
+242,Philip Henning,26,20,1534.6,atp,2026-12-07
+243,Timo Legout,16,9,1533.9,atp,2026-12-07
+244,Daniil Glinka,35,34,1531.7,atp,2026-12-07
+245,Seong Chan Hong,3,6,1530.9,atp,2026-12-07
+246,Filip Misolic,10,11,1529.5,atp,2026-12-07
+247,Keegan Rice,5,5,1529.2,atp,2026-12-07
+248,Max Alcala Gurri,35,17,1529.1,atp,2026-12-07
+249,Keisuke Saitoh,3,1,1528.9,atp,2026-12-07
+250,Daniel Milavsky,21,20,1528.0,atp,2026-12-07
+251,Daniel Masur,8,9,1526.2,atp,2026-12-07
+252,Henry Searle,19,13,1525.8,atp,2026-12-07
+253,Tuncay Duran,7,5,1524.9,atp,2026-12-07
+254,Vitaliy Sachko,28,28,1522.9,atp,2026-12-07
+255,Spencer Johnson,8,6,1522.3,atp,2026-12-07
+256,Thijs Boogaard,4,5,1521.9,atp,2026-12-07
+257,Alexandre Muller,20,30,1521.9,atp,2026-12-07
+258,Sebastian Dominko,5,3,1520.9,atp,2026-12-07
+259,Genaro Alberto Olivieri,32,33,1519.6,atp,2026-12-07
+260,Shintaro Mochizuki,25,39,1518.2,atp,2026-12-07
+261,Nerman Fatic,9,11,1516.5,atp,2026-12-07
+262,Stefanos Sakellaridis,39,29,1516.5,atp,2026-12-07
+263,Aziz Dougaz,13,15,1516.2,atp,2026-12-07
+264,Yanki Erel,14,11,1515.7,atp,2026-12-07
+265,Pedro Vives Marcos,9,6,1515.0,atp,2026-12-07
+266,Luka Pavlovic,27,27,1514.0,atp,2026-12-07
+267,Hazem Naw,3,2,1513.4,atp,2026-12-07
+268,Sumit Nagal,27,30,1513.2,atp,2026-12-07
+269,Andrea Pellegrino,31,26,1511.4,atp,2026-12-07
+270,Christoph Negritu,5,4,1510.9,atp,2026-12-07
+271,Franco Roncadelli,39,26,1510.7,atp,2026-12-07
+272,Nicolas Mejia,33,29,1510.6,atp,2026-12-07
+273,Bryce Nakashima,3,3,1509.8,atp,2026-12-07
+274,Lautaro Midon,40,27,1509.5,atp,2026-12-07
+275,August Holmgren,32,33,1509.5,atp,2026-12-07
+276,Yi Zhou,28,26,1508.4,atp,2026-12-07
+277,Stefano Travaglia,30,30,1508.4,atp,2026-12-07
+278,Gonzalo Bueno,39,32,1508.4,atp,2026-12-07
+279,Nicolas Kicker,26,25,1508.1,atp,2026-12-07
+280,Thanasi Kokkinakis,4,7,1507.0,atp,2026-12-07
+281,Benjamin Hassan,17,19,1505.8,atp,2026-12-07
+282,Jonas Forejtek,21,23,1505.5,atp,2026-12-07
+283,Juan Carlos Prado Angelo,34,29,1505.5,atp,2026-12-07
+284,Maks Kasnikowski,28,29,1502.4,atp,2026-12-07
+285,Paul Inchauspe,7,4,1502.0,atp,2026-12-07
+286,Diego Dedura Palomero,32,29,1499.4,atp,2026-12-07
+287,Andre Ilagan,30,26,1499.3,atp,2026-12-07
+288,Matisse Bobichon,5,5,1499.2,atp,2026-12-07
+289,Mikhail Kukushkin,17,17,1497.7,atp,2026-12-07
+290,Timofey Skatov,33,30,1496.6,atp,2026-12-07
+291,Facundo Mena,27,24,1496.0,atp,2026-12-07
+292,Tommaso Compagnucci,11,7,1494.6,atp,2026-12-07
+293,Igor Ribeiro Marcondes,24,21,1494.4,atp,2026-12-07
+294,Alejo Sanchez Quilez,16,18,1493.1,atp,2026-12-07
+295,Francesco Maestrelli,25,32,1492.9,atp,2026-12-07
+296,Hyeon Chung,5,7,1492.2,atp,2026-12-07
+297,Alejandro Moro Canas,34,28,1491.0,atp,2026-12-07
+298,Giulio Zeppieri,4,5,1490.9,atp,2026-12-07
+299,Francisco Comesana,22,30,1489.2,atp,2026-12-07
+300,Diego Duran,3,2,1489.2,atp,2026-12-07
+301,Stefan Dostanic,18,11,1488.3,atp,2026-12-07
+302,Norbert Gombos,15,21,1487.9,atp,2026-12-07
+303,Henry Bernet,9,16,1487.8,atp,2026-12-07
+304,Matthew William Donald,13,10,1487.0,atp,2026-12-07
+305,Felix Gill,30,27,1486.7,atp,2026-12-07
+306,Charles Broom,19,19,1486.4,atp,2026-12-07
+307,Radu David Turcanu,3,2,1486.2,atp,2026-12-07
+308,Thiago Monteiro,27,24,1485.7,atp,2026-12-07
+309,Cosme Rolland De Ravel,5,4,1484.9,atp,2026-12-07
+310,Adrian Andreev,7,4,1484.6,atp,2026-12-07
+311,Joaquin Aguilar Cardozo,14,14,1484.5,atp,2026-12-07
+312,Jamie Mackenzie,4,6,1484.5,atp,2026-12-07
+313,Daniel Rincon,30,28,1483.6,atp,2026-12-07
+314,Carlo Alberto Caniato,21,21,1481.8,atp,2026-12-07
+315,Alibek Kachmazov,6,4,1479.6,atp,2026-12-07
+316,Gavin Young,6,3,1477.7,atp,2026-12-07
+317,Giles Hussey,16,13,1477.1,atp,2026-12-07
+318,Ryan Seggerman,7,5,1476.7,atp,2026-12-07
+319,Max Hans Rehberg,24,23,1476.6,atp,2026-12-07
+320,Quinn Vandecasteele,7,7,1476.2,atp,2026-12-07
+321,Yu Hsiou Hsu,23,26,1475.6,atp,2026-12-07
+322,Lilian Marmousez,4,4,1474.3,atp,2026-12-07
+323,Kriish Tyagi,4,2,1473.4,atp,2026-12-07
+324,Remy Bertola,28,32,1473.4,atp,2026-12-07
+325,Tibo Colson,6,5,1472.8,atp,2026-12-07
+326,Emilien Demanet,3,2,1472.3,atp,2026-12-07
+327,Dhakshineswar Suresh,13,11,1472.2,atp,2026-12-07
+328,Kasidit Samrej,18,16,1471.8,atp,2026-12-07
+329,Alex Bolt,27,25,1471.4,atp,2026-12-07
+330,Rio Noguchi,34,26,1471.3,atp,2026-12-07
+331,Nicolas Jarry,7,12,1471.0,atp,2026-12-07
+332,Oliver Crawford,14,14,1470.9,atp,2026-12-07
+333,Carlos Maria Zarate,15,17,1470.5,atp,2026-12-07
+334,Juan Pablo Varillas,33,28,1469.1,atp,2026-12-07
+335,Leo Borg,4,4,1467.5,atp,2026-12-07
+336,Peter Makk,5,5,1467.1,atp,2026-12-07
+337,Enrico Dalla Valle,25,24,1467.0,atp,2026-12-07
+338,Zhizhen Zhang,18,27,1465.3,atp,2026-12-07
+339,Masamichi Imamura,14,17,1465.3,atp,2026-12-07
+340,Justin Boulais,11,15,1464.5,atp,2026-12-07
+341,Alex Barrena,32,33,1464.4,atp,2026-12-07
+342,Max Houkes,14,19,1464.0,atp,2026-12-07
+343,Massimo Giunta,12,14,1463.6,atp,2026-12-07
+344,Ugo Blanchet,18,27,1462.5,atp,2026-12-07
+345,Oriol Roca Batalla,17,21,1462.1,atp,2026-12-07
+346,Duncan Chan,5,9,1462.0,atp,2026-12-07
+347,Khololwam Montsi,3,3,1461.7,atp,2026-12-07
+348,Samuele Pieri,11,16,1459.0,atp,2026-12-07
+349,Max Purcell,6,5,1458.0,atp,2026-12-07
+350,Joel Schwaerzler,36,32,1457.7,atp,2026-12-07
+351,Li Tu,15,13,1457.5,atp,2026-12-07
+352,Jack Kennedy,12,12,1457.4,atp,2026-12-07
+353,Harry Wendelken,30,26,1457.3,atp,2026-12-07
+354,Alexis Galarneau,37,31,1455.3,atp,2026-12-07
+355,Jie Cui,14,20,1455.1,atp,2026-12-07
+356,Liam Broady,30,27,1454.1,atp,2026-12-07
+357,Eero Vasa,5,9,1453.1,atp,2026-12-07
+358,Nick Hardt,19,15,1452.4,atp,2026-12-07
+359,Philip Sekulic,15,17,1452.3,atp,2026-12-07
+360,Yunseong Chung,3,3,1451.5,atp,2026-12-07
+361,Cezar Cretu,18,17,1451.1,atp,2026-12-07
+362,Mats Rosenkranz,3,3,1450.6,atp,2026-12-07
+363,Buvaysar Gadamauri,23,20,1449.7,atp,2026-12-07
+364,Tomas Barrios Vera,30,33,1447.6,atp,2026-12-07
+365,Luis Guto Miguel,15,12,1447.5,atp,2026-12-07
+366,Braden Shick,18,17,1447.5,atp,2026-12-07
+367,Martin Krumich,28,27,1445.1,atp,2026-12-07
+368,Chun Hsin Tseng,27,27,1444.6,atp,2026-12-07
+369,Murphy Cassone,16,24,1444.2,atp,2026-12-07
+370,Colton Smith,25,26,1444.1,atp,2026-12-07
+371,Manish Sureshkumar,3,4,1443.3,atp,2026-12-07
+372,Axel Nefve,4,2,1440.8,atp,2026-12-07
+373,Joshua Sheehy,3,3,1440.4,atp,2026-12-07
+374,Hayato Matsuoka,21,25,1439.5,atp,2026-12-07
+375,Rudolf Molleker,5,6,1438.6,atp,2026-12-07
+376,Anton Matusevich,8,10,1438.5,atp,2026-12-07
+377,Yaroslav Demin,7,6,1438.3,atp,2026-12-07
+378,Moez Echargui,17,35,1438.0,atp,2026-12-07
+379,Mackenzie Mcdonald,17,27,1437.8,atp,2026-12-07
+380,Christian Langmo,13,18,1437.4,atp,2026-12-07
+381,Gauthier Onclin,24,23,1436.3,atp,2026-12-07
+382,Michael Vrbensky,3,4,1435.9,atp,2026-12-07
+383,Henri Squire,20,26,1435.8,atp,2026-12-07
+384,Nikolai Barsukov,3,4,1435.0,atp,2026-12-07
+385,Mario Gonzalez Fernandez,3,3,1432.8,atp,2026-12-07
+386,Dali Blanch,24,19,1432.2,atp,2026-12-07
+387,Pol Martin Tiffon,29,25,1429.7,atp,2026-12-07
+388,Naoya Honda,8,8,1429.3,atp,2026-12-07
+389,Robin Catry,4,7,1429.0,atp,2026-12-07
+390,Hamish Stewart,12,9,1428.3,atp,2026-12-07
+391,Dimitar Kuzmanov,20,24,1427.7,atp,2026-12-07
+392,Yuta Shimizu,22,22,1427.3,atp,2026-12-07
+393,James Trotter,9,15,1426.8,atp,2026-12-07
+394,Luca Potenza,4,7,1426.4,atp,2026-12-07
+395,Mathys Erhard,14,18,1425.4,atp,2026-12-07
+396,Roberto Carballes Baena,22,24,1425.3,atp,2026-12-07
+397,Alexander Donski,7,6,1425.1,atp,2026-12-07
+398,Miguel Tobon,16,22,1424.9,atp,2026-12-07
+399,Carlos Sanchez Jover,16,20,1423.6,atp,2026-12-07
+400,Timofei Derepasko,3,3,1423.0,atp,2026-12-07
+401,Patrick Maloney,4,6,1422.4,atp,2026-12-07
+402,Milos Karol,5,7,1421.7,atp,2026-12-07
+403,Mitchell Krueger,12,21,1420.3,atp,2026-12-07
+404,Ryo Tabata,3,4,1420.2,atp,2026-12-07
+405,Stefan Palosi,7,8,1419.9,atp,2026-12-07
+406,Andres Santamarta Roig,4,6,1418.4,atp,2026-12-07
+407,Yanaki Milev,10,8,1417.6,atp,2026-12-07
+408,Akira Santillan,18,21,1417.1,atp,2026-12-07
+409,Max Dahlin,3,5,1416.3,atp,2026-12-07
+410,Johannus Monday,16,14,1416.3,atp,2026-12-07
+411,Eduardo Ribeiro,20,24,1415.6,atp,2026-12-07
+412,Gijs Brouwer,6,7,1414.4,atp,2026-12-07
+413,Alan Magadan,12,15,1414.3,atp,2026-12-07
+414,Daniil Ostapenkov,6,6,1411.9,atp,2026-12-07
+415,Petr Nesterov,14,13,1411.1,atp,2026-12-07
+416,Benjamin Pietri,3,4,1410.8,atp,2026-12-07
+417,David Jorda Sanchis,20,25,1409.6,atp,2026-12-07
+418,Gianluca Cadenasso,21,22,1408.0,atp,2026-12-07
+419,Ozan Baris,5,8,1407.2,atp,2026-12-07
+420,Calvin Hemery,25,26,1407.2,atp,2026-12-07
+421,Frederico Ferreira Silva,19,25,1407.0,atp,2026-12-07
+422,Karim Bennani,6,7,1406.6,atp,2026-12-07
+423,Alex Martinez,6,7,1405.8,atp,2026-12-07
+424,Ioannis Xilas,10,12,1405.5,atp,2026-12-07
+425,Filippo Romano,22,22,1404.6,atp,2026-12-07
+426,Jack Loge,4,4,1404.3,atp,2026-12-07
+427,Jay Clarke,25,30,1403.4,atp,2026-12-07
+428,Fajing Sun,31,30,1403.2,atp,2026-12-07
+429,Lorenzo Giustino,32,34,1402.2,atp,2026-12-07
+430,Izan Almazan Valiente,7,8,1398.9,atp,2026-12-07
+431,Andrej Nedic,25,21,1398.0,atp,2026-12-07
+432,Zdenek Kolar,28,35,1397.7,atp,2026-12-07
+433,David Goffin,3,12,1396.7,atp,2026-12-07
+434,Eliakim Coulibaly,14,13,1395.8,atp,2026-12-07
+435,Ryan Peniston,5,10,1395.8,atp,2026-12-07
+436,Olle Wallin,8,13,1393.0,atp,2026-12-07
+437,Juan Cruz Martin Manzano,14,16,1392.8,atp,2026-12-07
+438,Keegan Smith,30,30,1392.5,atp,2026-12-07
+439,Federico Bondioli,16,19,1391.7,atp,2026-12-07
+440,Daniel Elahi Galan,19,28,1391.0,atp,2026-12-07
+441,Lukas Pokorny,3,6,1390.2,atp,2026-12-07
+442,Nicolas Zanellato,3,4,1389.3,atp,2026-12-07
+443,Mika Petkovic,6,14,1389.2,atp,2026-12-07
+444,Benito Sanchez Martinez,4,6,1388.4,atp,2026-12-07
+445,Erik Arutiunian,4,6,1387.7,atp,2026-12-07
+446,Juan Bautista Torres,24,27,1387.1,atp,2026-12-07
+447,Yannick Alexandrescou,3,5,1387.1,atp,2026-12-07
+448,Radu Mihai Papoe,10,9,1386.1,atp,2026-12-07
+449,Corentin Denolly,4,8,1385.9,atp,2026-12-07
+450,Duje Ajdukovic,16,22,1385.8,atp,2026-12-07
+451,Hynek Barton,27,28,1385.4,atp,2026-12-07
+452,Miguel Damas,20,28,1385.2,atp,2026-12-07
+453,Dusan Obradovic,3,3,1385.2,atp,2026-12-07
+454,Luca Staeheli,6,8,1384.3,atp,2026-12-07
+455,Johan Alexander Rodriguez Rodriguez,5,6,1383.0,atp,2026-12-07
+456,Elias Ymer,17,27,1382.9,atp,2026-12-07
+457,Patrick Brady,4,4,1382.8,atp,2026-12-07
+458,Lucas Andrade Da Silva,6,8,1382.6,atp,2026-12-07
+459,Bor Artnak,5,6,1382.4,atp,2026-12-07
+460,Lorenzo Claverie,4,5,1381.6,atp,2026-12-07
+461,Santiago Fa Rodriguez Taverna,12,18,1381.4,atp,2026-12-07
+462,Alastair Gray,19,21,1380.6,atp,2026-12-07
+463,Alex Marti Pujolras,3,6,1380.3,atp,2026-12-07
+464,Conner Huertas Del Pino,7,7,1379.2,atp,2026-12-07
+465,Blake Ellis,16,16,1378.6,atp,2026-12-07
+466,Oleksii Krutykh,5,10,1378.2,atp,2026-12-07
+467,Max Schoenhaus,16,19,1378.1,atp,2026-12-07
+468,Hugo Grenier,11,22,1378.0,atp,2026-12-07
+469,Ryan Nijboer,7,9,1377.7,atp,2026-12-07
+470,Marc Polmans,5,9,1377.1,atp,2026-12-07
+471,Georgii Kravchenko,9,12,1376.6,atp,2026-12-07
+472,Carlos Taberner,9,13,1374.5,atp,2026-12-07
+473,Sandro Kopp,19,27,1374.2,atp,2026-12-07
+474,Stefano Napolitano,17,19,1373.6,atp,2026-12-07
+475,Yasutaka Uchiyama,9,9,1373.6,atp,2026-12-07
+476,Johan Nikles,8,11,1373.4,atp,2026-12-07
+477,Francesco Forti,14,18,1373.4,atp,2026-12-07
+478,Raul Brancaccio,27,29,1372.7,atp,2026-12-07
+479,Ivan Ivanov,9,15,1372.2,atp,2026-12-07
+480,Gilles Arnaud Bailly,15,26,1371.5,atp,2026-12-07
+481,Marko Topo,8,18,1371.5,atp,2026-12-07
+482,Federico Coria,9,15,1371.4,atp,2026-12-07
+483,Petr Bar Biryukov,25,27,1370.7,atp,2026-12-07
+484,Mili Poljicak,16,18,1370.2,atp,2026-12-07
+485,Nicolas Moreno De Alboran,3,7,1369.6,atp,2026-12-07
+486,Gerard Campana Lee,7,9,1369.1,atp,2026-12-07
+487,Moerani Bouzige,5,11,1368.7,atp,2026-12-07
+488,Matias Soto,26,22,1368.2,atp,2026-12-07
+489,Carl Emil Overbeck,4,11,1367.7,atp,2026-12-07
+490,Sebastian Sorger,3,6,1365.2,atp,2026-12-07
+491,Kai Wehnelt,3,7,1364.5,atp,2026-12-07
+492,Trevor Svajda,7,15,1364.3,atp,2026-12-07
+493,Laurent Lokoli,6,11,1364.1,atp,2026-12-07
+494,Hunter Heck,3,4,1363.4,atp,2026-12-07
+495,Semen Pankin,8,12,1361.6,atp,2026-12-07
+496,Alexander Vasilev,6,9,1361.1,atp,2026-12-07
+497,Tiago Torres,4,9,1361.1,atp,2026-12-07
+498,Arthur Weber,7,9,1359.5,atp,2026-12-07
+499,Radu Albot,8,11,1358.7,atp,2026-12-07
+500,Pedro Boscardin Dias,25,31,1358.5,atp,2026-12-07
+501,Pavel Lagutin,3,6,1358.4,atp,2026-12-07
+502,Enzo Aguiard,7,9,1358.1,atp,2026-12-07
+503,Ognjen Milic,18,20,1355.9,atp,2026-12-07
+504,Alex Rybakov,6,12,1353.1,atp,2026-12-07
+505,Filip Jeff Planinsek,5,5,1348.5,atp,2026-12-07
+506,Andres Martin,20,28,1348.0,atp,2026-12-07
+507,Khumoun Sultanov,7,7,1347.4,atp,2026-12-07
+508,Maxime Chazal,5,9,1347.4,atp,2026-12-07
+509,Gabriele Piraino,9,16,1346.9,atp,2026-12-07
+510,Florent Bax,20,19,1344.4,atp,2026-12-07
+511,Mert Alkaya,15,18,1343.7,atp,2026-12-07
+512,Justin Engel,6,14,1343.5,atp,2026-12-07
+513,Ivan Gakhov,8,10,1343.4,atp,2026-12-07
+514,Javier Barranco Cosano,5,8,1341.6,atp,2026-12-07
+515,Lorenzo Carboni,5,13,1341.5,atp,2026-12-07
+516,Leo Raquillet,4,6,1340.4,atp,2026-12-07
+517,Ergi Kirkin,3,7,1339.0,atp,2026-12-07
+518,Tiago Pereira,10,26,1338.8,atp,2026-12-07
+519,Robin Bertrand,10,16,1338.4,atp,2026-12-07
+520,Ivan Marrero Curbelo,9,10,1338.2,atp,2026-12-07
+521,Jacopo Vasami,11,17,1338.0,atp,2026-12-07
+522,Petr Brunclik,13,15,1337.8,atp,2026-12-07
+523,Gonzalo Villanueva,20,27,1337.8,atp,2026-12-07
+524,Lucio Ratti,10,13,1337.7,atp,2026-12-07
+525,Geoffrey Blancaneaux,9,19,1337.5,atp,2026-12-07
+526,Antoine Ghibaudo,13,15,1334.9,atp,2026-12-07
+527,Marek Gengel,8,8,1334.3,atp,2026-12-07
+528,Paul Jubb,9,12,1332.2,atp,2026-12-07
+529,Andrea Collarini,9,11,1331.5,atp,2026-12-07
+530,Hiroki Moriya,12,15,1328.8,atp,2026-12-07
+531,Max Wiskandt,9,14,1328.4,atp,2026-12-07
+532,Dan Martin,4,8,1327.7,atp,2026-12-07
+533,Tung Lin Wu,12,15,1327.3,atp,2026-12-07
+534,Daniel Michalski,15,21,1326.7,atp,2026-12-07
+535,Alec Beckley,3,4,1325.2,atp,2026-12-07
+536,Gabriel Ghetu,3,8,1323.7,atp,2026-12-07
+537,Hernan Casanova,16,16,1320.0,atp,2026-12-07
+538,Colin Sinclair,3,6,1317.6,atp,2026-12-07
+539,Vadym Ursu,6,11,1316.1,atp,2026-12-07
+540,Ignacio Monzon,4,8,1315.8,atp,2026-12-07
+541,Lorenzo Angelini,4,7,1314.2,atp,2026-12-07
+542,Beibit Zhukayev,9,13,1313.4,atp,2026-12-07
+543,Yusuke Takahashi,3,6,1310.3,atp,2026-12-07
+544,Juan Alejandro Hernandez Serrano,9,17,1309.9,atp,2026-12-07
+545,Luciano Emanuel Ambrogi,16,19,1307.9,atp,2026-12-07
+546,Raphael Perot,6,13,1306.9,atp,2026-12-07
+547,Arda Azkara,4,6,1305.1,atp,2026-12-07
+548,Federico Iannaccone,5,7,1303.3,atp,2026-12-07
+549,Matthew Dellavedova,6,12,1302.3,atp,2026-12-07
+550,Karl Poling,5,10,1302.0,atp,2026-12-07
+551,Sergey Fomin,18,20,1302.0,atp,2026-12-07
+552,Melios Efstathiou,3,7,1301.9,atp,2026-12-07
+553,Olukayode Alafia Damina Ayeni,8,13,1301.7,atp,2026-12-07
+554,Florian Broska,11,12,1301.0,atp,2026-12-07
+555,Sasi Kumar Mukund,4,7,1300.6,atp,2026-12-07
+556,Cannon Kingsley,7,11,1297.3,atp,2026-12-07
+557,Anton Shepp,3,9,1296.5,atp,2026-12-07
+558,Kaichi Uchida,12,28,1295.8,atp,2026-12-07
+559,Niels Mcdonald,8,15,1294.3,atp,2026-12-07
+560,James Mccabe,15,25,1293.7,atp,2026-12-07
+561,Blaise Bicknell,12,20,1293.6,atp,2026-12-07
+562,San Hui Sin,3,8,1293.6,atp,2026-12-07
+563,Filip Cristian Jianu,10,22,1293.3,atp,2026-12-07
+564,Edward Winter,14,19,1291.7,atp,2026-12-07
+565,Kenta Miyoshi,10,13,1291.1,atp,2026-12-07
+566,Jelle Sels,4,10,1290.3,atp,2026-12-07
+567,Manas Dhamne,15,22,1290.3,atp,2026-12-07
+568,Robert Strombachs,5,11,1286.7,atp,2026-12-07
+569,Pierluigi Basile,6,12,1285.1,atp,2026-12-07
+570,Garrett Johns,8,16,1284.4,atp,2026-12-07
+571,Filip Peliwo,4,9,1284.2,atp,2026-12-07
+572,Andrew Fenty,4,12,1283.7,atp,2026-12-07
+573,Tyler Zink,12,23,1282.3,atp,2026-12-07
+574,Luca Castelnuovo,7,14,1280.3,atp,2026-12-07
+575,Maximus Jones,13,20,1278.2,atp,2026-12-07
+576,Niels Visker,9,15,1277.5,atp,2026-12-07
+577,Jake Delaney,5,17,1276.5,atp,2026-12-07
+578,Samuel Heredia,6,11,1274.9,atp,2026-12-07
+579,Ryan Dickerson,4,6,1274.5,atp,2026-12-07
+580,Viktor Durasovic,5,16,1273.4,atp,2026-12-07
+581,Andrej Martin,7,13,1271.3,atp,2026-12-07
+582,Constantin Bittoun Kouzmine,6,12,1269.8,atp,2026-12-07
+583,Mitsuki Wei Kang Leong,10,16,1269.7,atp,2026-12-07
+584,Oleg Prihodko,6,11,1263.6,atp,2026-12-07
+585,Alexandr Binda,8,14,1261.5,atp,2026-12-07
+586,Amit Vales,4,8,1260.5,atp,2026-12-07
+587,Murkel Alejandro Dellien Velasco,15,22,1259.9,atp,2026-12-07
+588,Juan Pablo Ficovich,14,27,1258.2,atp,2026-12-07
+589,Nicolas Villalon,4,7,1254.6,atp,2026-12-07
+590,Joao Eduardo Schiessl,4,12,1252.0,atp,2026-12-07
+591,Dan Added,8,22,1247.0,atp,2026-12-07
+592,Gabi Adrian Boitan,5,11,1245.9,atp,2026-12-07
+593,Michael Geerts,12,23,1243.5,atp,2026-12-07
+594,Franco Ribero,3,7,1243.0,atp,2026-12-07
+595,Tai Sach,3,7,1239.4,atp,2026-12-07
+596,Franco Agamenone,18,26,1234.7,atp,2026-12-07
+597,Patrick Zahraj,5,14,1227.0,atp,2026-12-07
+598,Daniel Dutra Da Silva,5,18,1220.0,atp,2026-12-07
+599,Thiago Cigarran,4,11,1208.8,atp,2026-12-07
+600,Paulo Andre Saraiva Dos Santos,7,14,1207.8,atp,2026-12-07
+601,Juan Estevez,8,18,1202.6,atp,2026-12-07
+602,Denis Yevseyev,8,16,1199.7,atp,2026-12-07
+603,Maximo Zeitune,3,12,1199.3,atp,2026-12-07
+604,Lorenzo Joaquin Rodriguez,6,13,1188.0,atp,2026-12-07
+605,Koki Matsuda,6,14,1168.9,atp,2026-12-07
+606,Alvaro Guillen Meza,14,28,1148.3,atp,2026-12-07
+607,Pedro Sakamoto,4,18,1133.7,atp,2026-12-07
+608,Bruno Fernandez,3,16,1115.1,atp,2026-12-07
+609,Dominik Palan,4,12,1108.1,atp,2026-12-07
+1,Elena Rybakina,54,14,2166.9,wta,2026-12-07
+2,Mirra Andreeva,55,16,2146.3,wta,2026-12-07
+3,Coco Gauff,50,16,2146.0,wta,2026-12-07
+4,Linda Noskova,42,17,2091.9,wta,2026-12-07
+5,Jessica Pegula,52,16,2086.5,wta,2026-12-07
+6,Iga Swiatek,42,16,2072.4,wta,2026-12-07
+7,Qinwen Zheng,25,14,2050.7,wta,2026-12-07
+8,Elina Svitolina,53,19,2035.2,wta,2026-12-07
+9,Diana Shnaider,39,23,2034.6,wta,2026-12-07
+10,Karolina Muchova,43,14,2032.8,wta,2026-12-07
+11,Naomi Osaka,31,13,2017.3,wta,2026-12-07
+12,Aryna Sabalenka,48,13,2012.1,wta,2026-12-07
+13,Alexandra Eala,48,25,1974.4,wta,2026-12-07
+14,Victoria Mboko,24,10,1971.4,wta,2026-12-07
+15,Maja Chwalinska,39,17,1965.3,wta,2026-12-07
+16,Iva Jovic,42,22,1962.0,wta,2026-12-07
+17,Madison Keys,35,15,1960.8,wta,2026-12-07
+18,Leylah Fernandez,31,27,1960.3,wta,2026-12-07
+19,Amanda Anisimova,22,12,1952.6,wta,2026-12-07
+20,Emma Navarro,25,20,1945.6,wta,2026-12-07
+21,Marta Kostyuk,36,15,1942.3,wta,2026-12-07
+22,Taylor Townsend,22,13,1927.0,wta,2026-12-07
+23,Sonay Kartal,21,10,1926.8,wta,2026-12-07
+24,Marie Bouzkova,37,23,1916.7,wta,2026-12-07
+25,Katerina Siniakova,23,19,1912.3,wta,2026-12-07
+26,Ann Li,32,27,1907.7,wta,2026-12-07
+27,Hailey Baptiste,18,13,1906.8,wta,2026-12-07
+28,Nikola Bartunkova,39,23,1905.8,wta,2026-12-07
+29,Anna Kalinskaya,27,19,1903.8,wta,2026-12-07
+30,Sorana Cirstea,42,18,1884.7,wta,2026-12-07
+31,Elise Mertens,35,23,1882.7,wta,2026-12-07
+32,Karolina Pliskova,22,13,1876.4,wta,2026-12-07
+33,Ekaterina Alexandrova,23,26,1876.4,wta,2026-12-07
+34,Bianca Andreescu,43,18,1873.0,wta,2026-12-07
+35,Ashlyn Krueger,40,23,1872.4,wta,2026-12-07
+36,Belinda Bencic,29,15,1869.5,wta,2026-12-07
+37,Maria Sakkari,29,23,1867.6,wta,2026-12-07
+38,Jelena Ostapenko,27,22,1865.8,wta,2026-12-07
+39,Sara Bejlek,26,20,1854.1,wta,2026-12-07
+40,Jasmine Paolini,22,19,1850.2,wta,2026-12-07
+41,Anastasia Potapova,30,21,1847.0,wta,2026-12-07
+42,Barbora Krejcikova,24,12,1840.9,wta,2026-12-07
+43,Aliaksandra Sasnovich,41,27,1839.1,wta,2026-12-07
+44,Yulia Putintseva,35,24,1833.1,wta,2026-12-07
+45,Kristina Liutova,31,6,1832.6,wta,2026-12-07
+46,Alina Korneeva,40,17,1820.1,wta,2026-12-07
+47,Caty Mcnally,29,24,1820.1,wta,2026-12-07
+48,Lilli Tagger,36,22,1817.8,wta,2026-12-07
+49,Xiyu Wang,34,11,1815.6,wta,2026-12-07
+50,Clara Burel,29,13,1814.3,wta,2026-12-07
+51,Harriet Dart,42,22,1812.3,wta,2026-12-07
+52,Elena Gabriela Ruse,26,23,1811.1,wta,2026-12-07
+53,Jaqueline Cristian,17,16,1808.1,wta,2026-12-07
+54,Maria Timofeeva,39,20,1803.2,wta,2026-12-07
+55,Kamilla Rakhimova,30,31,1802.6,wta,2026-12-07
+56,Joanna Garland,30,15,1801.9,wta,2026-12-07
+57,Claire Liu,40,22,1794.4,wta,2026-12-07
+58,Emma Raducanu,11,10,1787.6,wta,2026-12-07
+59,Mia Pohankova,27,16,1787.0,wta,2026-12-07
+60,Maya Joint,23,28,1779.6,wta,2026-12-07
+61,Kaitlin Quevedo,42,21,1779.4,wta,2026-12-07
+62,Sinja Kraus,49,29,1775.5,wta,2026-12-07
+63,Tereza Valentova,30,22,1775.0,wta,2026-12-07
+64,Varvara Gracheva,8,7,1774.5,wta,2026-12-07
+65,Sloane Stephens,25,20,1771.5,wta,2026-12-07
+66,Daria Snigur,46,20,1771.0,wta,2026-12-07
+67,Katie Swan,30,16,1770.4,wta,2026-12-07
+68,Katie Boulter,26,23,1769.5,wta,2026-12-07
+69,Magda Linette,26,24,1768.8,wta,2026-12-07
+70,Mayar Sherif,33,20,1765.0,wta,2026-12-07
+71,Paula Badosa,29,23,1764.8,wta,2026-12-07
+72,Alexandra Shubladze,27,11,1759.4,wta,2026-12-07
+73,Katie Volynets,43,28,1759.4,wta,2026-12-07
+74,Zeynep Sonmez,35,26,1758.2,wta,2026-12-07
+75,Alina Charaeva,40,27,1755.7,wta,2026-12-07
+76,Talia Gibson,38,30,1753.7,wta,2026-12-07
+77,Janice Tjen,21,30,1750.4,wta,2026-12-07
+78,Reese Brantmeier,31,13,1745.6,wta,2026-12-07
+79,Liudmila Samsonova,21,27,1745.2,wta,2026-12-07
+80,Hanne Vandewinkel,41,20,1745.1,wta,2026-12-07
+81,Robin Montgomery,22,13,1745.1,wta,2026-12-07
+82,Lanlana Tararudee,46,24,1744.6,wta,2026-12-07
+83,Mary Stoiana,45,27,1737.2,wta,2026-12-07
+84,Han Shi,41,20,1736.2,wta,2026-12-07
+85,Diane Parry,31,26,1732.1,wta,2026-12-07
+86,Camila Osorio,27,23,1726.6,wta,2026-12-07
+87,Tatjana Maria,40,32,1719.5,wta,2026-12-07
+88,Caroline Dolehide,22,14,1719.5,wta,2026-12-07
+89,Polina Kudermetova,43,26,1717.5,wta,2026-12-07
+90,Anna Blinkova,39,34,1716.3,wta,2026-12-07
+91,Magdalena Frech,22,27,1715.5,wta,2026-12-07
+92,Antonia Ruzic,25,30,1712.9,wta,2026-12-07
+93,Donna Vekic,27,23,1711.4,wta,2026-12-07
+94,Lucrezia Stefanini,38,28,1709.5,wta,2026-12-07
+95,Viktorija Golubic,29,27,1709.4,wta,2026-12-07
+96,Mccartney Kessler,18,21,1708.6,wta,2026-12-07
+97,Peyton Stearns,25,24,1708.5,wta,2026-12-07
+98,Suzan Lamens,32,27,1708.0,wta,2026-12-07
+99,Daria Kasatkina,24,23,1707.4,wta,2026-12-07
+100,Hannah Klugman,22,13,1706.8,wta,2026-12-07
+101,Jessica Bouzas Maneiro,27,29,1705.8,wta,2026-12-07
+102,Kimberly Birrell,30,28,1704.5,wta,2026-12-07
+103,Tatiana Prozorova,38,19,1704.3,wta,2026-12-07
+104,Leolia Jeanjean,32,25,1703.8,wta,2026-12-07
+105,Storm Hunter,21,15,1702.3,wta,2026-12-07
+106,Dayana Yastremska,22,25,1699.7,wta,2026-12-07
+107,Xinran Sun,7,5,1699.0,wta,2026-12-07
+108,Laura Siegemund,8,13,1694.3,wta,2026-12-07
+109,Elizara Yaneva,55,26,1693.0,wta,2026-12-07
+110,Julieta Pareja,27,12,1692.4,wta,2026-12-07
+111,Greet Minnen,39,23,1688.9,wta,2026-12-07
+112,Guiomar Maristany Zuleta De Reales,39,24,1687.9,wta,2026-12-07
+113,Gabriela Andrea Knutson,36,29,1686.3,wta,2026-12-07
+114,Marina Stakusic,6,5,1684.8,wta,2026-12-07
+115,Leyre Romero Gormaz,48,31,1684.8,wta,2026-12-07
+116,Elisabetta Cocciaretto,22,17,1683.9,wta,2026-12-07
+117,Xin Yu Wang,26,26,1682.6,wta,2026-12-07
+118,Shuai Zhang,29,31,1682.5,wta,2026-12-07
+119,Fiona Ferro,43,20,1681.9,wta,2026-12-07
+120,Taylah Preston,39,27,1681.8,wta,2026-12-07
+121,Jil Teichmann,17,13,1679.6,wta,2026-12-07
+122,Anna Bondar,31,31,1679.2,wta,2026-12-07
+123,Clara Tauson,16,23,1676.7,wta,2026-12-07
+124,Alice Tubello,36,23,1674.0,wta,2026-12-07
+125,Anhelina Kalinina,42,24,1673.6,wta,2026-12-07
+126,Yuliia Starodubtseva,29,28,1673.6,wta,2026-12-07
+127,Aliona Falei,33,20,1672.9,wta,2026-12-07
+128,Veronika Podrez,44,22,1672.8,wta,2026-12-07
+129,Francesca Jones,34,23,1672.0,wta,2026-12-07
+130,Rebeka Masarova,35,26,1671.5,wta,2026-12-07
+131,Mananchaya Sawangkaew,50,24,1669.9,wta,2026-12-07
+132,Ajla Tomljanovic,15,17,1669.1,wta,2026-12-07
+133,Olga Danilovic,4,3,1666.4,wta,2026-12-07
+134,Celine Naef,31,13,1665.7,wta,2026-12-07
+135,Anastasia Zakharova,38,34,1664.8,wta,2026-12-07
+136,Tamara Korpatsch,29,24,1663.9,wta,2026-12-07
+137,Ella Mcdonald,20,9,1663.4,wta,2026-12-07
+138,Alycia Parks,32,34,1658.7,wta,2026-12-07
+139,Julia Grabher,34,30,1656.6,wta,2026-12-07
+140,Darja Vidmanova,36,25,1655.2,wta,2026-12-07
+141,Cristina Bucsa,15,23,1655.2,wta,2026-12-07
+142,Katarzyna Kawa,29,25,1653.1,wta,2026-12-07
+143,Lisa Pigato,46,20,1650.5,wta,2026-12-07
+144,Ane Mintegi Del Olmo,24,17,1648.2,wta,2026-12-07
+145,Alisa Oktiabreva,19,7,1647.0,wta,2026-12-07
+146,Renata Zarazua,38,35,1645.6,wta,2026-12-07
+147,Teodora Kostovic,45,29,1638.8,wta,2026-12-07
+148,Elina Avanesyan,29,17,1638.8,wta,2026-12-07
+149,Rebecca Sramkova,25,25,1637.5,wta,2026-12-07
+150,Vera Zvonareva,11,10,1636.3,wta,2026-12-07
+151,Harmony Tan,36,20,1634.9,wta,2026-12-07
+152,Petra Marcinko,20,24,1632.1,wta,2026-12-07
+153,Julia Riera,44,27,1630.2,wta,2026-12-07
+154,Carol Young Suh Lee,44,29,1629.5,wta,2026-12-07
+155,Vendula Valdmannova,42,19,1628.3,wta,2026-12-07
+156,Emerson Jones,36,28,1628.1,wta,2026-12-07
+157,Fiona Crawley,35,16,1627.4,wta,2026-12-07
+158,Anna Siskova,38,20,1625.0,wta,2026-12-07
+159,Jeline Vandromme,43,20,1623.5,wta,2026-12-07
+160,Hanyu Guo,18,14,1623.1,wta,2026-12-07
+161,Panna Udvardy,23,29,1621.8,wta,2026-12-07
+162,Himeno Sakatsume,39,28,1621.6,wta,2026-12-07
+163,Ipek Oz,39,18,1621.0,wta,2026-12-07
+164,Kayla Day,36,22,1619.8,wta,2026-12-07
+165,Noma Noha Akugue,50,27,1617.9,wta,2026-12-07
+166,Irina Camelia Begu,4,5,1617.2,wta,2026-12-07
+167,Malaika Rapolu,31,13,1617.2,wta,2026-12-07
+168,Dominika Salkova,30,27,1615.2,wta,2026-12-07
+169,Marina Bassols Ribera,39,27,1614.1,wta,2026-12-07
+170,Andrea Lazaro Garcia,38,23,1612.7,wta,2026-12-07
+171,Martyna Kubka,42,19,1612.4,wta,2026-12-07
+172,Tereza Martincova,23,11,1611.8,wta,2026-12-07
+173,Elena Pridankina,37,28,1611.3,wta,2026-12-07
+174,Mai Hontama,40,31,1605.7,wta,2026-12-07
+175,Polina Iatcenko,32,25,1605.3,wta,2026-12-07
+176,Lin Zhu,21,16,1604.0,wta,2026-12-07
+177,Nadia Podoroska,14,13,1602.2,wta,2026-12-07
+178,Tamara Zidansek,33,23,1600.0,wta,2026-12-07
+179,Kyoka Okamura,29,23,1599.4,wta,2026-12-07
+180,Mariam Bolkvadze,18,13,1598.1,wta,2026-12-07
+181,Nastasja Schunk,33,16,1597.8,wta,2026-12-07
+182,Olivia Gadecki,14,9,1597.4,wta,2026-12-07
+183,Lucie Havlickova,27,23,1595.9,wta,2026-12-07
+184,Carole Monnet,30,33,1594.5,wta,2026-12-07
+185,Elizabeth Mandlik,30,26,1594.4,wta,2026-12-07
+186,Sara Sorribes Tormo,25,21,1594.4,wta,2026-12-07
+187,Ayla Aksu,37,22,1594.2,wta,2026-12-07
+188,Zhuoxuan Bai,20,13,1593.7,wta,2026-12-07
+189,Alicia Herrero Linana,31,20,1593.3,wta,2026-12-07
+190,Samira De Stefano,30,16,1592.1,wta,2026-12-07
+191,Oleksandra Oliynykova,27,24,1591.4,wta,2026-12-07
+192,Anouk Koevermans,29,18,1590.7,wta,2026-12-07
+193,Erika Andreeva,31,24,1587.6,wta,2026-12-07
+194,Lois Boisson,7,16,1585.4,wta,2026-12-07
+195,Solana Sierra,24,28,1584.8,wta,2026-12-07
+196,Heather Watson,16,16,1584.8,wta,2026-12-07
+197,Oksana Selekhmeteva,26,29,1582.4,wta,2026-12-07
+198,Nauhany Vitoria Leme Da Silva,7,5,1581.8,wta,2026-12-07
+199,Jessika Ponchet,24,18,1579.8,wta,2026-12-07
+200,Laura Samson,38,24,1577.8,wta,2026-12-07
+201,En Shuo Liang,18,12,1576.9,wta,2026-12-07
+202,Veronika Erjavec,27,26,1576.3,wta,2026-12-07
+203,Nuria Brancaccio,32,29,1574.9,wta,2026-12-07
+204,Noemi Basiletti,21,16,1572.0,wta,2026-12-07
+205,Jana Kovackova,16,8,1568.7,wta,2026-12-07
+206,Francesca Curmi,37,17,1568.7,wta,2026-12-07
+207,Martha Matoula,33,21,1566.7,wta,2026-12-07
+208,Lucia Bronzetti,38,33,1566.3,wta,2026-12-07
+209,Nao Hibino,31,23,1565.6,wta,2026-12-07
+210,Darya Astakhova,31,21,1565.5,wta,2026-12-07
+211,Kaja Juvan,5,9,1564.1,wta,2026-12-07
+212,Martina Trevisan,18,19,1563.9,wta,2026-12-07
+213,Ekaterine Gorgodze,34,32,1562.0,wta,2026-12-07
+214,Susan Bandecchi,35,27,1558.2,wta,2026-12-07
+215,Alevtina Ibragimova,30,21,1557.1,wta,2026-12-07
+216,Kajsa Rinaldo Persson,31,23,1552.6,wta,2026-12-07
+217,Irene Burillo Escorihuela,34,27,1552.5,wta,2026-12-07
+218,Sofya Lansere,20,20,1551.8,wta,2026-12-07
+219,Elvina Kalieva,42,30,1551.5,wta,2026-12-07
+220,Akasha Urhobo,20,17,1551.1,wta,2026-12-07
+221,Joelle Lilly Sophie Steur,16,9,1550.5,wta,2026-12-07
+222,Elsa Jacquemot,21,36,1550.1,wta,2026-12-07
+223,Dalma Galfi,24,30,1549.5,wta,2026-12-07
+224,Mika Stojsavljevic,17,18,1548.4,wta,2026-12-07
+225,Maria Garcia Cid,10,7,1546.8,wta,2026-12-07
+226,Simona Waltert,27,32,1546.7,wta,2026-12-07
+227,Anastasiya Soboleva,33,21,1545.9,wta,2026-12-07
+228,Dana Guzman,4,3,1545.8,wta,2026-12-07
+229,Rositsa Dencheva,29,13,1545.3,wta,2026-12-07
+230,Ekaterina Perelygina,9,5,1544.1,wta,2026-12-07
+231,Maddison Inglis,17,19,1542.6,wta,2026-12-07
+232,Madison Brengle,33,26,1542.6,wta,2026-12-07
+233,Moyuka Uchijima,27,29,1542.5,wta,2026-12-07
+234,Daria Egorova,13,5,1540.4,wta,2026-12-07
+235,Ilinca Dalina Amariei,11,6,1540.3,wta,2026-12-07
+236,Emma Lene,4,2,1539.4,wta,2026-12-07
+237,Yue Yuan,23,28,1539.3,wta,2026-12-07
+238,Tessa Johanna Brockmann,30,30,1538.4,wta,2026-12-07
+239,Connie Ma,3,2,1537.9,wta,2026-12-07
+240,Iryna Shymanovich,29,27,1537.4,wta,2026-12-07
+241,Alicia Dudeney,25,18,1535.5,wta,2026-12-07
+242,Barbora Palicova,32,29,1533.9,wta,2026-12-07
+243,Kaitlyn Carnicella,4,2,1531.7,wta,2026-12-07
+244,Rada Zolotareva,18,8,1531.5,wta,2026-12-07
+245,Tyra Caterina Grant,23,15,1530.5,wta,2026-12-07
+246,Eva Lys,8,19,1528.7,wta,2026-12-07
+247,Ida Wobker,9,6,1525.0,wta,2026-12-07
+248,Shilin Xu,6,3,1522.9,wta,2026-12-07
+249,Oceane Dodin,25,25,1522.6,wta,2026-12-07
+250,Kristina Penickova,6,5,1522.3,wta,2026-12-07
+251,Yeon Woo Ku,27,24,1521.8,wta,2026-12-07
+252,Berfu Cengiz,21,18,1519.0,wta,2026-12-07
+253,Mia Ristic,49,33,1518.4,wta,2026-12-07
+254,Jenna Defalco,5,3,1518.2,wta,2026-12-07
+255,Mona Barthel,34,26,1517.2,wta,2026-12-07
+256,Charo Esquiva Banuls,13,5,1514.5,wta,2026-12-07
+257,Janae Preston,5,3,1513.6,wta,2026-12-07
+258,Deniz Dilek,4,3,1513.6,wta,2026-12-07
+259,Aoi Ito,18,29,1511.6,wta,2026-12-07
+260,Daria Khomutsianskaya,21,15,1511.0,wta,2026-12-07
+261,Raluka Serban,32,30,1510.9,wta,2026-12-07
+262,Alena Kovackova,19,12,1510.1,wta,2026-12-07
+263,Lea Boskovic,26,26,1509.4,wta,2026-12-07
+264,Aliona Bolsova,4,7,1508.4,wta,2026-12-07
+265,Lulu Sun,8,16,1508.4,wta,2026-12-07
+266,Federica Urgesi,28,17,1507.8,wta,2026-12-07
+267,Arantxa Rus,29,29,1504.4,wta,2026-12-07
+268,Jazmin Ortenzi,27,20,1501.3,wta,2026-12-07
+269,Katarina Zavatska,38,24,1498.3,wta,2026-12-07
+270,Sofia Kenin,8,27,1498.0,wta,2026-12-07
+271,Ariana Geerlings,9,6,1497.9,wta,2026-12-07
+272,Lucciana Perez Alarcon,12,6,1497.7,wta,2026-12-07
+273,Naiktha Bains,22,12,1497.5,wta,2026-12-07
+274,Polona Hercog,30,25,1495.3,wta,2026-12-07
+275,Dalayna Hewitt,8,5,1495.1,wta,2026-12-07
+276,Astra Sharma,8,9,1495.1,wta,2026-12-07
+277,Rebecca Marino,6,6,1494.2,wta,2026-12-07
+278,Viktoriya Tomova,9,15,1491.1,wta,2026-12-07
+279,Kayla Cross,31,24,1491.0,wta,2026-12-07
+280,Viktoria Hruncakova,32,29,1490.7,wta,2026-12-07
+281,Emma Dong,6,4,1489.3,wta,2026-12-07
+282,Anastasija Cvetkovic,4,3,1488.7,wta,2026-12-07
+283,Valentina Steiner,10,11,1487.1,wta,2026-12-07
+284,Kristina Dmitruk,3,2,1485.5,wta,2026-12-07
+285,Chloe Noel,4,3,1485.1,wta,2026-12-07
+286,Darja Semenistaja,30,33,1484.5,wta,2026-12-07
+287,Valeriya Strakhova,21,25,1484.2,wta,2026-12-07
+288,Carmen Gallardo Guevara,6,6,1481.5,wta,2026-12-07
+289,Lucie Nguyen Tan,29,18,1480.1,wta,2026-12-07
+290,Anastasia Gasanova,29,23,1479.7,wta,2026-12-07
+291,Tina Nadine Smith,5,4,1479.6,wta,2026-12-07
+292,Luna Vujovic,8,5,1478.8,wta,2026-12-07
+293,Allura Zamarripa,6,4,1477.6,wta,2026-12-07
+294,Elena Malygina,21,21,1476.6,wta,2026-12-07
+295,Luisina Giovannini,16,15,1475.8,wta,2026-12-07
+296,Eva Vedder,28,18,1475.6,wta,2026-12-07
+297,Wushuang Zheng,14,12,1475.2,wta,2026-12-07
+298,Laura Pigossi,27,28,1475.1,wta,2026-12-07
+299,Eryn Cayetano,6,6,1474.6,wta,2026-12-07
+300,Varvara Lepchenko,23,29,1473.9,wta,2026-12-07
+301,Valeriia Artemeva,3,2,1473.4,wta,2026-12-07
+302,Emiliana Arango,14,28,1473.2,wta,2026-12-07
+303,Giulia Safina Popa,4,3,1472.8,wta,2026-12-07
+304,Thara Gowda,4,3,1472.6,wta,2026-12-07
+305,Chia Yi Tsao,3,2,1471.3,wta,2026-12-07
+306,Angela Fita Boluda,23,24,1470.3,wta,2026-12-07
+307,Jodie Burrage,6,11,1469.9,wta,2026-12-07
+308,Laima Vladson,7,4,1468.8,wta,2026-12-07
+309,Clara Vlasselaer,7,5,1467.1,wta,2026-12-07
+310,Gina Feistel,21,19,1465.8,wta,2026-12-07
+311,Weronika Falkowska,24,20,1465.0,wta,2026-12-07
+312,Hong Yi Cody Wong,9,8,1464.9,wta,2026-12-07
+313,Adrienn Nagy,8,12,1464.4,wta,2026-12-07
+314,Matilde Paoletti,6,4,1464.3,wta,2026-12-07
+315,Yasmine Kabbaj,20,21,1463.9,wta,2026-12-07
+316,Anna Kubareva,6,4,1463.8,wta,2026-12-07
+317,Xinyu Gao,30,26,1463.6,wta,2026-12-07
+318,Mathilde Lollia,8,8,1462.5,wta,2026-12-07
+319,Antonia Stoyanov,6,6,1462.1,wta,2026-12-07
+320,Sijia Wei,11,12,1461.9,wta,2026-12-07
+321,Jessica Bertoldo,3,2,1460.0,wta,2026-12-07
+322,Elsa Bonelli,3,3,1460.0,wta,2026-12-07
+323,Patcharin Cheapchandej,5,4,1459.2,wta,2026-12-07
+324,Tiantsoa Sarah Rakotomanga Rajaonah,4,15,1458.8,wta,2026-12-07
+325,Francesca Pace,10,10,1456.7,wta,2026-12-07
+326,Caijsa Wilda Hennemann,24,19,1456.6,wta,2026-12-07
+327,Denisa Zoldakova,10,9,1456.6,wta,2026-12-07
+328,Fangran Tian,19,18,1454.1,wta,2026-12-07
+329,Carson Branstine,4,6,1452.4,wta,2026-12-07
+330,Xinxin Yao,29,28,1451.9,wta,2026-12-07
+331,Francisca Jorge,32,28,1451.5,wta,2026-12-07
+332,Viola Turini,5,4,1447.8,wta,2026-12-07
+333,Hikaru Sato,6,6,1447.8,wta,2026-12-07
+334,Kanon Sawashiro,4,7,1447.2,wta,2026-12-07
+335,Emily Appleton,9,16,1446.9,wta,2026-12-07
+336,Anna Lena Friedsam,19,29,1446.7,wta,2026-12-07
+337,Maria Lourdes Carle,26,30,1446.0,wta,2026-12-07
+338,Katherine Sebov,28,30,1444.7,wta,2026-12-07
+339,Linda Fruhvirtova,24,30,1444.6,wta,2026-12-07
+340,Aurora Zantedeschi,14,14,1444.0,wta,2026-12-07
+341,Manon Leonard,18,28,1440.6,wta,2026-12-07
+342,Ruth Roura Llaverias,12,9,1440.0,wta,2026-12-07
+343,Kateryna Lazarenko,4,3,1439.7,wta,2026-12-07
+344,Elina Nepliy,6,6,1439.0,wta,2026-12-07
+345,Loes Ebeling Koning,22,13,1438.9,wta,2026-12-07
+346,Jennifer Brady,4,6,1438.1,wta,2026-12-07
+347,Matilde Jorge,28,26,1438.1,wta,2026-12-07
+348,Sara Saito,34,27,1437.5,wta,2026-12-07
+349,Anastasia Kulikova,25,20,1437.2,wta,2026-12-07
+350,Ayana Akli,23,28,1437.0,wta,2026-12-07
+351,Lea Ma,17,17,1436.6,wta,2026-12-07
+352,Chelsea Fontenel,4,4,1436.4,wta,2026-12-07
+353,Irina Balus,5,4,1435.5,wta,2026-12-07
+354,Ellie Schoppe,4,4,1435.4,wta,2026-12-07
+355,Carmen Andreea Herea,6,4,1432.7,wta,2026-12-07
+356,Sofia Costoulas,33,31,1432.2,wta,2026-12-07
+357,Cristiana Nicoleta Todoni,3,3,1431.8,wta,2026-12-07
+358,Iva Ivanova,8,6,1429.4,wta,2026-12-07
+359,Lola Radivojevic,21,28,1426.8,wta,2026-12-07
+360,Gergana Topalova,3,2,1426.3,wta,2026-12-07
+361,Georgia Pedone,11,13,1426.3,wta,2026-12-07
+362,Anastasia Zolotareva,21,18,1424.0,wta,2026-12-07
+363,Franziska Sziedat,4,3,1423.7,wta,2026-12-07
+364,Julie Belgraver,13,12,1423.0,wta,2026-12-07
+365,Anastasia Tikhonova,26,31,1422.0,wta,2026-12-07
+366,Tahlia Kokkinis,5,8,1420.5,wta,2026-12-07
+367,Lucija Ciric Bagaric,17,21,1418.6,wta,2026-12-07
+368,Weronika Ewald,11,10,1417.6,wta,2026-12-07
+369,Sara Daavettila,3,4,1417.4,wta,2026-12-07
+370,Mina Hodzic,26,31,1416.8,wta,2026-12-07
+371,Julie Struplova,16,13,1415.6,wta,2026-12-07
+372,Hiromi Abe,20,14,1415.4,wta,2026-12-07
+373,Xiaodi You,23,22,1415.4,wta,2026-12-07
+374,Hayu Kinoshita,29,25,1415.1,wta,2026-12-07
+375,Aneta Kladivova,11,10,1415.1,wta,2026-12-07
+376,Ena Koike,16,20,1414.6,wta,2026-12-07
+377,Yufei Ren,19,15,1414.2,wta,2026-12-07
+378,Diletta Cherubini,19,26,1414.1,wta,2026-12-07
+379,Barbara Gatica,3,3,1413.6,wta,2026-12-07
+380,Justina Mikulskyte,28,28,1412.5,wta,2026-12-07
+381,Sonja Zhiyenbayeva,9,9,1411.9,wta,2026-12-07
+382,Ksenia Zaytseva,11,13,1411.5,wta,2026-12-07
+383,Lisa Zaar,24,23,1411.0,wta,2026-12-07
+384,Sada Nahimana,14,16,1410.5,wta,2026-12-07
+385,Misaki Matsuda,7,5,1410.0,wta,2026-12-07
+386,Cadence Brace,20,22,1408.4,wta,2026-12-07
+387,Margaux Maquet,7,7,1408.1,wta,2026-12-07
+388,Anja Stankovic,11,7,1407.9,wta,2026-12-07
+389,Whitney Osuigwe,27,30,1407.3,wta,2026-12-07
+390,Ella Seidel,15,31,1406.5,wta,2026-12-07
+391,Yuki Naito,22,19,1406.5,wta,2026-12-07
+392,Elena Milovanovic,5,5,1406.4,wta,2026-12-07
+393,Anchisa Chanta,3,3,1405.8,wta,2026-12-07
+394,Julia Avdeeva,28,20,1404.5,wta,2026-12-07
+395,Felitsata Dorofeeva Rybas,4,3,1404.1,wta,2026-12-07
+396,Daria Kuczer,5,4,1403.3,wta,2026-12-07
+397,Kristina Kroitor,3,4,1402.7,wta,2026-12-07
+398,Jennifer Ruggeri,22,17,1401.3,wta,2026-12-07
+399,Elena Micic,19,27,1401.0,wta,2026-12-07
+400,Francoise Abanda,4,4,1397.9,wta,2026-12-07
+401,Jessica Pieri,12,20,1397.7,wta,2026-12-07
+402,Yuhan Wang,3,5,1395.5,wta,2026-12-07
+403,Ingrid Carolina Millan,3,4,1395.2,wta,2026-12-07
+404,Linda Klimovicova,14,23,1394.9,wta,2026-12-07
+405,Varvara Panshina,20,15,1394.8,wta,2026-12-07
+406,Savannah Broadus,18,15,1394.4,wta,2026-12-07
+407,Maria Aran Teixido Garcia,7,9,1393.4,wta,2026-12-07
+408,Angelina Voloshchuk,28,21,1392.8,wta,2026-12-07
+409,Amelia Honer,3,3,1392.5,wta,2026-12-07
+410,Thea Frodin,4,10,1392.3,wta,2026-12-07
+411,Victoria Brand,3,3,1392.0,wta,2026-12-07
+412,Valentini Grammatikopoulou,6,6,1391.6,wta,2026-12-07
+413,Sonja Zhenikhova,5,5,1391.5,wta,2026-12-07
+414,Melisa Ercan,4,5,1390.5,wta,2026-12-07
+415,Kylie Collins,19,16,1390.0,wta,2026-12-07
+416,Bella Payne,4,3,1389.3,wta,2026-12-07
+417,Lola Giza,6,6,1387.4,wta,2026-12-07
+418,Jessica Hinojosa Gomez,6,8,1386.6,wta,2026-12-07
+419,Gaia Maduzzi,9,10,1386.4,wta,2026-12-07
+420,Lidia Encheva,22,18,1386.1,wta,2026-12-07
+421,Julia Stusek,8,11,1384.7,wta,2026-12-07
+422,Carlota Martinez Cirez,14,17,1384.7,wta,2026-12-07
+423,Victoria Rodriguez,12,11,1384.6,wta,2026-12-07
+424,Cristina Diaz Adrover,4,4,1384.1,wta,2026-12-07
+425,Michika Ozeki,3,3,1384.0,wta,2026-12-07
+426,Caroline Uebelhoer,26,34,1383.5,wta,2026-12-07
+427,Rasheeda Mcadoo,8,12,1382.9,wta,2026-12-07
+428,Daria Yesypchuk,9,7,1382.8,wta,2026-12-07
+429,Nina Vargova,4,5,1382.4,wta,2026-12-07
+430,Haruka Kaji,20,22,1382.3,wta,2026-12-07
+431,Margaux Rouvroy,19,18,1381.3,wta,2026-12-07
+432,Camilla Rosatello,4,10,1379.4,wta,2026-12-07
+433,Ye Xin Ma,29,30,1379.2,wta,2026-12-07
+434,Mariia Tkacheva,3,8,1378.3,wta,2026-12-07
+435,Beatriz Haddad Maia,4,19,1377.6,wta,2026-12-07
+436,Dalila Spiteri,25,20,1376.5,wta,2026-12-07
+437,Vivian Wolff,22,21,1376.3,wta,2026-12-07
+438,Ayano Shimizu,5,7,1375.5,wta,2026-12-07
+439,Sakura Hosogi,22,18,1375.2,wta,2026-12-07
+440,Madison Sieg,14,18,1375.0,wta,2026-12-07
+441,Marianna Argyrokastriti,3,3,1373.5,wta,2026-12-07
+442,Beatrise Zeltina,9,13,1373.4,wta,2026-12-07
+443,Tilwith Di Girolami,5,5,1373.1,wta,2026-12-07
+444,Carson Tanguilig,4,7,1372.9,wta,2026-12-07
+445,Maria Golovina,10,10,1371.2,wta,2026-12-07
+446,Aneta Laboutkova,17,19,1371.0,wta,2026-12-07
+447,Sofia Johnson,16,19,1370.9,wta,2026-12-07
+448,Louisa Chirico,4,8,1370.7,wta,2026-12-07
+449,Victoria Allen,10,12,1369.2,wta,2026-12-07
+450,Priscilla Hon,8,22,1367.8,wta,2026-12-07
+451,Victoria Jimenez Kasintseva,14,28,1366.0,wta,2026-12-07
+452,Julia Garcia,3,4,1365.6,wta,2026-12-07
+453,Boyoung Jeong,3,7,1365.6,wta,2026-12-07
+454,Zhibek Kulambayeva,15,18,1365.5,wta,2026-12-07
+455,Yujia Huang,16,16,1365.3,wta,2026-12-07
+456,Carolina Kuhl,5,6,1363.9,wta,2026-12-07
+457,Alessandra Mazzola,10,12,1363.4,wta,2026-12-07
+458,Ekaterina Ovcharenko,5,10,1362.0,wta,2026-12-07
+459,Vaishnavi Adkar,7,10,1361.6,wta,2026-12-07
+460,Katarina Kuzmova,17,15,1361.3,wta,2026-12-07
+461,Ariana Arseneault,14,21,1360.9,wta,2026-12-07
+462,Meiqi Guo,5,5,1360.8,wta,2026-12-07
+463,Clervie Ngounoue,7,14,1360.1,wta,2026-12-07
+464,Katrina Scott,17,21,1358.7,wta,2026-12-07
+465,Dasha Plekhanova,4,4,1358.3,wta,2026-12-07
+466,Haley Giavara,5,8,1357.0,wta,2026-12-07
+467,Gabriela Ce,11,17,1356.5,wta,2026-12-07
+468,Dunja Maric,7,6,1356.0,wta,2026-12-07
+469,Lucie Petruzelova,4,5,1355.9,wta,2026-12-07
+470,Isis Louise Van Den Broek,5,7,1355.7,wta,2026-12-07
+471,Sayaka Ishii,5,14,1355.0,wta,2026-12-07
+472,Esther Adeshina,6,7,1354.8,wta,2026-12-07
+473,Danka Kovinic,4,11,1354.7,wta,2026-12-07
+474,Chloe Paquet,21,29,1354.4,wta,2026-12-07
+475,Indianna Spink,5,6,1354.3,wta,2026-12-07
+476,Camilla Zanolini,3,6,1353.2,wta,2026-12-07
+477,Britt Du Pree,13,12,1352.0,wta,2026-12-07
+478,Arianna Zucchini,3,4,1351.6,wta,2026-12-07
+479,Alana Smith,10,17,1351.1,wta,2026-12-07
+480,Lina Glushko,5,6,1350.6,wta,2026-12-07
+481,Julie Pastikova,4,7,1349.4,wta,2026-12-07
+482,Eunhye Lee,6,9,1348.3,wta,2026-12-07
+483,Miriam Bianca Bulgaru,18,30,1347.0,wta,2026-12-07
+484,Miriana Tona,19,23,1346.6,wta,2026-12-07
+485,Yelyzaveta Kotliar,15,15,1346.1,wta,2026-12-07
+486,Gabriela Lee,3,7,1345.3,wta,2026-12-07
+487,Petra Sedlackova,4,6,1345.0,wta,2026-12-07
+488,Alina Granwehr,13,11,1343.5,wta,2026-12-07
+489,Kathinka Von Deichmann,17,18,1342.6,wta,2026-12-07
+490,Marie Vogt,8,8,1342.3,wta,2026-12-07
+491,Ranah Akua Stoiber,4,5,1341.9,wta,2026-12-07
+492,Iva Primorac,10,10,1341.7,wta,2026-12-07
+493,Ekaterina Maklakova,6,8,1341.6,wta,2026-12-07
+494,Deborah Chiesa,12,16,1340.8,wta,2026-12-07
+495,Jo Yee Chan,4,6,1340.4,wta,2026-12-07
+496,Elena Ruxandra Bertea,23,27,1339.8,wta,2026-12-07
+497,Maria Sholokhova,3,4,1339.5,wta,2026-12-07
+498,Eva Guerrero Alvarez,5,8,1338.9,wta,2026-12-07
+499,Miho Kuramochi,14,12,1338.9,wta,2026-12-07
+500,Jenny Lim,13,11,1337.1,wta,2026-12-07
+501,Eri Shimizu,6,10,1336.7,wta,2026-12-07
+502,Despina Papamichail,23,33,1336.2,wta,2026-12-07
+503,Valeria Savinykh,6,8,1334.6,wta,2026-12-07
+504,Enola Chiesa,6,6,1334.3,wta,2026-12-07
+505,Kira Pavlova,12,14,1333.3,wta,2026-12-07
+506,Marta Lombardini,5,8,1332.6,wta,2026-12-07
+507,Lucia Cortez Llorca,8,12,1331.4,wta,2026-12-07
+508,Kristiana Sidorova,13,16,1329.1,wta,2026-12-07
+509,Fernanda Labrana,5,8,1328.7,wta,2026-12-07
+510,Mingge Xu,6,16,1327.7,wta,2026-12-07
+511,Lea Nilsson,8,12,1325.6,wta,2026-12-07
+512,Selena Janicijevic,17,24,1323.7,wta,2026-12-07
+513,Amarissa Kiara Toth,16,17,1323.4,wta,2026-12-07
+514,Valentina Ryser,23,23,1322.5,wta,2026-12-07
+515,Carolina Alves,14,23,1321.9,wta,2026-12-07
+516,Amandine Hesse,12,19,1321.9,wta,2026-12-07
+517,Amelie Van Impe,5,7,1321.4,wta,2026-12-07
+518,Hanna Chang,8,12,1320.1,wta,2026-12-07
+519,Lina Gjorcheska,15,21,1319.7,wta,2026-12-07
+520,Jule Niemeier,15,22,1319.7,wta,2026-12-07
+521,Jia Jing Lu,8,13,1319.3,wta,2026-12-07
+522,Maria Sara Popa,9,11,1318.9,wta,2026-12-07
+523,Valentina Ivanov,3,6,1318.0,wta,2026-12-07
+524,Jiayi Wang,6,8,1316.0,wta,2026-12-07
+525,Sachia Vickery,3,7,1314.9,wta,2026-12-07
+526,Viktoria Morvayova,22,28,1313.7,wta,2026-12-07
+527,Cagla Buyukakcay,9,18,1313.0,wta,2026-12-07
+528,Nellie Taraba Wallberg,5,8,1312.3,wta,2026-12-07
+529,Zongyu Li,17,19,1310.8,wta,2026-12-07
+530,Sarah Iliev,3,8,1310.3,wta,2026-12-07
+531,Dalila Jakupovic,21,27,1310.2,wta,2026-12-07
+532,Elena Korokozidi,6,8,1309.1,wta,2026-12-07
+533,Yidi Yang,12,17,1308.6,wta,2026-12-07
+534,Maria Florencia Urrutia,5,7,1308.0,wta,2026-12-07
+535,Lizette Cabrera,11,20,1306.5,wta,2026-12-07
+536,Ana Carmen Zamburek,3,4,1306.0,wta,2026-12-07
+537,Sohyun Park,10,16,1302.6,wta,2026-12-07
+538,Hibah Shaikh,10,12,1302.6,wta,2026-12-07
+539,Julia Adams,4,8,1300.1,wta,2026-12-07
+540,Pia Lovric,3,10,1300.1,wta,2026-12-07
+541,Josy Daems,3,6,1299.2,wta,2026-12-07
+542,Andreea Prisacariu,3,7,1298.9,wta,2026-12-07
+543,Amandine Monnot,24,20,1295.9,wta,2026-12-07
+544,Erika Sema,3,6,1294.7,wta,2026-12-07
+545,Momoko Kobori,13,15,1294.5,wta,2026-12-07
+546,Liv Boulard,4,9,1294.5,wta,2026-12-07
+547,Briana Szabo,4,8,1293.6,wta,2026-12-07
+548,Hina Inoue,9,14,1293.0,wta,2026-12-07
+549,Jiaqi Wang,7,11,1291.8,wta,2026-12-07
+550,Reina Goto,5,7,1291.7,wta,2026-12-07
+551,Rinko Matsuda,3,9,1290.0,wta,2026-12-07
+552,Celia Cervino Ruiz,5,11,1284.3,wta,2026-12-07
+553,Eva Bennemann,9,19,1282.0,wta,2026-12-07
+554,Natsumi Kawaguchi,9,12,1280.7,wta,2026-12-07
+555,Ekaterina Kazionova,11,20,1280.6,wta,2026-12-07
+556,Diana Martynov,15,24,1280.4,wta,2026-12-07
+557,Chenting Zhu,3,6,1279.0,wta,2026-12-07
+558,Peangtarn Plipuech,11,10,1276.6,wta,2026-12-07
+559,Anastasiia Firman,3,7,1274.6,wta,2026-12-07
+560,Amelia Rajecki,9,16,1273.8,wta,2026-12-07
+561,Merel Hoedt,5,7,1273.7,wta,2026-12-07
+562,Martina Capurro Taborda,12,15,1273.1,wta,2026-12-07
+563,Chengyiyi Yuan,9,13,1271.8,wta,2026-12-07
+564,Mei Yamaguchi,20,29,1269.4,wta,2026-12-07
+565,Alice Rame,9,25,1268.4,wta,2026-12-07
+566,Tatiana Pieri,7,13,1267.7,wta,2026-12-07
+567,Ena Shibahara,7,14,1266.4,wta,2026-12-07
+568,Georgina Garcia Perez,3,10,1265.0,wta,2026-12-07
+569,Katerina Tsygourova,13,18,1263.6,wta,2026-12-07
+570,Antonia Vergara Rivera,3,7,1261.3,wta,2026-12-07
+571,Sofia Elena Cabezas Dominguez,4,6,1259.4,wta,2026-12-07
+572,Lia Karatancheva,14,29,1258.2,wta,2026-12-07
+573,Priska Madelyn Nugroho,9,17,1256.1,wta,2026-12-07
+574,Yuriko Miyazaki,3,10,1255.1,wta,2026-12-07
+575,Tiphanie Fiquet,6,16,1254.9,wta,2026-12-07
+576,Ana Sofia Sanchez,11,18,1254.6,wta,2026-12-07
+577,Rina Saigo,15,29,1253.6,wta,2026-12-07
+578,Carolyn Ansari,18,24,1253.1,wta,2026-12-07
+579,Gina Marie Dittmann,6,13,1251.4,wta,2026-12-07
+580,Nahia Berecoechea,5,11,1248.1,wta,2026-12-07
+581,Ying Zhang,4,7,1246.3,wta,2026-12-07
+582,Laura Hietaranta,7,14,1245.9,wta,2026-12-07
+583,Radka Zelnickova,5,15,1243.5,wta,2026-12-07
+584,Anna Sinclair Rogers,6,18,1242.2,wta,2026-12-07
+585,Berta Bonardi,3,6,1242.2,wta,2026-12-07
+586,Ilay Yoruk,6,12,1240.8,wta,2026-12-07
+587,Carol Zhao,3,13,1239.6,wta,2026-12-07
+588,Nika Radisic,3,6,1239.5,wta,2026-12-07
+589,Sarah Van Emst,6,10,1238.4,wta,2026-12-07
+590,Yasmine Mansouri,8,11,1237.3,wta,2026-12-07
+591,Nuria Parrizas Diaz,7,17,1236.8,wta,2026-12-07
+592,Nadiia Kolb,3,6,1234.1,wta,2026-12-07
+593,Anouck Vrancken Peeters,13,17,1230.1,wta,2026-12-07
+594,Laura Mair,6,15,1229.1,wta,2026-12-07
+595,Jana Otzipka,5,14,1227.0,wta,2026-12-07
+596,Dayeon Back,7,13,1226.2,wta,2026-12-07
+597,Tena Lukas,9,17,1224.9,wta,2026-12-07
+598,Victoria Bosio,6,13,1223.9,wta,2026-12-07
+599,Mell Elizabeth Reasco Gonzalez,9,16,1220.5,wta,2026-12-07
+600,Vittoria Paganetti,3,8,1213.9,wta,2026-12-07
+601,Isabella Maria Serban,7,16,1213.6,wta,2026-12-07
+602,Ankita Raina,4,11,1212.8,wta,2026-12-07
+603,Demi Tran,4,10,1211.6,wta,2026-12-07
+604,Isabella Shinikova,15,25,1210.3,wta,2026-12-07
+605,Sahaja Yamalapalli,8,20,1205.9,wta,2026-12-07
+606,Astrid Lew Yan Foon,4,15,1204.1,wta,2026-12-07
+607,Zuzanna Pawlikowska,11,15,1202.4,wta,2026-12-07
+608,Alja Senica,4,11,1199.9,wta,2026-12-07
+609,Victoria Hu,5,12,1190.9,wta,2026-12-07
+610,Ana Grubor,6,11,1189.2,wta,2026-12-07
+611,Yaroslava Bartashevich,3,15,1169.4,wta,2026-12-07
+612,Denislava Glushkova,7,17,1163.1,wta,2026-12-07
+613,Sara Cakarevic,3,11,1158.9,wta,2026-12-07
+614,Stephanie Judith Visscher,5,11,1155.8,wta,2026-12-07
+615,Martina Colmegna,4,17,1154.0,wta,2026-12-07
+616,Jasmijn Gimbrere,4,15,1150.5,wta,2026-12-07
+617,Maria Martinez Vaquero,9,22,1142.0,wta,2026-12-07
+618,Ekaterina Yashina,4,17,1118.5,wta,2026-12-07
+619,Sapfo Sakellaridi,3,26,981.8,wta,2026-12-07

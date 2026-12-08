@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-02T03:33:44+00:00",
+ "generated_at": "2026-12-08T05:54:29+00:00",
  "ta_elo_last_update": {
-  "atp": "2026-11-30",
-  "wta": "2026-11-30"
+  "atp": "2026-12-07",
+  "wta": "2026-12-07"
  },
  "ta_yelo_last_update": {
-  "atp": "2026-11-30",
-  "wta": "2026-11-30"
+  "atp": "2026-12-07",
+  "wta": "2026-12-07"
  },
  "stats_window": {
-  "from": "2025-12-02",
-  "to": "2026-12-02"
+  "from": "2025-12-08",
+  "to": "2026-12-08"
  },
  "stats_last_match": {
-  "atp": "2026-11-23",
+  "atp": "2026-11-30",
   "wta": "2026-11-22"
  },
  "players": {
   "atp": {
-   "total": 1125,
-   "with_elo": 556,
-   "with_yelo": 595,
-   "with_stats": 1119,
-   "with_elo_and_stats": 551
+   "total": 1156,
+   "with_elo": 571,
+   "with_yelo": 609,
+   "with_stats": 1150,
+   "with_elo_and_stats": 566
   },
   "wta": {
-   "total": 589,
-   "with_elo": 498,
-   "with_yelo": 548,
+   "total": 654,
+   "with_elo": 569,
+   "with_yelo": 619,
    "with_stats": 342,
-   "with_elo_and_stats": 308
+   "with_elo_and_stats": 314
   }
  },
  "errors": [],
  "ta_fetched_at": {
-  "elo": "2026-12-02T03:33:24+00:00",
-  "yelo": "2026-12-02T03:33:24+00:00",
-  "surface_speed": "2026-12-01T05:54:13+00:00"
+  "elo": "2026-12-08T05:53:53+00:00",
+  "yelo": "2026-12-08T05:53:53+00:00",
+  "surface_speed": "2026-12-08T05:53:53+00:00"
  },
  "statistics_ok": true
 }
