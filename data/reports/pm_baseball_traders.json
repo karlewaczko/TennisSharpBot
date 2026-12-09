@@ -1,56 +1,50 @@
 {
- "measured_at": "2026-12-08T16:22:24+00:00",
+ "measured_at": "2026-12-09T18:43:22+00:00",
  "sport": "baseball",
  "window_days": 60,
  "tours": null,
- "markets": 53,
- "matches": 53,
- "wallets": 5295,
- "ranked_wallets": 3,
+ "markets": 47,
+ "matches": 47,
+ "wallets": 5117,
+ "ranked_wallets": 2,
  "significant_wallets": 0,
  "candidate_wallets": 0,
  "maker_baseline": 0.0,
- "maker_baseline_match_median": 0.0018,
+ "maker_baseline_match_median": 0.00192,
  "elite_wallets": 0,
  "markets_trimmed_to_bigger_trades": 0,
  "market_structure": {
-  "stake_usd": 20362014,
-  "in_play_share": 0.65,
-  "top20_share": 0.458,
-  "top20_pre_match_share": 0.531
+  "stake_usd": 19640355,
+  "in_play_share": 0.671,
+  "top20_share": 0.474,
+  "top20_pre_match_share": 0.568
  },
  "skill_persistence": {
-  "wallets": 10
+  "wallets": 9
  },
  "polymarket_closing_calibration": {
-  "n": 53,
-  "brier": 0.2256,
-  "log_loss": 0.6407,
-  "favourite_won": 0.623,
+  "n": 47,
+  "brier": 0.2371,
+  "log_loss": 0.6666,
+  "favourite_won": 0.596,
   "bins": [
    {
-    "range": "(-0.001, 0.2]",
-    "n": 1,
-    "price": 0.098,
-    "won": 0.0
-   },
-   {
     "range": "(0.2, 0.35]",
-    "n": 5,
-    "price": 0.304,
-    "won": 0.2
+    "n": 4,
+    "price": 0.325,
+    "won": 0.25
    },
    {
     "range": "(0.35, 0.5]",
-    "n": 25,
-    "price": 0.446,
-    "won": 0.36
+    "n": 23,
+    "price": 0.444,
+    "won": 0.348
    },
    {
     "range": "(0.5, 0.65]",
-    "n": 20,
-    "price": 0.581,
-    "won": 0.5
+    "n": 18,
+    "price": 0.575,
+    "won": 0.444
    },
    {
     "range": "(0.65, 0.8]",
