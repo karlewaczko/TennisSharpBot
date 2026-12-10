@@ -842,3 +842,10 @@ taken_at,match_id,date,tournament,player,venue,kind,source,odds,fair_prob,ev,ref
 2026-12-06T12:00:09+00:00,3396654,2026-12-08,Copenhagen challenger,Daniel Rincon,Betsson,book,value,1.37,0.7343,0.006,Betfair
 2026-12-06T12:00:09+00:00,3396654,2026-12-08,Copenhagen challenger,Daniel Rincon,Interwetten,book,value,1.37,0.7343,0.006,Betfair
 2026-12-06T22:25:27+00:00,3396862,2026-12-08,Rio de Janeiro challenger,Oriol Roca Batalla,Polymarket,prediction,value,1.181,0.8481,0.0016,Betfair
+2026-12-10T09:43:59+00:00,3398672,2026-12-10,Next Gen ATP Finals,Joel Schwaerzler,Kalshi,prediction,value,2.522,0.4136,0.0431,Betfair
+2026-12-10T09:43:59+00:00,3400588,2026-12-10,Weston 3 ITF,Chang H.,Polymarket,prediction,value,1.634,0.6195,0.0123,Betfair
+2026-12-10T09:43:59+00:00,3400544,2026-12-10,Sharm El Sheikh 25 ITF,Sedysheva A.,1xBet,book,value,3.93,0.3208,0.2606,Betfair
+2026-12-10T09:43:59+00:00,3400544,2026-12-10,Sharm El Sheikh 25 ITF,Sedysheva A.,Interwetten,book,value,3.75,0.3208,0.2029,Betfair
+2026-12-10T09:43:59+00:00,3400544,2026-12-10,Sharm El Sheikh 25 ITF,Sedysheva A.,Unibet,book,value,3.8,0.3208,0.2189,Betfair
+2026-12-10T09:43:59+00:00,3400544,2026-12-10,Sharm El Sheikh 25 ITF,Sedysheva A.,bet-at-home,book,value,3.75,0.3208,0.2029,Betfair
+2026-12-10T09:43:59+00:00,3400544,2026-12-10,Sharm El Sheikh 25 ITF,Sedysheva A.,bet365,book,value,4.0,0.3208,0.2831,Betfair
