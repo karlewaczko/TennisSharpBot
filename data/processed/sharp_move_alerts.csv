@@ -517,3 +517,5 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-11T03:14:50+00:00,nba,kalshi KXNBAGAME-26DEC10UTALAL,Los Angeles L,Kalshi,0.685,0.725,,0.725,1.41,2026-12-11T03:30+00:00,printed
 2026-12-11T03:19:10+00:00,nba,kalshi KXNBAGAME-26DEC10DENGSW,Golden State,Kalshi,0.455,0.485,,0.485,2.11,2026-12-11T03:30+00:00,printed
 2026-12-11T03:43:30+00:00,nba,kalshi KXNBAGAME-26DEC10HOULAC,Houston,Kalshi,0.785,0.815,,0.815,1.26,2026-12-11T04:00+00:00,printed
+2026-12-11T17:35:16+00:00,nba,nba-gsw-cle-2026-12-12,Cavaliers,Kalshi,0.495,0.525,Polymarket=0.5150,0.52,1.97,2026-12-13T01:00+00:00,printed
+2026-12-11T18:30:56+00:00,nba,nba-sas-bos-2026-12-11,Spurs,Polymarket,0.535,0.565,Kalshi=0.5450,0.555,1.84,2026-12-12T01:00+00:00,printed
