@@ -853,3 +853,14 @@ taken_at,match_id,date,tournament,player,venue,kind,source,odds,fair_prob,ev,ref
 2026-12-14T00:59:24+00:00,3402388,2026-12-14,Limoges,Lucie Nguyen Tan,Kalshi,prediction,value,15.638,0.072,0.1254,Betfair
 2026-12-14T00:59:24+00:00,3402392,2026-12-15,Limoges,Jessika Ponchet,BetVictor,book,value,1.29,0.7755,0.0005,Betfair
 2026-12-14T00:59:24+00:00,3402392,2026-12-15,Limoges,Jessika Ponchet,William Hill,book,value,1.29,0.7755,0.0005,Betfair
+2026-12-14T19:23:55+00:00,3403538,2026-12-15,Nonthaburi 4 challenger,Jake Delaney,Polymarket,prediction,value,11.95,0.0852,0.018,Betfair
+2026-12-14T19:23:55+00:00,3403538,2026-12-15,Nonthaburi 4 challenger,Jake Delaney,Kalshi,prediction,value,13.413,0.0852,0.1425,Betfair
+2026-12-14T19:23:55+00:00,3402078,2026-12-15,Guanzate challenger,Izan Almazan Valiente,1xBet,book,value,2.89,0.3596,0.0393,Betfair
+2026-12-14T19:23:55+00:00,3402078,2026-12-15,Guanzate challenger,Izan Almazan Valiente,BetVictor,book,value,2.8,0.3596,0.007,Betfair
+2026-12-14T19:23:55+00:00,3402078,2026-12-15,Guanzate challenger,Izan Almazan Valiente,Betsson,book,value,2.85,0.3596,0.0249,Betfair
+2026-12-14T19:23:55+00:00,3402078,2026-12-15,Guanzate challenger,Izan Almazan Valiente,Betway,book,value,3.0,0.3596,0.0789,Betfair
+2026-12-14T19:23:55+00:00,3402078,2026-12-15,Guanzate challenger,Izan Almazan Valiente,Coral,book,value,2.9,0.3596,0.0429,Betfair
+2026-12-14T19:23:55+00:00,3402078,2026-12-15,Guanzate challenger,Izan Almazan Valiente,Interwetten,book,value,2.85,0.3596,0.0249,Betfair
+2026-12-14T19:23:55+00:00,3402078,2026-12-15,Guanzate challenger,Izan Almazan Valiente,Ladbrokes,book,value,2.9,0.3596,0.0429,Betfair
+2026-12-14T19:23:55+00:00,3402078,2026-12-15,Guanzate challenger,Izan Almazan Valiente,bet-at-home,book,value,2.85,0.3596,0.0249,Betfair
+2026-12-14T19:23:55+00:00,3402078,2026-12-15,Guanzate challenger,Izan Almazan Valiente,bwin,book,value,2.9,0.3596,0.0429,Betfair
