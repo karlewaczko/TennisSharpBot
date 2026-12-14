@@ -569,3 +569,7 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-14T04:48:44+00:00,nba,nba-was-bos-2026-12-14,Wizards,Polymarket,0.205,0.235,Kalshi=0.2200,0.2275,4.49,2026-12-15T00:30+00:00,printed
 2026-12-14T04:50:44+00:00,nba,nba-bkn-det-2026-12-14,Pistons,Polymarket,0.7,0.73,Kalshi=0.7250,0.7275,1.41,2026-12-15T00:00+00:00,printed
 2026-12-14T05:18:44+00:00,nba,nba-was-bos-2026-12-14,Celtics,Polymarket,0.765,0.795,Kalshi=0.7850,0.79,1.3,2026-12-15T00:30+00:00,printed
+2026-12-14T17:31:13+00:00,nba,nba-was-bos-2026-12-14,Wizards,Kalshi,0.245,0.29,Polymarket=0.2950,0.2925,3.49,2026-12-15T00:30+00:00,printed
+2026-12-14T18:03:53+00:00,nba,nba-was-bos-2026-12-14,Celtics,Kalshi,0.695,0.725,Polymarket=0.7150,0.72,1.42,2026-12-15T00:30+00:00,printed
+2026-12-14T19:00:13+00:00,nba,nba-nyk-hou-2026-12-14,Knicks,Polymarket,0.395,0.435,Kalshi=0.3950,0.415,2.46,2026-12-15T01:30+00:00,printed
+2026-12-14T21:28:53+00:00,nba,nba-min-uta-2026-12-14,Timberwolves,Kalshi,0.615,0.645,Polymarket=0.6350,0.64,1.6,2026-12-15T02:00+00:00,printed
