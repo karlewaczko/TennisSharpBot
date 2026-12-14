@@ -1,73 +1,73 @@
 {
- "measured_at": "2026-12-13T20:05:52+00:00",
+ "measured_at": "2026-12-14T21:53:08+00:00",
  "sport": "basketball",
  "window_days": 30,
  "tours": null,
- "markets": 1540,
- "matches": 1540,
- "wallets": 28961,
- "ranked_wallets": 300,
+ "markets": 1511,
+ "matches": 1511,
+ "wallets": 28616,
+ "ranked_wallets": 296,
  "significant_wallets": 3,
- "candidate_wallets": 1,
+ "candidate_wallets": 2,
  "maker_baseline": 0.0,
- "maker_baseline_match_median": 5e-05,
+ "maker_baseline_match_median": 0.0,
  "elite_wallets": 1,
  "markets_trimmed_to_bigger_trades": 5,
  "market_structure": {
-  "stake_usd": 337226467,
-  "in_play_share": 0.702,
-  "top20_share": 0.374,
-  "top20_pre_match_share": 0.515
+  "stake_usd": 335161689,
+  "in_play_share": 0.701,
+  "top20_share": 0.377,
+  "top20_pre_match_share": 0.52
  },
  "skill_persistence": {
-  "wallets": 768,
-  "corr": 0.668,
-  "rank_corr": 0.645,
-  "top_decile_next": 0.0023,
-  "bottom_decile_next": -0.0247,
-  "all_next": -0.012
+  "wallets": 780,
+  "corr": 0.559,
+  "rank_corr": 0.635,
+  "top_decile_next": 0.0018,
+  "bottom_decile_next": -0.022,
+  "all_next": -0.0115
  },
  "polymarket_closing_calibration": {
-  "n": 1535,
-  "brier": 0.2092,
-  "log_loss": 0.5964,
-  "favourite_won": 0.647,
+  "n": 1506,
+  "brier": 0.2078,
+  "log_loss": 0.5937,
+  "favourite_won": 0.65,
   "bins": [
    {
     "range": "(-0.001, 0.2]",
-    "n": 299,
-    "price": 0.086,
-    "won": 0.12
+    "n": 285,
+    "price": 0.085,
+    "won": 0.119
    },
    {
     "range": "(0.2, 0.35]",
-    "n": 257,
-    "price": 0.283,
-    "won": 0.377
+    "n": 253,
+    "price": 0.284,
+    "won": 0.364
    },
    {
     "range": "(0.35, 0.5]",
-    "n": 395,
+    "n": 389,
     "price": 0.431,
-    "won": 0.494
+    "won": 0.483
    },
    {
     "range": "(0.5, 0.65]",
-    "n": 301,
-    "price": 0.573,
-    "won": 0.542
+    "n": 298,
+    "price": 0.574,
+    "won": 0.54
    },
    {
     "range": "(0.65, 0.8]",
-    "n": 183,
-    "price": 0.724,
-    "won": 0.678
+    "n": 177,
+    "price": 0.726,
+    "won": 0.689
    },
    {
     "range": "(0.8, 1.0]",
-    "n": 100,
+    "n": 104,
     "price": 0.877,
-    "won": 0.82
+    "won": 0.808
    }
   ]
  },
@@ -77,34 +77,34 @@
    "name": "DolphinBaller",
    "wallet": "0xf60aac5de7b026ab4a06670f7f182b9f05d780f4",
    "elite": true,
-   "markets": 41,
-   "pre_markets": 35,
-   "stake": 46307.875,
-   "pnl": 9902.9745,
-   "roi": 0.2139,
-   "fees": 7.2706,
+   "markets": 40,
+   "pre_markets": 34,
+   "stake": 36072.4067,
+   "pnl": 7019.7062,
+   "roi": 0.1946,
+   "fees": 3.3693,
    "clv_edge_mean": 0.0234,
-   "clv_edge_t": 3.5484,
+   "clv_edge_t": 3.4557,
    "significant": true,
    "candidate": false,
-   "clv_net_first": 0.0261,
-   "clv_net_second": 0.0155,
+   "clv_net_first": 0.0248,
+   "clv_net_second": 0.0202,
    "consistent": true,
-   "alltime_pnl": 24774.1432,
-   "alltime_vol": 1512383.3301,
-   "pi_pnl": 32250.265,
-   "pi_win_rate": 46.6926,
-   "pi_closed": 514.0,
+   "alltime_pnl": 28271.155,
+   "alltime_vol": 1535121.6264,
+   "pi_pnl": 32458.8379,
+   "pi_win_rate": 47.3978,
+   "pi_closed": 538.0,
    "clv_net_mean": 0.0255,
-   "clv_net_t": 3.9526,
+   "clv_net_t": 3.8334,
    "clv_mean": 0.0258,
-   "clv_t": 3.8922,
-   "win_share": 0.4878,
-   "live_share": 0.1507,
-   "taker_share": 0.0041,
-   "maker_share": 0.9974,
-   "two_sided_share": 0.0732,
-   "directional": 0.9542
+   "clv_t": 3.776,
+   "win_share": 0.5,
+   "live_share": 0.0758,
+   "taker_share": 0.0031,
+   "maker_share": 0.9969,
+   "two_sided_share": 0.05,
+   "directional": 0.9706
   }
  ]
 }
