@@ -44116,3 +44116,133 @@ taken_at,match_id,date,start_time,tournament,player1,player2,venue,kind,odds1,od
 2026-12-13T09:09:19+00:00,3402746,2026-12-13,2026-12-13T20:30+00:00,Punta Cana 3 ITF,Fu K.,Xu B.,TennisExplorer,book,2.38,1.5,
 2026-12-13T09:09:19+00:00,3402746,2026-12-13,2026-12-13T20:30+00:00,Punta Cana 3 ITF,Fu K.,Xu B.,Polymarket,prediction,2.767208578346593,1.427154468063851,169.9768
 2026-12-13T09:09:19+00:00,3402746,2026-12-13,2026-12-13T20:30+00:00,Punta Cana 3 ITF,Fu K.,Xu B.,Kalshi,prediction,2.983008781977854,1.3444528547439691,7.505699999999999
+2026-12-14T00:59:24+00:00,3403104,2026-12-14,2026-12-14T10:30+00:00,Limoges,Mariam Bolkvadze,Liv Boulard,TennisExplorer,book,1.11,6.12,
+2026-12-14T00:59:24+00:00,3403104,2026-12-14,2026-12-14T10:30+00:00,Limoges,Mariam Bolkvadze,Liv Boulard,Polymarket,prediction,1.1420022725845225,6.848376934666484,3615.575
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,10Bet,book,1.04,10.0,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,1xBet,book,1.01,10.5,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,BetVictor,book,1.04,8.5,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,Betfair,book,1.06,11.45,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,Betsson,book,1.04,8.6,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,Betway,book,1.02,13.0,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,Coral,book,1.04,12.0,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,Interwetten,book,1.03,9.0,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,Ladbrokes,book,1.04,12.0,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,William Hill,book,1.06,8.0,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,bet-at-home,book,1.02,9.5,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,bwin,book,1.03,9.75,
+2026-12-14T00:59:24+00:00,3402388,2026-12-14,2026-12-14T13:30+00:00,Limoges,Joanna Garland,Lucie Nguyen Tan,Kalshi,prediction,1.0593803895977323,15.63770563582911,48.0698
+2026-12-14T00:59:24+00:00,3402386,2026-12-14,2026-12-14T15:00+00:00,Limoges,Jenny Lim,Lucrezia Stefanini,TennisExplorer,book,5.44,1.13,
+2026-12-14T00:59:24+00:00,3402386,2026-12-14,2026-12-14T15:00+00:00,Limoges,Jenny Lim,Lucrezia Stefanini,Kalshi,prediction,5.9029089535323,1.1642460051808947,78.8
+2026-12-14T00:59:24+00:00,3403106,2026-12-14,2026-12-14T16:30+00:00,Limoges,Lisa Pigato,Aneta Laboutkova,TennisExplorer,book,1.34,3.08,
+2026-12-14T00:59:24+00:00,3403106,2026-12-14,2026-12-14T16:30+00:00,Limoges,Lisa Pigato,Aneta Laboutkova,Polymarket,prediction,1.3883200633073949,3.2206119162640903,3868.6639
+2026-12-14T00:59:24+00:00,3401916,2026-12-15,2026-12-15T02:00+00:00,World TeamTennis,Shapovalov D.,Paul T.,TennisExplorer,book,2.2,1.6,
+2026-12-14T00:59:24+00:00,3402376,2026-12-15,2026-12-15T09:00+00:00,Limoges,Ekaterina Alexandrova,Weronika Falkowska,TennisExplorer,book,1.06,7.96,
+2026-12-14T00:59:24+00:00,3402378,2026-12-15,2026-12-15T09:00+00:00,Limoges,Mia Ristic,Polina Iatcenko,TennisExplorer,book,2.59,1.44,
+2026-12-14T00:59:24+00:00,3402380,2026-12-15,2026-12-15T09:00+00:00,Limoges,Alice Tubello,Jil Teichmann,TennisExplorer,book,2.49,1.47,
+2026-12-14T00:59:24+00:00,3402382,2026-12-15,2026-12-15T09:00+00:00,Limoges,Sorribes Tormo S.,Jacquemot E.,TennisExplorer,book,2.49,1.49,
+2026-12-14T00:59:24+00:00,3402384,2026-12-15,2026-12-15T09:00+00:00,Limoges,Shuai Zhang,Julia Avdeeva,TennisExplorer,book,1.13,5.2,
+2026-12-14T00:59:24+00:00,3402390,2026-12-15,2026-12-15T09:00+00:00,Limoges,Samira De Stefano,Ekaterine Gorgodze,TennisExplorer,book,1.2,4.06,
+2026-12-14T00:59:24+00:00,3402392,2026-12-15,2026-12-15T09:00+00:00,Limoges,Amandine Monnot,Jessika Ponchet,BetVictor,book,3.4,1.29,
+2026-12-14T00:59:24+00:00,3402392,2026-12-15,2026-12-15T09:00+00:00,Limoges,Amandine Monnot,Jessika Ponchet,Betfair,book,3.14,1.15,
+2026-12-14T00:59:24+00:00,3402392,2026-12-15,2026-12-15T09:00+00:00,Limoges,Amandine Monnot,Jessika Ponchet,William Hill,book,3.5,1.29,
+2026-12-14T00:59:24+00:00,3402392,2026-12-15,2026-12-15T09:00+00:00,Limoges,Amandine Monnot,Jessika Ponchet,bet-at-home,book,3.45,1.25,
+2026-12-14T00:59:24+00:00,3402394,2026-12-15,2026-12-15T09:00+00:00,Limoges,Friedsam A.L.,Korpatsch T.,TennisExplorer,book,1.92,1.79,
+2026-12-14T00:59:24+00:00,3402396,2026-12-15,2026-12-15T09:00+00:00,Limoges,Greet Minnen,Gina Feistel,TennisExplorer,book,1.07,7.22,
+2026-12-14T00:59:24+00:00,3402308,2026-12-15,2026-12-15T00:40+00:00,World TeamTennis,Bouzkova M.,Gauff C.,TennisExplorer,book,2.75,1.4,
+2026-12-14T00:59:24+00:00,3403080,2026-12-15,2026-12-15T02:40+00:00,World TeamTennis,Stearns P.,Jovic I.,TennisExplorer,book,2.4,1.5,
+2026-12-14T00:59:24+00:00,3402410,2026-12-14,2026-12-14T18:30+00:00,Blumenau challenger,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodriguez,1xBet,book,1.27,3.41,
+2026-12-14T00:59:24+00:00,3402410,2026-12-14,2026-12-14T18:30+00:00,Blumenau challenger,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodriguez,Betsson,book,1.27,3.45,
+2026-12-14T00:59:24+00:00,3402410,2026-12-14,2026-12-14T18:30+00:00,Blumenau challenger,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodriguez,Coral,book,1.25,3.6,
+2026-12-14T00:59:24+00:00,3402410,2026-12-14,2026-12-14T18:30+00:00,Blumenau challenger,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodriguez,Interwetten,book,1.27,3.4,
+2026-12-14T00:59:24+00:00,3402410,2026-12-14,2026-12-14T18:30+00:00,Blumenau challenger,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodriguez,Ladbrokes,book,1.25,3.6,
+2026-12-14T00:59:24+00:00,3402410,2026-12-14,2026-12-14T18:30+00:00,Blumenau challenger,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodriguez,bet-at-home,book,1.25,3.45,
+2026-12-14T00:59:24+00:00,3402410,2026-12-14,2026-12-14T18:30+00:00,Blumenau challenger,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodriguez,bet365,book,1.28,3.5,
+2026-12-14T00:59:24+00:00,3402410,2026-12-14,2026-12-14T18:30+00:00,Blumenau challenger,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodriguez,bwin,book,1.25,3.6,
+2026-12-14T00:59:24+00:00,3401960,2026-12-14,2026-12-14T06:00+00:00,Nonthaburi 4 challenger,James Trotter,Amit Vales,TennisExplorer,book,1.35,3.04,
+2026-12-14T00:59:24+00:00,3401960,2026-12-14,2026-12-14T06:00+00:00,Nonthaburi 4 challenger,James Trotter,Amit Vales,Kalshi,prediction,1.3621899655638376,3.2850108241106657,1993.3606
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,1xBet,book,2.23,1.58,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,BetVictor,book,2.2,1.57,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,Betsson,book,2.21,1.59,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,Betway,book,2.3,1.55,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,Coral,book,2.3,1.55,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,Interwetten,book,2.2,1.6,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,Ladbrokes,book,2.3,1.55,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,Pinnacle,book,2.42,1.58,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,bet-at-home,book,2.25,1.55,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,bet365,book,2.25,1.57,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,bwin,book,2.3,1.55,
+2026-12-14T00:59:24+00:00,3401958,2026-12-14,2026-12-14T07:30+00:00,Nonthaburi 4 challenger,Karan Singh,Robert Strombachs,Kalshi,prediction,2.459099035295448,1.571111655763152,455.3881
+2026-12-14T00:59:24+00:00,3402082,2026-12-14,2026-12-14T13:30+00:00,Guanzate challenger,Federico Arnaboldi,Benjamin Willwerth,TennisExplorer,book,1.94,1.79,
+2026-12-14T00:59:24+00:00,3402082,2026-12-14,2026-12-14T13:30+00:00,Guanzate challenger,Federico Arnaboldi,Benjamin Willwerth,Kalshi,prediction,1.9704705286575381,1.8605620385806143,26.5572
+2026-12-14T00:59:24+00:00,3402838,2026-12-15,2026-12-15T14:00+00:00,La Paz 2 challenger,Valerio Aboian,Ryan Dickerson,TennisExplorer,book,1.13,4.9,
+2026-12-14T00:59:24+00:00,3402838,2026-12-15,2026-12-15T14:00+00:00,La Paz 2 challenger,Valerio Aboian,Ryan Dickerson,Polymarket,prediction,1.0826260176684566,9.56937799043062,3036.1101
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,1xBet,book,1.26,3.49,
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,BetVictor,book,1.25,3.4,
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,Betsson,book,1.25,3.55,
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,Betway,book,1.25,3.5,
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,Coral,book,1.25,3.5,
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,Interwetten,book,1.25,3.6,
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,Ladbrokes,book,1.25,3.5,
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,William Hill,book,1.29,3.5,
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,bet-at-home,book,1.25,3.45,
+2026-12-14T00:59:24+00:00,3401944,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Ognjen Milic,Moerani Bouzige,bwin,book,1.26,3.5,
+2026-12-14T00:59:24+00:00,3401948,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Jie Cui,Kasidit Samrej,1xBet,book,1.58,2.23,
+2026-12-14T00:59:24+00:00,3401948,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Jie Cui,Kasidit Samrej,Betfair,book,1.57,2.22,
+2026-12-14T00:59:24+00:00,3401948,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Jie Cui,Kasidit Samrej,Betsson,book,1.56,2.28,
+2026-12-14T00:59:24+00:00,3401948,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Jie Cui,Kasidit Samrej,William Hill,book,1.57,2.25,
+2026-12-14T00:59:24+00:00,3401948,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Jie Cui,Kasidit Samrej,bet-at-home,book,1.55,2.25,
+2026-12-14T00:59:24+00:00,3401950,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Max Purcell,Oleg Prihodko,TennisExplorer,book,1.18,4.32,
+2026-12-14T00:59:24+00:00,3401952,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Hiroki Moriya,Maximus Jones,1xBet,book,1.94,1.75,
+2026-12-14T00:59:24+00:00,3401952,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Hiroki Moriya,Maximus Jones,BetVictor,book,1.95,1.73,
+2026-12-14T00:59:24+00:00,3401952,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Hiroki Moriya,Maximus Jones,Betfair,book,2.01,1.69,
+2026-12-14T00:59:24+00:00,3401952,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Hiroki Moriya,Maximus Jones,Betway,book,1.95,1.75,
+2026-12-14T00:59:24+00:00,3401952,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Hiroki Moriya,Maximus Jones,Interwetten,book,1.95,1.75,
+2026-12-14T00:59:24+00:00,3401952,2026-12-15,2026-12-15T04:00+00:00,Nonthaburi 4 challenger,Hiroki Moriya,Maximus Jones,bet-at-home,book,1.9,1.78,
+2026-12-14T00:59:24+00:00,3402076,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Stefano Travaglia,Kenta Miyoshi,TennisExplorer,book,1.89,1.78,
+2026-12-14T00:59:24+00:00,3402078,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Izan Almazan Valiente,Alejo Sanchez Quilez,1xBet,book,2.77,1.39,
+2026-12-14T00:59:24+00:00,3402084,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Ivan Marrero Curbelo,Buvaysar Gadamauri,1xBet,book,4.8,1.14,
+2026-12-14T00:59:24+00:00,3402084,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Ivan Marrero Curbelo,Buvaysar Gadamauri,BetVictor,book,4.75,1.14,
+2026-12-14T00:59:24+00:00,3402084,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Ivan Marrero Curbelo,Buvaysar Gadamauri,Betsson,book,4.9,1.14,
+2026-12-14T00:59:24+00:00,3402084,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Ivan Marrero Curbelo,Buvaysar Gadamauri,Interwetten,book,4.8,1.15,
+2026-12-14T00:59:24+00:00,3402084,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Ivan Marrero Curbelo,Buvaysar Gadamauri,bet-at-home,book,4.8,1.14,
+2026-12-14T00:59:24+00:00,3402088,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Vadym Ursu,Antoine Ghibaudo,TennisExplorer,book,3.11,1.31,
+2026-12-14T00:59:24+00:00,3402090,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Oleksii Krutykh,Daniel Rincon,TennisExplorer,book,3.19,1.3,
+2026-12-14T00:59:24+00:00,3402092,2026-12-15,2026-12-15T09:00+00:00,Guanzate challenger,Francesco Forti,Gabriel Debru,TennisExplorer,book,3.37,1.29,
+2026-12-14T00:59:24+00:00,3401918,2026-12-14,2026-12-14T08:00+00:00,Antalya 37 ITF,Popa M.,Argyrokastriti M.,TennisExplorer,book,1.43,2.62,
+2026-12-14T00:59:24+00:00,3401918,2026-12-14,2026-12-14T08:00+00:00,Antalya 37 ITF,Popa M.,Argyrokastriti M.,Kalshi,prediction,1.4588381521188896,2.811294657415633,158.9
+2026-12-14T00:59:24+00:00,3402698,2026-12-14,2026-12-14T03:05+00:00,Hua Hin 7 ITF,Choi O.,Kuwata H.,TennisExplorer,book,1.69,2.04,
+2026-12-14T00:59:24+00:00,3402698,2026-12-14,2026-12-14T03:05+00:00,Hua Hin 7 ITF,Choi O.,Kuwata H.,Polymarket,prediction,1.74727425216662,2.0727321719124063,4234.6211
+2026-12-14T00:59:24+00:00,3402698,2026-12-14,2026-12-14T03:05+00:00,Hua Hin 7 ITF,Choi O.,Kuwata H.,Kalshi,prediction,1.7626580883973029,2.0947321675450574,19.9078
+2026-12-14T00:59:24+00:00,3402930,2026-12-14,2026-12-14T03:05+00:00,Hua Hin 7 ITF,Lin F.,Lan X.,TennisExplorer,book,1.55,2.25,
+2026-12-14T00:59:24+00:00,3402930,2026-12-14,2026-12-14T03:05+00:00,Hua Hin 7 ITF,Lin F.,Lan X.,Polymarket,prediction,1.5828294659533382,2.369134910387472,3463.8344
+2026-12-14T00:59:24+00:00,3402930,2026-12-14,2026-12-14T03:05+00:00,Hua Hin 7 ITF,Lin F.,Lan X.,Kalshi,prediction,1.6212710765239948,2.399232245681382,105.10000000000001
+2026-12-14T00:59:24+00:00,3402932,2026-12-14,2026-12-14T03:05+00:00,Hua Hin 7 ITF,Ha S.,Kuznetsova E.,TennisExplorer,book,1.56,2.23,
+2026-12-14T00:59:24+00:00,3402932,2026-12-14,2026-12-14T03:05+00:00,Hua Hin 7 ITF,Ha S.,Kuznetsova E.,Polymarket,prediction,1.5828294659533382,2.369134910387472,3464.3162
+2026-12-14T00:59:24+00:00,3402932,2026-12-14,2026-12-14T03:05+00:00,Hua Hin 7 ITF,Ha S.,Kuznetsova E.,Kalshi,prediction,1.6212710765239948,2.399232245681382,19.784
+2026-12-14T00:59:24+00:00,3403028,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Hansen S.,Koyama H.,TennisExplorer,book,1.71,2.0,
+2026-12-14T00:59:24+00:00,3403028,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Hansen S.,Koyama H.,Polymarket,prediction,1.6886757404843125,2.2108241952599927,3131.3157
+2026-12-14T00:59:24+00:00,3403028,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Hansen S.,Koyama H.,Kalshi,prediction,1.674895988959086,2.2363509908153065,535.2932
+2026-12-14T00:59:24+00:00,3403030,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Onozawa N.,Vlajic T.,TennisExplorer,book,1.16,4.4,
+2026-12-14T00:59:24+00:00,3403030,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Onozawa N.,Vlajic T.,Polymarket,prediction,1.1677127426653044,5.336748852598997,2854.8717
+2026-12-14T00:59:24+00:00,3403030,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Onozawa N.,Vlajic T.,Kalshi,prediction,1.1772905364677517,5.5593544477615255,33.387
+2026-12-14T00:59:24+00:00,3403032,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Son H.,Yang A.,TennisExplorer,book,1.89,1.8,
+2026-12-14T00:59:24+00:00,3403032,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Son H.,Yang A.,Polymarket,prediction,1.91389391286041,1.91389391286041,4556.8207
+2026-12-14T00:59:24+00:00,3403032,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Son H.,Yang A.,Kalshi,prediction,1.895759754157875,1.9704705286575381,474.69190000000003
+2026-12-14T00:59:24+00:00,3403034,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Panwar Y.,Matsumoto Y.,TennisExplorer,book,3.0,1.33,
+2026-12-14T00:59:24+00:00,3403034,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Panwar Y.,Matsumoto Y.,Polymarket,prediction,3.2206119162640903,1.3516161950652494,3227.8545
+2026-12-14T00:59:24+00:00,3403034,2026-12-14,2026-12-14T04:35+00:00,Hua Hin 7 ITF,Panwar Y.,Matsumoto Y.,Kalshi,prediction,3.4000652812534,1.3444528547439691,36.8061
+2026-12-14T00:59:24+00:00,3403156,2026-12-14,2026-12-14T14:00+00:00,Punta Cana 3 ITF,Pedretti T.,Schaefbauer M.,TennisExplorer,book,1.27,3.3,
+2026-12-14T00:59:24+00:00,3403156,2026-12-14,2026-12-14T14:00+00:00,Punta Cana 3 ITF,Pedretti T.,Schaefbauer M.,Polymarket,prediction,1.129586119645762,3.2206119162640903,270.1821
+2026-12-14T00:59:24+00:00,3403156,2026-12-14,2026-12-14T14:00+00:00,Punta Cana 3 ITF,Pedretti T.,Schaefbauer M.,Kalshi,prediction,1.2940494430411198,3.1776294884016525,3.284
+2026-12-14T00:59:24+00:00,3402936,2026-12-14,2026-12-14T01:35+00:00,Singapore 9 ITF,Wang Y.,Woo C.,TennisExplorer,book,1.04,10.0,
+2026-12-14T00:59:24+00:00,3402936,2026-12-14,2026-12-14T01:35+00:00,Singapore 9 ITF,Wang Y.,Woo C.,Polymarket,prediction,1.071518502445741,9.56937799043062,1072.2577
+2026-12-14T00:59:24+00:00,3402936,2026-12-14,2026-12-14T01:35+00:00,Singapore 9 ITF,Wang Y.,Woo C.,Kalshi,prediction,1.0809034623499705,10.445718822140746,299.4259
+2026-12-14T00:59:24+00:00,3402284,2026-12-14,2026-12-14T03:05+00:00,Singapore 9 ITF,Yunzhang X.,Jani V.,TennisExplorer,book,2.52,1.45,
+2026-12-14T00:59:24+00:00,3402284,2026-12-14,2026-12-14T03:05+00:00,Singapore 9 ITF,Yunzhang X.,Jani V.,Polymarket,prediction,2.4882120951989948,1.512001512001512,2936.614
+2026-12-14T00:59:24+00:00,3402284,2026-12-14,2026-12-14T03:05+00:00,Singapore 9 ITF,Yunzhang X.,Jani V.,Kalshi,prediction,2.588547747057468,1.4799292001870632,80.86000000000001
+2026-12-14T00:59:24+00:00,3402286,2026-12-14,2026-12-14T03:05+00:00,Singapore 9 ITF,Naswardhani L.,Nakao K.,TennisExplorer,book,1.68,2.04,
+2026-12-14T00:59:24+00:00,3402286,2026-12-14,2026-12-14T03:05+00:00,Singapore 9 ITF,Naswardhani L.,Nakao K.,Polymarket,prediction,1.7174605628118265,2.1627466882941335,3365.4325
+2026-12-14T00:59:24+00:00,3402286,2026-12-14,2026-12-14T03:05+00:00,Singapore 9 ITF,Naswardhani L.,Nakao K.,Kalshi,prediction,1.7031219929252315,2.186996990692141,575.5819999999999
+2026-12-14T00:59:24+00:00,3402934,2026-12-14,2026-12-14T04:35+00:00,Singapore 9 ITF,Anugonda S.,Bhandari N.,TennisExplorer,book,1.07,6.92,
+2026-12-14T00:59:24+00:00,3402934,2026-12-14,2026-12-14T04:35+00:00,Singapore 9 ITF,Anugonda S.,Bhandari N.,Polymarket,prediction,1.105583195135434,7.37164129593454,1759.0966
+2026-12-14T00:59:24+00:00,3402934,2026-12-14,2026-12-14T04:35+00:00,Singapore 9 ITF,Anugonda S.,Bhandari N.,Kalshi,prediction,1.1033873993158998,7.849786485807586,48.839999999999996
