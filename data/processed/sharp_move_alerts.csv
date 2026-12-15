@@ -595,3 +595,7 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-15T03:14:49+00:00,nba,kalshi KXNBAGAME-26DEC14NOPLAL,Los Angeles L,Kalshi,0.735,0.815,,0.815,1.26,2026-12-15T03:30+00:00,printed
 2026-12-15T03:19:29+00:00,nba,nba-den-por-2026-12-15,Trail Blazers,Kalshi,0.435,0.465,Polymarket=0.4650,0.465,2.2,2026-12-16T04:00+00:00,printed
 2026-12-15T12:38:13+00:00,nba,nba-gsw-ind-2026-12-16,Warriors,Kalshi,0.45,0.48,Polymarket=0.4650,0.4725,2.16,2026-12-17T00:00+00:00,printed
+2026-12-15T17:22:47+00:00,nba,nba-sas-tor-2026-12-16,Raptors,Polymarket,0.475,0.505,Kalshi=0.5000,0.5025,2.03,2026-12-17T00:30+00:00,printed
+2026-12-15T17:48:47+00:00,nba,nba-sas-cle-2026-12-15,Spurs,Polymarket,0.645,0.675,Kalshi=0.6650,0.67,1.53,2026-12-16T01:00+00:00,printed
+2026-12-15T19:56:07+00:00,nba,nba-was-bos-2026-12-16,Wizards,Polymarket,0.165,0.195,Kalshi=0.1700,0.1825,5.59,2026-12-17T00:00+00:00,printed
+2026-12-15T21:15:47+00:00,nba,nba-sas-tor-2026-12-16,Spurs,Kalshi,0.515,0.545,Polymarket=0.5350,0.54,1.89,2026-12-17T00:30+00:00,printed
