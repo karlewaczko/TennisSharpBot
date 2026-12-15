@@ -1,605 +1,511 @@
 tournament,tournament_url,player1,player1_slug,odds1,odds2,match_id,sets_won1,time,player2,player2_slug,sets_won2,score,date
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Baidaulet D.,baidaulet,1.3,3.25,3402274,,05:15,Zhu Z.,zhu-0d01c,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Grechkina A.,grechkina-aa7e1,1.03,7.83,3401748,,00:00,Lambert M.,lambert-ec9f4,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Cranford G.,cranford-66202,2.8,1.36,3402484,,17:30,Nolan L.,nolan-bbd77,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Keitel C.,keitel,,,3402492,,20:20,Deng M.,deng-46356,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Jurna E.,jurna,1.22,3.65,3402294,,09:00,Garcia Alonso C.,garcia-alonso-b05d1,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Ung N.,ung-ba3f9,,,3401690,,00:50,Chodur A.,chodur,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Sherif L.,sherif-e8bf4,1.48,2.38,3401710,,01:30,Suh N.,suh-13553,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Tallakson B.,tallakson-63aa6,1.89,1.76,3402462,,18:00,Pade C.,pade-91750,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Van Leeuwen P.,van-leeuwen-4aada,2.5,1.44,3402828,,08:00,Novotny A.,novotny-61507,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,McGloughlin J.,mcgloughlin,1.18,4.0,3402006,,10:45,Corthey L.,corthey,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Dembo J.,dembo,2.34,1.5,3401898,,02:30,Mikovic M.,mikovic-165f9,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Grandke S.,grandke,1.27,3.27,3401900,,02:30,Galus P.,galus,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Vu H.,vu-89974,,,3401786,,02:35,Kos D.,kos-fe52d,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Jaisinghani R.,jaisinghani,1.61,2.1,3401908,,03:30,Suresh K.,suresh-9450c,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Vu H.,vu-89974,1.98,1.68,3401910,,03:35,Pawar S.,pawar-4fcc8,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Cham E.,cham-074aa,,,3401754,,23:00,Collins H.,collins-f20f1,,,2026-12-14
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Timofeeva M.,timofeeva-3f1c4,1.1,6.77,3402398,2.0,10:45,Lene E.,lene,0.0,6-4 6-1,2026-12-14
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Lim J.,lim-1b6f4,5.28,1.14,3402386,2.0,12:30,Stefanini L.,stefanini-e3656,0.0,6-4 6-4,2026-12-14
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Garland J.,garland-472f9,1.03,10.83,3402388,2.0,14:00,Nguyen Tan L.,nguyen-tan,0.0,6-1 6-1,2026-12-14
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Boulard L.,boulard,5.8,1.12,3403104,1.0,15:15,Bolkvadze M.,bolkvadze,0.0,6-1,2026-12-14
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Pigato L.,pigato-fbd6b,1.39,2.89,3403106,2.0,16:15,Laboutkova A.,laboutkova,1.0,4-6 6-3 6-4,2026-12-14
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Cengiz B.,cengiz,1.21,4.22,3403108,,18:30,Kucmova A.,kucmova,,,2026-12-14
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Kokkinis T.,kokkinis,1.02,12.94,3403474,,21:00,Dunn E.,dunn-ef285,,,2026-12-14
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Muramatsu C.,muramatsu-4ab2a,1.14,4.89,3403468,,22:30,Arakawa N.,arakawa-2cd28,,,2026-12-14
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Zhang J.,zhang-f5385,2.64,1.42,3403480,,22:30,Ivanov V.,ivanov-2885b,,,2026-12-14
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Eto N.,eto,14.07,1.02,3403508,,22:30,Russell T.,russell-2df91,,,2026-12-14
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Hou Y.,hou-c1b33,3.67,1.23,3403510,,22:30,Yang V.,yang-a0ad3,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Petruzelova L.,petruzelova-71e3d,1.08,5.5,3403302,2.0,07:30,Vojcinakova I.,vojcinakova,0.0,6-4 6-3,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Nesmianovych A.,nesmianovych,3.3,1.25,3403300,2.0,07:30,Mandelikova K.,mandelikova,0.0,7-5 6-4,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Jurna E.,jurna,,,3403116,,09:00,Nizetic L.,nizetic,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Dzjachangirova M.,dzjachangirova,2.21,1.56,3403306,2.0,09:00,Nakano S.,nakano-829ee,1.0,4-6 6-4 10-7,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Hlavata N.,hlavata,1.15,4.23,3403112,2.0,09:30,Sevcikova L.,sevcikova-458c4,0.0,6-1 6-1,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Pavkova K.,pavkova,1.8,1.85,3403304,2.0,09:45,Trush Y.,trush,0.0,6-3 6-4,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Avdeeva V.,avdeeva-1c802,8.5,1.04,3403114,,10:00,Biolay S.,biolay,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Kroisova A.,kroisova,1.52,2.28,3403486,2.0,10:45,Vlckova K.,vlckova-c8876,1.0,6-2 4-6 6-3,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Leykina P.,leykina,1.18,4.0,3401864,2.0,11:10,Plosnik E.,plosnik,0.0,6-1 6-3,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Meszarosova E.,meszarosova-2abb8,,,3403118,,11:35,Benetkova J.,benetkova,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Chudejova M.,chudejova,1.99,1.66,3401862,2.0,11:55,Hlahola M.,hlahola,0.0,6-4 6-3,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Bredberg Canizares D.,bredberg-canizares,1.04,7.83,3401866,,12:20,Matias M.,matias-23bf0,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Jurna E.,jurna,,,3401868,,13:10,Tomase E.,tomase,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Marcinkevica D.,marcinkevica,1.03,8.5,3401990,2.0,13:20,Jelínková A.,jelinkova-b7d43,0.0,6-3 6-2,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Bojica S.,bojica,1.23,3.5,3403488,2.0,13:55,Borkop S.,borkop,1.0,7-5 6-7 10-5,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Phang Ziyi N.,phang-ziyi,25.0,1.01,3403690,,14:20,Tomase E.,tomase,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Kajabova K.,kajabova,1.93,1.72,3403490,2.0,14:40,Pospisilova D.,pospisilova-942c1,0.0,6-4 6-4,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Barendse L.,barendse,2.85,1.35,3403692,,17:10,La Cagnina N.,la-cagnina,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Carbis J.,carbis,2.28,1.5,3402886,2.0,01:05,Cerasa B.,cerasa,0.0,6-3 6-2,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Ward R.,ward-fb35f,1.2,3.68,3401714,2.0,01:20,Nad E.,nad-d59a0,0.0,6-0 6-2,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Pankratova M.,pankratova,1.11,5.0,3402904,2.0,02:30,Ozeki A.,ozeki-d58b2,0.0,6-3 6-1,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Ishii A.,ishii-f1801,3.3,1.25,3403076,2.0,02:30,Svatikova L.,svatikova,0.0,6-3 6-2,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Djokic A.,djokic-9c317,2.06,1.63,3402956,2.0,02:30,Lakshmi Prabha A.,lakshmi-prabha,0.0,6-4 7-6,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Zabrdac N.,zabrdac,,,3402906,,04:10,Vasilescu A.,vasilescu-c0729,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Plakk C.,plakk,1.36,2.85,3403078,2.0,04:10,Pathummakuronen M.,pathummakuronen,0.0,7-5 7-5,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Hrdinkova D.,hrdinkova,1.01,11.33,3402900,,05:10,Kuparev A.,kuparev,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Veldman K.,veldman,1.05,7.0,3402910,2.0,05:30,Heinzova I.,heinzova,0.0,6-1 6-3,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Franchi F.,franchi,1.1,5.33,3402908,2.0,06:25,Gvozdenovic S.,gvozdenovic,0.0,6-2 6-0,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Sycamore A.,sycamore,1.63,2.07,3403390,,23:00,Board J.,board-76ada,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Fiani I.,fiani-5e9bb,,,3403398,,23:00,Ward R.,ward-fb35f,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Aulia A.,aulia-627c8,,,3403406,,23:00,Cameron I.,cameron-abc3d,,,2026-12-14
-Antalya 37 ITF,https://www.tennisexplorer.com/antalya-37-itf/2026/wta-women/,Popa M.,popa-2eece,1.49,2.42,3401918,2.0,08:00,Argyrokastriti M.,argyrokastriti,0.0,7-2,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Lee G.,lee-74bca,,,3403600,,,Sakulvongtana N.,sakulvongtana,,,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Hoedt M.,hoedt,,,3403612,,,Meshcheryakova K.,meshcheryakova,,,2026-12-14
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Chen N.,chen-f3c09,,,3403646,,,Nakao K.,nakao,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Fouad N.,fouad-04e39,1.26,3.38,3403068,,17:00,Johnson P.,johnson-096bd,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Roberts J.,roberts-a000c,2.98,1.32,3403120,,17:00,McTorry C.,mctorry,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Schafer B.,schafer-fc13a,1.43,2.51,3403166,,18:25,Grigoreva A.,grigoreva,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Castillo Meza M.,castillo-meza,1.59,2.16,3402876,,19:00,Keller K.,keller-b69ff,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Khatamova S.,khatamova,2.33,1.51,3402878,,19:00,Grechkina A.,grechkina-aa7e1,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Miroshnichenko V.,miroshnichenko-94494,,,3403168,,19:00,Daughters P.,daughters,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Huang R.,huang-aeda5,,,3403354,,19:00,Lutkemeyer Obregon A.,lutkemeyer-obregon,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Fiorello M.,fiorello,4.98,1.12,3403352,,19:05,Webster S.,webster-5ef00,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Webster S.,webster-17fc6,3.73,1.2,3403356,,20:00,Singeorzan J.,singeorzan,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Reynoldson E.,reynoldson,,,3403358,,20:00,Rhoden B.,rhoden-579c7,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Olofson E.,olofson,4.57,1.13,3403170,,20:20,Pearce E.,pearce-58b1e,,,2026-12-14
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Zigliara C.,zigliara,2.9,1.33,3403172,,21:10,Parkhomenko A.,parkhomenko-f7bde,,,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Auer S.,auer-0cbba,,,3403026,1.0,,Joha-Bilic A.,joha-bilic,0.0,3-0,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Agureeva E.,agureeva-df4cc,,,3403744,2.0,,Kodzhebash A.,kodzhebash,0.0,6-0 6-1,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Cirpanli D.,cirpanli,,,3403736,2.0,,Bezos E.,bezos,0.0,6-0 6-3,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Kostova A.,kostova-54477,,,3403734,2.0,,Kuptsova N.,kuptsova,0.0,6-1 6-2,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Soulie A.,soulie-46233,,,3403740,2.0,,Zelenska Y.,zelenska,0.0,6-1 6-2,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Fenyves G.,fenyves,,,3403730,2.0,,Bianchi A.,bianchi-3016d,0.0,6-2 6-3,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Krastenova G.,krastenova,,,3403742,2.0,,Romanova U.,romanova-82b54,1.0,6-3 1-6 10-7,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Azizyan M.,azizyan,,,3403728,2.0,,Strykova J.,strykova,0.0,6-3 6-0,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Kenzhibayeva S.,kenzhibayeva,,,3403732,2.0,,De Angelis G.,de-angelis-822df,0.0,6-3 6-0,2026-12-14
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Shabanpour H.,shabanpour,,,3403738,2.0,,Alletti S.,alletti,0.0,6-3 6-1,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Lan X.,lan-f3f48,2.35,1.52,3402930,2.0,03:00,Lin F.,lin-0807a,1.0,3-6 7-6 10-5,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Choi O.,choi-edcce,1.69,2.04,3402698,2.0,03:00,Kuwata H.,kuwata,1.0,6-0 1-6 10-4,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Ha S.,ha-8ce95,1.56,2.23,3402932,2.0,03:00,Kuznetsova E.,kuznetsova-2256d,0.0,6-2 6-3,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Meshcheryakova K.,meshcheryakova,,,3402696,2.0,03:04,Deepoem V.,deepoem,0.0,6-4 6-3,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Onozawa N.,onozawa-5a262,1.16,4.4,3403030,2.0,04:00,Vlajic T.,vlajic-eeaf6,1.0,3-6 6-4 10-3,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Son H.,son-95368,1.89,1.8,3403032,2.0,04:00,Yang A.,yang-2e6d1,1.0,3-6 6-4 10-4,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Koyama H.,koyama-3871b,2.0,1.71,3403028,2.0,04:00,Hansen S.,hansen-10336,0.0,6-2 6-3,2026-12-14
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Matsumoto Y.,matsumoto-c3869,1.31,3.17,3403034,2.0,04:00,Panwar Y.,panwar,0.0,6-4 7-5,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Montori Rodriguez M.,montori-rodriguez,,,3403042,1.0,,Camarda C.,camarda,0.0,3-0,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Fernandez B.,fernandez-5ed6d,,,3403040,1.0,,Sfilio T.,sfilio-2df2e,0.0,6-2 2-0,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Clarke S.,clarke-6ae8e,,,3403038,2.0,,Rojas Vega L.,rojas-vega,0.0,6-2 6-2,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Pumar S.,pumar,,,3403044,2.0,,Leon A.,leon-e4e5f,0.0,6-3 6-0,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Pallath Hooli A.,pallath-hooli,,,3403036,2.0,,Poma Coronado M.,poma-coronado,0.0,6-4 6-4,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Zharkikh M.,zharkikh,1.11,5.43,3403246,,17:00,Marquez D.,marquez-929c9,,,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Fernandez B.,fernandez-5ed6d,1.41,2.63,3403248,,17:00,Hayashida D.,hayashida-d7689,,,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Montori Rodriguez M.,montori-rodriguez,1.46,2.53,3403250,,17:00,Portoman A.,portoman,,,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Pallath Hooli A.,pallath-hooli,5.37,1.12,3403256,,17:00,O'Brien I.,o-brien-cb8ff,,,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Klys N.,klys,1.73,1.97,3403254,,18:04,Garcia Rojas V.,garcia-rojas,,,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Rain Contreras F.,rain-contreras,1.23,3.65,3403244,,18:36,Fehr N.,fehr,,,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Clarke S.,clarke-6ae8e,1.33,2.99,3403258,,18:39,Pena Ricaurte C.,pena-ricaurte,,,2026-12-14
-Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Pumar S.,pumar,1.45,2.53,3403252,,18:50,Maguina Bunikowska F.,maguina-bunikowska,,,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Martins Xavier A.,martins-xavier,,,3403270,1.0,,Maria Silva Ferreira L.,maria-silva-ferreira,0.0,,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Maia Citolino M.,maia-citolino,,,3403260,2.0,,Colella Alves G.,colella-alves,0.0,6-1 6-0,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Santos S.,santos-5c6b0,,,3403268,2.0,,Brigido Douek L.,brigido-douek,0.0,6-2 6-3,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Anghel A.,anghel-a89ed,,,3403262,2.0,,Romanholi D.,romanholi,0.0,7-5 6-0,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Liotto de Carvalho B.,liotto-de-carvalho,,,3403282,2.0,13:36,Sakada da Costa S.,sakada-da-costa,0.0,6-2 6-3,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,De Mattos Silva I.,de-mattos-silva,,,3403290,2.0,14:43,Doneda E.,doneda,0.0,6-2 6-3,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Zouein Yaez C.,zouein-yaez,,,3403280,,14:51,Duda E.,duda-789a7,,,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Lobo Assumpcao Euzebio L.,lobo-assumpcao-euzebio,,,3403278,2.0,14:56,Makeichyk M.,makeichyk,0.0,6-2 6-0,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Gomes Ferreira G.,gomes-ferreira-c23c1,,,3403284,,15:37,Albino I.,albino,,,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Shibata L.,shibata-541bf,3.33,1.28,3403266,,16:18,Melato B.,melato,,,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Perrone Bento Alves H.,perrone-bento-alves,1.84,1.84,3403286,,16:21,Furlan Britzki A.,furlan-britzki,,,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Rodrigues K.,rodrigues-e87ca,1.12,5.13,3403288,,16:36,Cerveira de Carvalho L.,cerveira-de-carvalho,,,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Tolentino Santos J.,tolentino-santos,1.03,9.0,3403274,,17:07,Laura Borges G.,laura-borges,,,2026-12-14
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Zuccon V.,zuccon,1.04,8.25,3403264,,18:34,Benjamim Camargo A.,benjamim-camargo,,,2026-12-14
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,De Baene R.,de-baene,,,3403748,,,Oh J.,oh-800ea,,,2026-12-14
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Gasparini C.,gasparini-b1e8b,,,3403048,2.0,,Kammerer M.,kammerer,0.0,6-2 6-0,2026-12-14
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Horacek S.,horacek,,,3403054,2.0,,Favier M.,favier-d1f7b,0.0,6-2 6-3,2026-12-14
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Rodriguez L.,rodriguez-af749,,,3403052,2.0,,Garakani S.,garakani,0.0,6-4 6-1,2026-12-14
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Pawelska M.,pawelska,,,3403046,2.0,,Michna M.,michna-d5811,0.0,6-4 6-4,2026-12-14
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Boussaffir S.,boussaffir,,,3403050,2.0,,Kashyap T.,kashyap-01e0e,0.0,7-5 6-2,2026-12-14
-Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Pedretti T.,pedretti,1.28,3.34,3403156,2.0,14:40,Schaefbauer M.,schaefbauer,0.0,6-2 6-2,2026-12-14
-Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Burgic Bucko E.,burgic-bucko,1.23,3.74,3403368,,15:30,Gomez V.,gomez-fd7f2,,,2026-12-14
-Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Meyer Auf Der Heide L.,meyer-auf-der-heide,1.06,7.06,3403370,,15:30,Dean J.,dean-cae8e,,,2026-12-14
-Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Liu K.,liu-7098b,1.27,3.43,3403372,,15:30,Sharabura K.,sharabura,,,2026-12-14
-Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Nava Elkin A.,nava-elkin,2.73,1.39,3403374,,16:00,Fu K.,fu-ccfee,,,2026-12-14
-Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Pulchartova L.,pulchartova,1.57,2.24,3403378,,17:00,Smith R.,smith-0506a,,,2026-12-14
-Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Wirges A.,wirges,2.8,1.38,3403380,,17:00,Berlanga Bandera M.,berlanga-bandera,,,2026-12-14
-Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Garcia J.,garcia-af165,1.1,5.98,3403376,,18:47,Pereira R.,pereira-65c6e,,,2026-12-14
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Wang Y.,wang-63cd1,1.04,10.0,3402936,2.0,01:30,Woo C.,woo-45eb8,0.0,6-2 6-1,2026-12-14
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Lee P.,lee-118d4,,,3402756,2.0,01:34,Shroff S.,shroff-482fc,0.0,6-0 6-2,2026-12-14
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Kang N.,kang-b69d9,,,3402754,2.0,01:38,Chen Y.,chen-b2c53,0.0,6-0 6-2,2026-12-14
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Naswardhani L.,naswardhani,1.68,2.02,3402286,2.0,02:48,Nakao K.,nakao,0.0,6-0 6-2,2026-12-14
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Jani V.,jani-016ff,1.45,2.52,3402284,1.0,03:00,Yunzhang X.,yunzhang,0.0,,2026-12-14
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Prashant Rajendrabhai S.,prashant-rajendrabhai,,,3402752,2.0,04:11,Rai M.,rai-08493,0.0,7-5 6-4,2026-12-14
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Bhandari N.,bhandari-598e1,6.92,1.07,3402934,2.0,04:33,Anugonda S.,anugonda,1.0,7-5 2-6 13-11,2026-12-14
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Kosaka R.,kosaka-1e273,1.13,5.21,3402942,2.0,00:00,Shibata S.,shibata-924a5,1.0,1-6 7-5 6-4,2026-12-14
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Russell T.,russell-2df91,1.2,3.94,3402940,2.0,00:00,Nakashima M.,nakashima-8f13b,0.0,6-1 6-2,2026-12-14
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Hou Y.,hou-c1b33,1.05,7.88,3402938,2.0,00:00,Gale E.,gale-20921,0.0,6-3 6-1,2026-12-14
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Tran E.,tran-bf348,1.22,3.64,3402764,2.0,01:30,Thummala Y.,thummala,0.0,6-0 6-2,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Brown P.,brown-8a1cb,6.11,1.1,3402850,2.0,18:10,Heredia S.,heredia-f10e3,0.0,6-1 6-4,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Ficovich J.,ficovich,1.15,5.07,3402848,,19:30,Gomez J.,gomez-0d12e,,,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Chepelev A.,chepelev-1d3cb,1.17,4.56,3402854,,20:20,Cuellar Lorberg A.,cuellar-lorberg,,,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Fernandez B.,fernandez-b86eb,1.72,2.04,3402856,,21:00,Farjat T.,farjat,,,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Trotter J.,trotter,1.35,3.02,3401960,2.0,07:00,Vales A.,vales,1.0,6-4 5-7 7-5,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Boogaard T.,boogaard,2.05,1.71,3401954,2.0,08:25,Bax F.,bax-6f3c7,0.0,6-2,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Sharipov M.,sharipov-a3d0a,1.07,7.57,3401956,2.0,08:35,Malaszszak M.,malaszszak-8b512,0.0,6-3 6-2,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Strombachs R.,strombachs,1.58,2.27,3401958,2.0,10:05,Singh K.,singh-e3612,0.0,6-3 6-1,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Bobichon M.,bobichon,1.45,2.6,3402094,2.0,14:30,Hurrion M.,hurrion,1.0,3-6 7-5 7-5,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Gulin S.,gulin-1ef00,1.29,3.36,3402080,,17:00,Tabacco F.,tabacco,,,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Willwerth B.,willwerth,1.84,1.88,3402082,2.0,17:30,Arnaboldi F.,arnaboldi-d7371,0.0,7-5 6-2,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Sheyngezikht L.,sheyngezikht,7.46,1.07,3402086,,19:00,Tabacco G.,tabacco-3fc98,,,2026-12-14
-Futures 2026,,Becroft I.,becroft,1.07,6.89,3403416,,21:00,Pugh H.,pugh-2330e,,,2026-12-14
-Futures 2026,,Vickery L.,vickery-c5cce,2.71,1.4,3403428,,21:00,Jovanovski D.,jovanovski-63b3e,,,2026-12-14
-Futures 2026,,Tripathi E.,tripathi-ce173,2.73,1.4,3403434,,21:00,Karigyo T.,karigyo-fd092,,,2026-12-14
-Futures 2026,,Dong C.,dong-7a159,1.3,3.24,3403440,,21:00,Mcleod A.,mcleod-1a3c0,,,2026-12-14
-Futures 2026,,Car H.,car,,,3403570,,,Funk A.,funk-5f672,,,2026-12-14
-Futures 2026,,Bailly P.,bailly-c4bbc,,,3403572,,,Wong M.,wong-3dc03,,,2026-12-14
-Futures 2026,,Mazza M.,mazza,1.13,5.05,3401980,2.0,08:00,Spadola A.,spadola,0.0,6-3 6-3,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Gordon A.,gordon-95c75,2.31,1.52,3403136,2.0,15:00,Chow B.,chow-7e9ce,1.0,3-6 6-0 10-6,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Woestendick C.,woestendick,,,3403138,,16:00,Chunduru P.,chunduru,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Chunduru A.,chunduru-eead3,,,3403140,,16:00,Beduhn A.,beduhn-16fb4,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Hegarty T.,hegarty-91164,3.92,1.2,3403058,,17:00,Lopez Cherubino N.,lopez-cherubino,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Rodeia A.,rodeia,2.5,1.45,3403144,,17:00,Yerdilda Y.,yerdilda,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Correa S.,correa-7e110,1.88,1.77,3403056,,17:10,Baerga-Torres A.,baerga-torres,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Miller C.,miller-44850,1.64,2.05,3403142,,17:25,Abzhan A.,abzhan,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Butera L.,butera-86150,2.28,1.52,3403062,,18:25,Shirur R.,shirur,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Olar J.,olar,4.03,1.18,3403060,,18:40,Clark E.,clark-0707b,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Chinlund C.,chinlund,1.18,4.15,3402868,,19:00,Savkin I.,savkin-1f6f3,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Hoffmann N.,hoffmann-40f10,1.34,2.93,3402870,,19:00,Li A.,li-70d7e,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Taheri K.,taheri-49dc5,4.7,1.14,3403310,,19:00,Brumm J.,brumm,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Schiffman E.,schiffman,2.83,1.37,3403758,,19:00,Chung J.,chung-f6b05,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Hannig B.,hannig,2.7,1.37,3402872,,20:00,Gasimov K.,gasimov,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Johnson C.,johnson-e1fe4,,,3403064,,20:00,Hilsen B.,hilsen,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Santos Gava K.,santos-gava,1.22,3.58,3403066,,20:00,Renfrow N.,renfrow,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Valdes G.,valdes-620a8,1.55,2.21,3403162,,20:00,Kosseifi G.,kosseifi,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Johnson C.,johnson-e1fe4,1.34,2.85,3403718,,20:00,Stan M.,stan-97c8a,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Moreno A.,moreno-778be,1.49,2.34,3402874,,21:10,Hamrouni Z.,hamrouni,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Ishibashi K.,ishibashi-e16a6,1.37,2.68,3403164,,21:10,Paternostro P.,paternostro,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Abzhan A.,abzhan,2.35,1.5,3403312,,21:10,Correa S.,correa-7e110,,,2026-12-14
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Miller C.,miller-44850,2.92,1.32,3403314,,21:10,Baerga-Torres A.,baerga-torres,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Hradilek O.,hradilek,3.3,1.25,3403122,,08:00,Pel S.,pel-dd57c,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Wagenknecht V.,wagenknecht,2.1,1.6,3403124,,08:00,Niederle P.,niederle,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Nano M.,nano,2.08,1.6,3403128,,09:40,Poklemba F.,poklemba,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Talajka T.,talajka,1.4,2.55,3403126,,09:50,Musil M.,musil-25b12,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Pougault A.,pougault,1.45,2.45,3401886,2.0,10:00,Admiraal A.,admiraal,0.0,6-2 7-6,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Tarrio Ponte A.,tarrio-ponte,7.5,1.04,3401884,2.0,10:00,Zmak D.,zmak-9e7c0,0.0,7-6 7-5,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Kis Balazs R.,kis-balazs,1.93,1.72,3403070,,11:05,Glarner R.,glarner,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Paroulek F.,paroulek-8794b,3.55,1.21,3403072,,11:30,Zaorski L.,zaorski-1e824,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Ingles Garre S.,ingles-garre,1.95,1.65,3401890,2.0,12:30,Coman M.,coman-da99a,0.0,6-2 6-2,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Szymczak O.,szymczak-fd7da,1.5,2.3,3403130,,13:00,Tsarenko P.,tsarenko,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Martinez De Freitas O.,martinez-de-freitas,1.48,2.39,3401888,2.0,13:00,Al-Amin K.,al-amin,0.0,6-3 6-2,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Hatton P.,hatton-321f9,4.35,1.15,3401892,2.0,13:55,Curras Abasolo T.,curras-abasolo,0.0,7-6 6-2,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Doskocil M.,doskocil,1.12,4.8,3403132,,14:15,Fiala J.,fiala-e56bd,,,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Cacao T.,cacao-391a5,1.1,5.13,3401894,2.0,14:15,Machado M.,machado-375b6,0.0,6-2 6-0,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Muhammad T.,muhammad-572d3,3.4,1.25,3401896,2.0,15:35,Leote Prata V.,leote-prata-ca676,0.0,6-4 6-2,2026-12-14
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Volz M.,volz,1.82,1.82,3403134,,15:50,Perez Mellado A.,perez-mellado,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Bruce-Smith J.,bruce-smith,1.2,3.68,3401760,,00:30,Vasiliadis E.,vasiliadis-4c114,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Braund A.,braund-1ea81,4.68,1.12,3401762,,00:30,Ferguson C.,ferguson-67223,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Schreiber B.,schreiber-4f6e8,2.3,1.5,3402882,,00:30,Gadecki T.,gadecki-acd17,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Staley J.,staley,1.3,3.0,3402884,,02:00,Qariaqus D.,qariaqus,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Nield M.,nield-5a27e,2.3,1.5,3402962,,02:05,Caruana F.,caruana-9a12d,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Huang J.,huang-b8e0c,8.0,1.02,3402892,,02:30,De Jager J.,de-jager-e07b9,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Bredschneijder M.,bredschneijder-ae155,1.05,6.5,3402888,2.0,02:30,Yashpaul N.,yashpaul,0.0,6-3 6-3,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Pawar S.,pawar-4fcc8,1.4,2.55,3402890,2.0,02:30,Kos D.,kos-fe52d,0.0,7-6 6-2,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Perchicot M.,perchicot,1.16,4.27,3402896,2.0,04:35,Mochizuki K.,mochizuki-e154a,0.0,6-4 6-4,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Grandke S.,grandke,1.16,4.25,3402894,2.0,04:40,Dikkenberg E.,dikkenberg,0.0,6-2 6-2,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Galus P.,galus,1.1,5.28,3402898,2.0,06:20,Dillon C.,dillon-c2fe0,1.0,6-4 5-7 10-7,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Mikovic M.,mikovic-165f9,1.13,4.88,3403074,2.0,06:30,Park J.,park-98044,0.0,6-1 6-1,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Collins H.,collins-f20f1,1.77,1.88,3403316,,23:00,Staley J.,staley,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Ferguson C.,ferguson-67223,1.32,2.97,3403318,,23:00,Bruce-Smith J.,bruce-smith,,,2026-12-14
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Braund A.,braund-1ea81,1.53,2.25,3403320,,23:00,Vasiliadis E.,vasiliadis-4c114,,,2026-12-14
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Lima E.,lima-eba65,1.43,2.6,3403086,,14:10,Malacarne B.,malacarne,,,2026-12-14
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Martinez T.,martinez-d0cfb,1.09,6.84,3403090,,14:10,Bogo E.,bogo,,,2026-12-14
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Goncalves Ceolin J.,goncalves-ceolin,1.06,7.73,3403092,,14:10,Wong T.,wong-5f28c,,,2026-12-14
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Schenekenberg G.,schenekenberg,1.51,2.44,3403084,,15:30,Carou I.,carou,,,2026-12-14
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Fontes Damorim F.,fontes-damorim,1.41,2.72,3403088,,15:30,Costa Goncalves V.,costa-goncalves,,,2026-12-14
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Bataljin L.,bataljin,1.71,2.03,3403176,,15:30,Goncalves dos Santos M.,goncalves-dos-santos,,,2026-12-14
-Futures 2026,,Kokot B.,kokot-908be,,,3403152,,,Hidalgo J.,hidalgo-2c26f,,,2026-12-14
-Futures 2026,,Weekes J.,weekes-0c599,,,3403154,,,Budge M.,budge,,,2026-12-14
-Futures 2026,,Goncalves Franca L.,goncalves-franca,,,3403182,,,Chappuis S.,chappuis-dbec8,,,2026-12-14
-Futures 2026,,Iamachkine P.,iamachkine-80753,,,3403184,,,Zimmermann T.,zimmermann-50260,,,2026-12-14
-Futures 2026,,Monges S.,monges,,,3403186,,,Baltazar A.,baltazar-c75a0,,,2026-12-14
-Futures 2026,,Castro L.,castro-f56a9,,,3403188,,,Leon Mantilla D.,leon-mantilla,,,2026-12-14
-Futures 2026,,Vasquez Gehrke A.,vasquez-gehrke,,,3403212,,,Temi B.,temi,,,2026-12-14
-Futures 2026,,Barreiro J.,barreiro,,,3403214,,,Gomez N.,gomez-2e589,,,2026-12-14
-Futures 2026,,Rocha L.,rocha-1d2ba,,,3403216,,,Salazar A.,salazar-7df04,,,2026-12-14
-Futures 2026,,Inostroza F.,inostroza,,,3403218,,,Benoit J.,benoit-f9422,,,2026-12-14
-Futures 2026,,Gay F.,gay-1d3e5,,,3403220,,,Achurra Correa L.,achurra-correa,,,2026-12-14
-Futures 2026,,Perez Mora B.,perez-mora-f81d3,,,3403222,,,Perlov F.,perlov,,,2026-12-14
-Futures 2026,,Rivadeneira Gallegos F.,rivadeneira-gallegos,,,3403224,,,Messa T.,messa,,,2026-12-14
-Futures 2026,,Rojas M.,rojas-98875,,,3403226,,,Fernandez Badia A.,fernandez-badia,,,2026-12-14
-Futures 2026,,Olivero M.,olivero-a9ecb,,,3403228,,,Pereyra F.,pereyra-76326,,,2026-12-14
-Futures 2026,,De Pellegrin V.,de-pellegrin,,,3403230,,,Hernandez J.,hernandez-a6ca8,,,2026-12-14
-Futures 2026,,Ortiz Gamonal D.,ortiz-gamonal,,,3403232,,,Galera T.,galera,,,2026-12-14
-Futures 2026,,Suarez N.,suarez-52732,,,3403234,,,Jarvis R.,jarvis-61be3,,,2026-12-14
-Futures 2026,,Brom A.,brom,,,3403236,,,Correa Beguerie L.,correa-beguerie,,,2026-12-14
-Futures 2026,,Branc M.,branc,,,3403238,,,Tischner T.,tischner,,,2026-12-14
-Futures 2026,,Grandinetti T.,grandinetti-258c9,,,3403240,,,Martaux A.,martaux,,,2026-12-14
-Futures 2026,,Centurion Delvalle J.,centurion-delvalle,,,3403242,,,Guadagno V.,guadagno,,,2026-12-14
-Futures 2026,,Temi B.,temi,,,3403022,2.0,,Gatto L.,gatto-f15b2,1.0,2-6 7-6 10-7,2026-12-14
-Futures 2026,,Gales R.,gales,,,3402974,2.0,,Gannouni M.,gannouni,0.0,6-0 6-0,2026-12-14
-Futures 2026,,Kapasi K.,kapasi,,,3403150,2.0,,Mendoza I.,mendoza-9661b,0.0,6-0 6-0,2026-12-14
-Futures 2026,,Claro J.,claro-582ec,,,3403180,2.0,,Portocarrero G.,portocarrero,0.0,6-0 6-0,2026-12-14
-Futures 2026,,Shah K.,shah-f263b,,,3402982,2.0,,Neelam D.,neelam,0.0,6-0 6-1,2026-12-14
-Futures 2026,,Tufekci K.,tufekci-40ff7,,,3403722,2.0,,Shchelkachev K.,shchelkachev,0.0,6-0 6-1,2026-12-14
-Futures 2026,,Ward T.,ward-ae3ea,,,3402984,2.0,,Zielinski N.,zielinski-d4fdb,0.0,6-1 6-0,2026-12-14
-Futures 2026,,Matas Ortega X.,matas-ortega,,,3402996,2.0,,El-Qurneh M.,el-qurneh,0.0,6-1 6-2,2026-12-14
-Futures 2026,,Collignon K.,collignon-f24d7,,,3403002,2.0,,Tsetlin M.,tsetlin-5c546,0.0,6-1 6-2,2026-12-14
-Futures 2026,,Bazil C.,bazil,,,3403004,2.0,,Barnett F.,barnett-435fa,0.0,6-1 6-2,2026-12-14
-Futures 2026,,Popirlan L.,popirlan,,,3402976,2.0,,Kosinski F.,kosinski-0a13d,0.0,6-1 6-3,2026-12-14
-Futures 2026,,Brancatelli G.,brancatelli,,,3402978,2.0,,Qin H.,qin-1e01a,0.0,6-1 6-4,2026-12-14
-Futures 2026,,Antoni R.,antoni,,,3402990,2.0,,Wasantha D.,wasantha,0.0,6-1 6-4,2026-12-14
-Futures 2026,,Ambarzumjan E.,ambarzumjan,,,3402986,2.0,,Huggins S.,huggins,0.0,6-2 6-0,2026-12-14
-Futures 2026,,Alvarado Berrospi A.,alvarado-berrospi,,,3403178,2.0,,Drapeau L.,drapeau-975bf,0.0,6-2 6-0,2026-12-14
-Futures 2026,,Zikic A.,zikic,,,3403720,2.0,,Petrovic V.,petrovic-9016e,0.0,6-2 6-0,2026-12-14
-Futures 2026,,Manuel J.,manuel-39567,,,3402998,2.0,,Hegedus-Kyster B.,hegedus-kyster,0.0,6-2 6-1,2026-12-14
-Futures 2026,,Grasso F.,grasso-abf78,,,3402992,2.0,,Skvortcov P.,skvortcov,0.0,6-2 6-3,2026-12-14
-Futures 2026,,Peranovic L.,peranovic,,,3403000,2.0,,Ajay Verma A.,ajay-verma,0.0,6-3 6-1,2026-12-14
-Futures 2026,,Immler K.,immler,,,3403530,2.0,,Mykoluik A.,mykoluik,0.0,6-3 6-1,2026-12-14
-Futures 2026,,Gomez N.,gomez-2e589,,,3403024,2.0,,Vener E.,vener,1.0,6-4 5-7 10-6,2026-12-14
-Futures 2026,,Riu M.,riu,,,3402988,2.0,,Simoncelli D.,simoncelli,0.0,6-4 6-2,2026-12-14
-Futures 2026,,Russell G.,russell-96f2b,,,3402980,2.0,,Pycroft C.,pycroft,1.0,6-4 6-7 10-7,2026-12-14
-Futures 2026,,Knani O.,knani,,,3402994,2.0,,Chen X.,chen-18d54,1.0,6-7 6-0 10-6,2026-12-14
-Futures 2026,,Giangrasso T.,giangrasso,,,3403190,2.0,,Gomez Pajares D.,gomez-pajares,0.0,7-5 6-4,2026-12-14
-Futures 2026,,Tripathi E.,tripathi-ce173,1.02,15.0,3402948,2.0,00:00,Sands Z.,sands-1aa62,0.0,6-1 6-1,2026-12-14
-Futures 2026,,Matsuoka S.,matsuoka-70764,1.08,6.67,3402914,2.0,01:33,Nakajima K.,nakajima-8d782,1.0,4-6 6-0 12-10,2026-12-14
-Futures 2026,,Statham M.,statham-d87cb,1.25,3.62,3402924,2.0,01:38,Ganta S.,ganta,0.0,6-2 6-4,2026-12-14
-Futures 2026,,Jeong Y.,jeong-d9946,1.04,8.67,3402926,2.0,03:01,Thadpong K.,thadpong,0.0,6-2 6-3,2026-12-14
-Futures 2026,,Abdul Hazli I.,abdul-hazli,1.2,4.33,3402922,2.0,03:11,Fitzpatrick B.,fitzpatrick-5ce8f,0.0,7-6 6-4,2026-12-14
-Futures 2026,,Lee D.,lee-42da3,1.15,4.63,3402918,2.0,03:18,Li W.,li-5311f,0.0,6-2 6-0,2026-12-14
-Futures 2026,,Lee K.,lee-dc494,1.07,6.75,3402920,2.0,04:47,Hadzialijagic D.,hadzialijagic,0.0,6-3 6-3,2026-12-14
-Futures 2026,,Inui Y.,inui-6648b,1.69,2.0,3402928,2.0,04:48,Minakata R.,minakata,0.0,7-6 6-2,2026-12-14
-Futures 2026,,Vishenchuk Vishenko D.,vishenchuk-vishenko,,,3402916,2.0,05:20,Da Costa R.,da-costa-6dc81,1.0,7-5 0-6 10-6,2026-12-14
-Futures 2026,,Dungs P.,dungs,1.02,12.0,3403008,2.0,09:00,Vaithianathan A.,vaithianathan,0.0,6-1 6-2,2026-12-14
-Futures 2026,,Batsabaken Y.,batsabaken,1.06,7.33,3403010,2.0,09:00,Lewis-Kelly A.,lewis-kelly,1.0,6-2 6-7 10-4,2026-12-14
-Futures 2026,,Montana F.,montana-31308,1.16,4.53,3403014,2.0,09:00,Jathiere H.,jathiere,1.0,7-6 4-6 10-4,2026-12-14
-Futures 2026,,Konstantinov A.,konstantinov-05598,1.55,2.23,3403020,2.0,09:00,Korade P.,korade,0.0,7-6 6-1,2026-12-14
-Futures 2026,,Teglas I.,teglas-f623d,2.14,1.6,3403016,2.0,10:00,Bezianis A.,bezianis,1.0,3-6 6-3 10-7,2026-12-14
-Futures 2026,,Oueslati M.,oueslati-83078,4.02,1.19,3403012,2.0,10:00,Montague A.,montague-27d76,1.0,4-6 6-3 10-7,2026-12-14
-Futures 2026,,Rohseano L.,rohseano,1.34,2.97,3403018,2.0,10:00,Siao L.,siao,0.0,6-4 6-0,2026-12-14
-Futures 2026,,Lestir L.,lestir,1.09,6.13,3403006,1.0,10:30,Milasauskas K.,milasauskas,0.0,2-1,2026-12-14
-Futures 2026,,Markovski O.,markovski-cb5e4,1.02,13.33,3403192,2.0,13:00,Dossetter C.,dossetter,0.0,6-1 6-2,2026-12-14
-Futures 2026,,Puello A.,puello,1.06,7.25,3403196,2.0,13:05,Huller E.,huller,0.0,6-2 6-3,2026-12-14
-Futures 2026,,Pabisiak K.,pabisiak,2.34,1.52,3403194,2.0,13:06,Mercier T.,mercier-41fd7,1.0,6-4 1-6 10-7,2026-12-14
-Futures 2026,,Chunduru P.,chunduru,1.84,1.82,3403198,2.0,13:06,Bianchi J.,bianchi-12dc3,0.0,7-5 6-1,2026-12-14
-Futures 2026,,Lefevre R.,lefevre-d83eb,1.01,17.0,3403202,,14:30,Pillani T.,pillani,,,2026-12-14
-Futures 2026,,Rao A.,rao-25a04,3.44,1.26,3403200,1.0,14:30,Beltran Rubio M.,beltran-rubio,0.0,5-5,2026-12-14
-Futures 2026,,Hernandez Vargas J.,hernandez-vargas,1.61,2.15,3403204,2.0,15:15,Augenti D.,augenti,0.0,7-5 6-1,2026-12-14
-Futures 2026,,Gomez Osorio A.,gomez-osorio,1.6,2.16,3403206,,16:31,Kawada K.,kawada-fda32,,,2026-12-14
-Futures 2026,,Alvarado Berrospi A.,alvarado-berrospi,1.3,3.25,3403806,,19:22,Sabina J.,sabina,,,2026-12-14
-Futures 2026,,Claro J.,claro-582ec,1.22,3.8,3403808,,20:07,Ikeda Y.,ikeda-aab4d,,,2026-12-14
-Futures 2026,,Kapasi K.,kapasi,1.5,2.4,3403804,,20:11,Trujillo Hernandez J.,trujillo-hernandez-d2bbf,,,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Deckers A.,deckers,1.74,1.99,3403096,2.0,09:10,Catry R.,catry,0.0,6-2 6-4,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Iannaccone F.,iannaccone,1.93,1.79,3403098,2.0,09:10,Borisiouk M.,borisiouk,1.0,6-4 3-6,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Wehnelt K.,wehnelt,2.28,1.58,3403100,2.0,10:40,Papamalamis T.,papamalamis,0.0,7-5,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Massard L.,massard,1.75,1.98,3403102,2.0,12:25,Rossi L.,rossi-54a2e,1.0,4-6 7-4,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Colombo A.,colombo-56b04,3.96,1.21,3403148,2.0,12:35,Bonding O.,bonding,0.0,,2026-12-14
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Perego G.,perego-43ce2,2.26,1.58,3403158,2.0,15:40,Milev Y.,milev,1.0,6-2 3-6 6-2,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Hollender N.,hollender,4.65,1.16,3403360,2.0,15:05,Basel V.,basel,1.0,4-6 6-3 7-5,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Hernandez Ramirez S.,hernandez-ramirez,1.06,7.69,3403094,2.0,15:10,Sverzut Corsini L.,sverzut-corsini,0.0,6-3 6-3,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Perez B.,perez-5bc57,2.41,1.52,3403146,2.0,15:10,De Dios F.,de-dios,0.0,6-4 7-5,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Bini V.,bini-0f521,1.44,2.61,3403364,,16:55,Mouilleron Salvo M.,mouilleron-salvo,,,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Zeballos F.,zeballos-9936c,1.04,8.92,3403362,2.0,17:45,Arancibia Churqui F.,arancibia-churqui,0.0,6-0 6-1,2026-12-14
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Cooper S.,cooper-3f272,2.34,1.54,3403366,,18:50,Lora S.,lora-b6d7a,,,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Delage P.,delage,1.11,5.92,3402866,2.0,03:10,De Cuyper J.,de-cuyper,1.0,6-1 3-6 6-2,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Hong S.,hong-0ce56,1.16,4.65,3402902,2.0,03:10,Sach T.,sach,1.0,6-4 3-6 6-3,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Simundza J.,simundza,1.7,2.04,3402958,2.0,04:10,Honda N.,honda-48d1d,0.0,7-5 6-1,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Dev S.,dev,1.13,5.31,3402960,2.0,05:35,Aggarwal P.,aggarwal-505e9,0.0,6-1 6-2,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Delaney J.,delaney-da784,1.34,3.08,3402972,2.0,05:40,Pantaratorn K.,pantaratorn,0.0,,2026-12-14
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,M Rifki F.,m-rifki,1.42,2.67,3403082,2.0,05:50,Sarksian D.,sarksian,0.0,6-1 6-4,2026-12-14
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Roca Batalla O.,roca-batalla,1.16,4.63,3402408,,13:00,Oliveira N.,oliveira-7b451,,,2026-12-15
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Lino C.,lino,10.29,1.03,3402412,,13:00,Guillen Meza A.,guillen-meza,,,2026-12-15
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Dutra da Silva D.,dutra-da-silva,3.36,1.3,3402414,,13:00,Rodriguez Taverna S.,rodriguez-taverna,,,2026-12-15
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Aguilar Cardozo F.,aguilar-cardozo-9f958,3.03,1.34,3402416,,13:00,Estevez J.,estevez-4ab72,,,2026-12-15
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Boscardin Dias P.,boscardin-dias-3afa8,1.17,4.66,3402418,,13:00,Tosetto R.,tosetto,,,2026-12-15
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Villanueva G.,villanueva-55ff0,1.17,4.77,3402424,,13:00,Zanellato N.,zanellato,,,2026-12-15
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Aguilar Cardozo J.,aguilar-cardozo,1.26,3.61,3402410,,14:00,Rodriguez L.,rodriguez-b9b54,,,2026-12-15
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Orlov V.,orlov-d8e3f,1.15,4.93,3402420,,14:00,Tenti F.,tenti-9fe5e,,,2026-12-15
-Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Remondy Pagotto V.,remondy-pagotto,6.94,1.08,3402422,,14:00,Kicker N.,kicker,,,2026-12-15
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Aboian V.,aboian-f7ddc,1.12,5.26,3402838,,14:00,Dickerson R.,dickerson-b5345,,,2026-12-15
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Munoz Navia D.,munoz-navia,9.63,1.04,3402840,,14:00,Alves M.,alves-4adf9,,,2026-12-15
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Agamenone F.,agamenone,1.36,2.79,3402842,,14:00,Hernandez Serrano J.,hernandez-serrano,,,2026-12-15
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Osorio J.,osorio-7eecf,1.11,5.71,3402844,,14:00,Arias B.,arias-f7a89,,,2026-12-15
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Turcanu R.,turcanu-14bcb,1.83,1.86,3402846,,14:00,Magadan A.,magadan-68c65,,,2026-12-15
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Chopra K.,chopra-d0993,7.91,1.06,3402852,,14:00,Alvarez Valdes L.,alvarez-valdes,,,2026-12-15
-La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Dellien M.,dellien-e101c,2.43,1.5,3402858,,14:00,Ambrogi L.,ambrogi,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,M Rifki F.,m-rifki,1.14,4.55,3403534,,03:00,Van Herzeele J.,van-herzeele,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Hong S.,hong-0ce56,1.62,2.16,3403544,,03:00,Johnson S.,johnson-a3da6,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Demin Y.,demin,1.44,2.61,3403546,,03:00,Honda N.,honda-48d1d,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Moriya H.,moriya,2.12,1.66,3401952,,04:30,Jones M.,jones-07763,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Dev S.,dev,3.16,1.3,3403540,,04:30,Delaney J.,delaney,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Delage P.,delage,2.79,1.39,3403542,,04:30,Castelnuovo L.,castelnuovo,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Leong M.,leong-e28bd,1.5,2.46,3401946,,06:00,Sornlaksup P.,sornlaksup,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Purcell M.,purcell-e05cf,1.13,5.4,3401950,,06:00,Prihodko O.,prihodko,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Matsuoka H.,matsuoka-5fe86,1.05,8.54,3403538,,06:00,Delaney J.,delaney-da784,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Milic O.,milic-b10f4,1.26,3.61,3401944,,07:30,Bouzige M.,bouzige,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Cui J.,cui-f99f9,1.6,2.23,3401948,,07:30,Samrej K.,samrej-f05ce,,,2026-12-15
-Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Harris B.,harris-5a94c,1.31,3.21,3403536,,09:00,Simundza J.,simundza,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Marrero Curbelo I.,marrero-curbelo,5.29,1.13,3402084,,09:00,Gadamauri B.,gadamauri-10965,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Kravchenko G.,kravchenko-62c4a,1.36,2.7,3404058,,09:00,Massard L.,massard,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Makk P.,makk,1.52,2.27,3404056,,10:30,Perego G.,perego-43ce2,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Milev Y.,milev,3.59,1.22,3404060,,10:30,Debru G.,debru-5353d,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Almazan Valiente I.,almazan-valiente,2.84,1.37,3402078,,12:00,Sanchez Quilez A.,sanchez-quilez,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Krutykh O.,krutykh,3.32,1.29,3402090,,12:00,Rincon D.,rincon-d1dab,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Bonding O.,bonding,1.52,2.23,3404052,,13:30,Wehnelt K.,wehnelt,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Grenier H.,grenier-baaf0,1.42,2.56,3404054,,13:30,Iannaccone F.,iannaccone,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Deckers A.,deckers,2.27,1.51,3404064,,15:00,Bertola R.,bertola-e4bb8,,,2026-12-15
-Futures 2026,,Van Wyk K.,van-wyk-15b5e,3.98,1.21,3403900,,10:30,Carboni L.,carboni-ecd4c,,,2026-12-15
-Futures 2026,,Rahmani K.,rahmani-1a554,1.02,10.67,3403902,,10:30,Radu A.,radu-d67d6,,,2026-12-15
-Futures 2026,,Zhang M.,zhang-f7686,2.1,1.67,3403904,,10:30,De Felipe Garcia S.,de-felipe-garcia,,,2026-12-15
-Futures 2026,,Villoslada E.,villoslada,10.67,1.02,3403906,,10:30,Bertrand R.,bertrand-5e35a,,,2026-12-15
-Futures 2026,,Shearer M.,shearer-bda35,4.8,1.2,3403438,,21:00,Brown O.,brown-59d07,,,2026-12-15
-Futures 2026,,Jianu F.,jianu-c67fb,,,3403866,,,Tufekci C.,tufekci,,,2026-12-15
-Futures 2026,,Cazacu D.,cazacu-fcce2,,,3403870,,,Yazdani A.,yazdani,,,2026-12-15
-Futures 2026,,Jovic N.,jovic-b2796,,,3403878,,,Mazza M.,mazza,,,2026-12-15
-Futures 2026,,Weber A.,weber-173d1,1.15,4.67,3403548,,01:30,Taka Y.,taka,,,2026-12-15
-Futures 2026,,Gogineni V.,gogineni,1.09,6.32,3403556,,01:30,Mehrotra A.,mehrotra,,,2026-12-15
-Futures 2026,,Nishiwaki K.,nishiwaki,3.86,1.22,3403576,,01:30,Matsuoka S.,matsuoka-70764,,,2026-12-15
-Futures 2026,,Alam S.,alam-9844b,4.04,1.2,3403578,,01:30,Mukund S.,mukund,,,2026-12-15
-Futures 2026,,Suksumrarn T.,suksumrarn,,,3403550,,02:30,Inui Y.,inui-6648b,,,2026-12-15
-Futures 2026,,Taguchi R.,taguchi-3e3f3,1.56,2.24,3403558,,02:30,Chen Y.,chen-d979c,,,2026-12-15
-Futures 2026,,Tan J.,tan-c043d,3.88,1.21,3403560,,02:30,Lee K.,lee-dc494,,,2026-12-15
-Futures 2026,,Gatoto A.,gatoto,2.99,1.35,3403762,,08:30,Nortey I.,nortey-0c11d,,,2026-12-15
-Futures 2026,,Kukasian A.,kukasian,1.64,2.12,3403766,,08:30,Raynel A.,raynel,,,2026-12-15
-Futures 2026,,Ogunsakin O.,ogunsakin,1.96,1.75,3403768,,08:30,Hooper L.,hooper-6823d,,,2026-12-15
-Futures 2026,,Dugardin R.,dugardin,,,3403770,,08:30,Pontjodikromo S.,pontjodikromo-962dc,,,2026-12-15
-Futures 2026,,Nidunjianzan F.,nidunjianzan,1.83,1.84,3403774,,08:30,Herrmann T.,herrmann-6dbf7,,,2026-12-15
-Futures 2026,,Heinrich S.,heinrich-5733d,1.32,3.11,3403776,,08:30,Repakis W.,repakis,,,2026-12-15
-Futures 2026,,Tepmahc N.,tepmahc,1.25,3.61,3403934,,09:45,Lestir L.,lestir,,,2026-12-15
-Futures 2026,,Konstantinov A.,konstantinov-05598,9.25,1.04,3403938,,09:45,Picard M.,picard-9ff55,,,2026-12-15
-Futures 2026,,Smiej Y.,smiej,2.43,1.5,3403764,,10:00,Corbinais S.,corbinais,,,2026-12-15
-Futures 2026,,Peniston R.,peniston,,,3403772,,10:00,Abibsi M.,abibsi,,,2026-12-15
-Futures 2026,,Sancilio R.,sancilio-865dd,2.74,1.39,3403872,,10:00,Noce G.,noce-0a1e1,,,2026-12-15
-Futures 2026,,Radjenovic V.,radjenovic,1.72,2.0,3403876,,10:00,Perez Socas R.,perez-socas,,,2026-12-15
-Futures 2026,,Ujvary M.,ujvary,1.31,3.14,3403880,,10:00,Verbeek D.,verbeek-64a5b,,,2026-12-15
-Futures 2026,,Shylov H.,shylov,,,3403882,,10:00,Madaras D.,madaras,,,2026-12-15
-Futures 2026,,Dungs P.,dungs,4.42,1.17,3403936,,10:00,Makhlouf M.,makhlouf,,,2026-12-15
-Futures 2026,,Jones R.,jones-189e5,1.1,5.98,3403940,,10:00,Batsabaken Y.,batsabaken,,,2026-12-15
-Futures 2026,,Chetouane M.,chetouane,6.72,1.08,3403778,,11:30,Bosio G.,bosio-f82d1,,,2026-12-15
-Futures 2026,,Teglas I.,teglas-f623d,10.02,1.02,3403942,,11:30,Livet Novkirichka F.,livet-novkirichka,,,2026-12-15
-Futures 2026,,Montana F.,montana-31308,2.2,1.6,3403944,,11:30,Rohseano L.,rohseano,,,2026-12-15
-Futures 2026,,Oueslati M.,oueslati-83078,17.0,1.01,3403946,,11:30,Berkieta T.,berkieta,,,2026-12-15
-Futures 2026,,Spadola A.,spadola,,,3403868,,21:00,Misasi G.,misasi,,,2026-12-15
-Futures 2026,,Duran C.,duran-77e40,,,3403874,,21:00,Hausberger G.,hausberger-7587c,,,2026-12-15
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Han C.,han-45838,3.35,1.26,3403492,,02:30,O'Connell B.,o-connell-6a282,,,2026-12-15
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Underwood C.,underwood,1.55,2.24,3403494,,02:30,Hayduke II A.,hayduke-ii,,,2026-12-15
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Chodur A.,chodur,3.65,1.22,3403496,,02:30,Nguyen A.,nguyen-ef216,,,2026-12-15
-UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Day J.,day-59a7d,1.4,2.5,3403498,,02:30,Djakouris A.,djakouris,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Kis Balazs R.,kis-balazs,,,3403750,,08:00,Zaorski L.,zaorski-1e824,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Ingles Garre S.,ingles-garre,,,3404086,,09:00,Al-Amin K.,al-amin,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Coman M.,coman-da99a,,,3404088,,09:00,Castro Fabra M.,castro-fabra,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Paroulek T.,paroulek,,,3403752,,09:10,Guzmicky D.,guzmicky,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Doskocil M.,doskocil,,,3403754,,09:10,Tsarenko P.,tsarenko,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Woestendick C.,woestendick,,,3403138,,16:00,Chunduru P.,chunduru,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Chunduru A.,chunduru-eead3,,,3403140,,16:00,Beduhn A.,beduhn-16fb4,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Johnson C.,johnson-e1fe4,,,3403064,,20:00,Hilsen B.,hilsen,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Staley J.,staley,1.3,3.0,3402884,,02:00,Qariaqus D.,qariaqus,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Jurna E.,jurna,,,3403116,,09:00,Nizetic L.,nizetic,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Jurna E.,jurna,,,3401868,,13:10,Tomase E.,tomase,,,2026-12-15
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Aguilar Cardozo J.,aguilar-cardozo,1.26,3.63,3402410,,14:40,Rodriguez L.,rodriguez-b9b54,,,2026-12-15
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Lino C.,lino,11.65,1.02,3402412,,14:40,Guillen Meza A.,guillen-meza,,,2026-12-15
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Orlov V.,orlov-d8e3f,1.16,4.9,3402420,,15:30,Tenti F.,tenti-9fe5e,,,2026-12-15
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Dutra da Silva D.,dutra-da-silva,3.39,1.3,3402414,,16:00,Rodriguez Taverna S.,rodriguez-taverna,,,2026-12-15
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Aguilar Cardozo F.,aguilar-cardozo-9f958,3.17,1.33,3402416,,16:00,Estevez J.,estevez-4ab72,,,2026-12-15
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Remondy Pagotto V.,remondy-pagotto,6.92,1.08,3402422,,17:00,Kicker N.,kicker,,,2026-12-15
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Boscardin Dias P.,boscardin-dias-3afa8,1.18,4.46,3402418,,17:30,Tosetto R.,tosetto,,,2026-12-15
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Schenekenberg G.,schenekenberg,4.07,1.21,3404554,,17:30,Loureiro J.,loureiro-6c54c,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Munoz Navia D.,munoz-navia,10.15,1.03,3402840,,15:05,Alves M.,alves-4adf9,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Hollender N.,hollender,5.89,1.11,3404124,,15:05,Claverie L.,claverie,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Agamenone F.,agamenone,1.36,2.99,3402842,,15:10,Hernandez Serrano J.,hernandez-serrano,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Dellien M.,dellien-e101c,2.48,1.5,3402858,,16:30,Ambrogi L.,ambrogi,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Chopra K.,chopra-d0993,8.01,1.06,3402852,,17:00,Alvarez Valdes L.,alvarez-valdes,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Zeballos F.,zeballos-9936c,10.0,1.04,3404126,,17:00,Andrade Da Silva L.,andrade-da-silva,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Aboian V.,aboian-f7ddc,1.12,5.88,3402838,,18:30,Dickerson R.,dickerson-b5345,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Turcanu R.,turcanu-14bcb,1.84,1.87,3402846,,18:30,Magadan A.,magadan-68c65,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Osorio J.,osorio-7eecf,1.1,6.17,3402844,,19:00,Arias B.,arias-f7a89,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Covato M.,covato-e4035,1.88,1.83,3404118,,20:00,Hernandez Ramirez S.,hernandez-ramirez,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Perez B.,perez-5bc57,1.5,2.46,3404120,,20:00,Mouilleron Salvo M.,mouilleron-salvo,,,2026-12-15
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Lora S.,lora-b6d7a,4.91,1.15,3404122,,20:30,Ganesan A.,ganesan-7c731,,,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Hong S.,hong-0ce56,1.63,2.17,3403544,2.0,03:10,Johnson S.,johnson-a3da6,0.0,6-3,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,M Rifki F.,m-rifki,1.15,4.94,3403534,2.0,03:10,Van Herzeele J.,van-herzeele,0.0,6-3,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Demin Y.,demin,1.4,2.79,3403546,2.0,03:15,Honda N.,honda-48d1d,1.0,3-6 6-4,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Moriya H.,moriya,2.15,1.64,3401952,2.0,05:00,Jones M.,jones-07763,1.0,7-6 4-2,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Castelnuovo L.,castelnuovo,1.39,2.81,3403542,2.0,05:15,Delage P.,delage,0.0,6-4 7-5,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Dev S.,dev,3.5,1.27,3403540,2.0,06:05,Delaney J.,delaney,0.0,6-3,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Purcell M.,purcell-e05cf,1.13,5.38,3401950,2.0,06:50,Prihodko O.,prihodko,0.0,6-3 6-1,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Matsuoka H.,matsuoka-5fe86,1.05,8.73,3403538,2.0,09:05,Delaney J.,delaney-da784,0.0,6-1 6-2,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Sornlaksup P.,sornlaksup,2.41,1.53,3401946,2.0,09:40,Leong M.,leong-e28bd,1.0,2-6 7-5 6-0,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Milic O.,milic-b10f4,1.25,3.7,3401944,2.0,10:35,Bouzige M.,bouzige,0.0,6-4 6-4,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Cui J.,cui-f99f9,1.58,2.27,3401948,1.0,11:45,Samrej K.,samrej-f05ce,0.0,6-4 2-6 5-3,2026-12-15
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Harris B.,harris-5a94c,1.36,2.98,3403536,2.0,12:20,Simundza J.,simundza,0.0,,2026-12-15
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Gadamauri B.,gadamauri-10965,1.13,5.44,3402084,2.0,09:10,Marrero Curbelo I.,marrero-curbelo,0.0,6-2 7-5,2026-12-15
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Massard L.,massard,2.67,1.43,3404058,2.0,09:10,Kravchenko G.,kravchenko-62c4a,0.0,7-5,2026-12-15
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Makk P.,makk,1.73,2.02,3404056,2.0,10:50,Perego G.,perego-43ce2,1.0,7-6,2026-12-15
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Debru G.,debru-5353d,1.24,3.76,3404060,2.0,11:00,Milev Y.,milev,1.0,6-7 7-2,2026-12-15
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Rincon D.,rincon-d1dab,1.27,3.57,3402090,2.0,13:40,Krutykh O.,krutykh,0.0,6-4 7-5,2026-12-15
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Sanchez Quilez A.,sanchez-quilez,1.36,2.97,3402078,2.0,13:45,Almazan Valiente I.,almazan-valiente,0.0,7-2,2026-12-15
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Bonding O.,bonding,1.66,2.13,3404052,,15:30,Wehnelt K.,wehnelt,,,2026-12-15
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Grenier H.,grenier-baaf0,1.39,2.85,3404054,,15:40,Iannaccone F.,iannaccone,,,2026-12-15
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Deckers A.,deckers,2.08,1.69,3404064,,17:00,Bertola R.,bertola-e4bb8,,,2026-12-15
+Futures 2026,,Bertrand R.,bertrand-5e35a,1.02,12.68,3403906,2.0,11:40,Villoslada E.,villoslada,0.0,6-1 6-0,2026-12-15
+Futures 2026,,Rahmani K.,rahmani-1a554,1.02,11.89,3403902,2.0,12:10,Radu A.,radu-d67d6,0.0,6-3 6-1,2026-12-15
+Futures 2026,,Carboni L.,carboni-ecd4c,1.17,4.5,3403900,2.0,12:15,Van Wyk K.,van-wyk-15b5e,0.0,6-2 6-4,2026-12-15
+Futures 2026,,Ahouda W.,ahouda-6e19f,1.18,4.34,3404368,2.0,13:10,Rivera L.,rivera-b0190,0.0,6-4 6-4,2026-12-15
+Futures 2026,,Pabisiak K.,pabisiak,1.11,5.5,3404366,2.0,13:20,Rao A.,rao-25a04,0.0,6-3 6-2,2026-12-15
+Futures 2026,,Zhang M.,zhang-f7686,2.24,1.57,3403904,,14:00,De Felipe Garcia S.,de-felipe-garcia,,,2026-12-15
+Futures 2026,,Gurenko V.,gurenko,3.58,1.26,3404320,,14:00,Price Pelaez S.,price-pelaez,,,2026-12-15
+Futures 2026,,Munoz E.,munoz-1a9fc,1.67,2.08,3404370,,14:00,Kawada K.,kawada-fda32,,,2026-12-15
+Futures 2026,,Gallego J.,gallego-f593a,1.16,4.55,3404322,,14:20,Zavalaga Uculmana F.,zavalaga-uculmana,,,2026-12-15
+Futures 2026,,Barreiros Reyes M.,barreiros-reyes,1.25,3.5,3404318,2.0,14:20,Van Noord N.,van-noord,0.0,6-0 6-0,2026-12-15
+Futures 2026,,Darderi V.,darderi-55c66,1.06,7.26,3404324,,15:25,Monge V.,monge,,,2026-12-15
+Futures 2026,,Grippo V.,grippo-6a9f4,1.2,3.92,3404326,,15:30,Souza Pinto De Camargo E Silva A.,souza-pinto-de-camargo-e-silva,,,2026-12-15
+Futures 2026,,Bianchi J.,bianchi-12dc3,1.92,1.78,3404372,,15:30,Guerrero Hernandez I.,guerrero-hernandez,,,2026-12-15
+Futures 2026,,Perez A.,perez-1a3aa,4.16,1.2,3404374,,16:10,Chunduru P.,chunduru,,,2026-12-15
+Futures 2026,,Hernandez Vargas J.,hernandez-vargas,1.83,1.83,3404378,,16:15,Puello A.,puello,,,2026-12-15
+Futures 2026,,Fabre A.,fabre-33973,1.49,2.45,3404380,,16:20,Lynch A.,lynch-d62ba,,,2026-12-15
+Futures 2026,,Chayka A.,chayka-144f9,1.63,2.15,3404376,,16:25,Tavarez Pichardo J.,tavarez-pichardo,,,2026-12-15
+Futures 2026,,Fu H.,fu-061e3,2.09,1.65,3403418,,21:00,Storch S.,storch-68aa6,,,2026-12-15
+Futures 2026,,Stewart A.,stewart-f4060,2.91,1.35,3403420,,21:00,Sik M.,sik,,,2026-12-15
+Futures 2026,,Jones H.,jones-44ce4,1.19,4.13,3403424,,21:00,Ibraimi Y.,ibraimi-bd8e2,,,2026-12-15
+Futures 2026,,Beamish N.,beamish,4.7,1.15,3403430,,21:00,Falck R.,falck,,,2026-12-15
+Futures 2026,,Atkinson C.,atkinson-a95cf,1.61,2.18,3403444,,21:00,Baker N.,baker-1b882,,,2026-12-15
+Futures 2026,,Van Sambeek F.,van-sambeek,1.14,4.99,3403432,,22:30,Nicholls D.,nicholls-51063,,,2026-12-15
+Futures 2026,,Naidoo N.,naidoo,4.18,1.19,3403442,,22:30,Crowther C.,crowther,,,2026-12-15
+Futures 2026,,Echeverria J.,echeverria-ef17c,1.09,6.35,3403908,,23:00,Nurlanuly Z.,nurlanuly,,,2026-12-15
+Futures 2026,,Trifi A.,trifi,1.95,1.78,3403910,,23:00,Marques D.,marques-3196d,,,2026-12-15
+Futures 2026,,Trainauskas J.,trainauskas,3.43,1.28,3403912,,23:00,Jamji A.,jamji,,,2026-12-15
+Futures 2026,,Doig C.,doig,2.9,1.36,3403914,,23:00,D'Agostino S.,d-agostino,,,2026-12-15
+Futures 2026,,Bouchelaghem C.,bouchelaghem,1.1,6.35,3403916,,23:00,Hamza Reguig S.,hamza-reguig,,,2026-12-15
+Futures 2026,,Gogineni V.,gogineni,1.08,6.44,3403556,2.0,01:30,Mehrotra A.,mehrotra,0.0,6-1 6-1,2026-12-15
+Futures 2026,,Matsuoka S.,matsuoka-70764,1.21,3.93,3403576,2.0,01:30,Nishiwaki K.,nishiwaki,0.0,6-1 6-4,2026-12-15
+Futures 2026,,Weber A.,weber-173d1,1.15,4.72,3403548,2.0,01:30,Taka Y.,taka,0.0,6-3 6-4,2026-12-15
+Futures 2026,,Mukund S.,mukund,1.19,4.16,3403578,2.0,01:30,Alam S.,alam-9844b,0.0,6-3,2026-12-15
+Futures 2026,,Inui Y.,inui-6648b,3.05,1.31,3403550,2.0,02:30,Suksumrarn T.,suksumrarn,0.0,6-2 6-4,2026-12-15
+Futures 2026,,Lee K.,lee-dc494,1.2,4.15,3403560,2.0,02:30,Tan J.,tan-c043d,0.0,6-3,2026-12-15
+Futures 2026,,Taguchi R.,taguchi-3e3f3,1.54,2.29,3403558,2.0,02:30,Chen Y.,chen-d979c,0.0,6-4 6-1,2026-12-15
+Futures 2026,,Herrmann T.,herrmann-6dbf7,1.98,1.73,3403774,2.0,08:30,Nidunjianzan F.,nidunjianzan,1.0,3-6 6-3 6-3,2026-12-15
+Futures 2026,,Hooper L.,hooper-6823d,1.85,1.86,3403768,2.0,08:30,Ogunsakin O.,ogunsakin,0.0,6-0 7-5,2026-12-15
+Futures 2026,,Kukasian A.,kukasian,1.71,2.03,3403766,1.0,08:30,Raynel A.,raynel,0.0,6-2 2-0,2026-12-15
+Futures 2026,,Heinrich S.,heinrich-5733d,1.38,2.81,3403776,2.0,08:30,Repakis W.,repakis,1.0,7-5 3-6 6-0,2026-12-15
+Futures 2026,,Nortey I.,nortey-0c11d,1.4,2.75,3403762,2.0,08:30,Gatoto A.,gatoto,0.0,7-1,2026-12-15
+Futures 2026,,Dugardin R.,dugardin,1.52,2.34,3403770,2.0,08:30,Pontjodikromo S.,pontjodikromo-962dc,1.0,7-7 6-2,2026-12-15
+Futures 2026,,Smiej Y.,smiej,2.23,1.58,3403764,,10:00,Corbinais S.,corbinais,,,2026-12-15
+Futures 2026,,Picard M.,picard-9ff55,1.03,11.89,3403938,1.0,10:00,Konstantinov A.,konstantinov-05598,0.0,2-0,2026-12-15
+Futures 2026,,Peniston R.,peniston,1.02,13.56,3403772,2.0,10:00,Abibsi M.,abibsi,0.0,6-1 7-5,2026-12-15
+Futures 2026,,Tepmahc N.,tepmahc,1.23,3.8,3403934,2.0,10:00,Lestir L.,lestir,0.0,6-3 6-4,2026-12-15
+Futures 2026,,Jones R.,jones-189e5,1.02,10.96,3403940,2.0,10:00,Batsabaken Y.,batsabaken,0.0,6-3,2026-12-15
+Futures 2026,,Makhlouf M.,makhlouf,1.17,4.55,3403936,2.0,10:00,Dungs P.,dungs,0.0,7-1,2026-12-15
+Futures 2026,,Berkieta T.,berkieta,1.06,10.3,3403946,2.0,11:30,Oueslati M.,oueslati-83078,0.0,6-1 6-1,2026-12-15
+Futures 2026,,Bosio G.,bosio-f82d1,1.07,6.91,3403778,2.0,11:30,Chetouane M.,chetouane,0.0,6-2 6-2,2026-12-15
+Futures 2026,,Livet Novkirichka F.,livet-novkirichka,1.02,12.25,3403942,2.0,11:30,Teglas I.,teglas-f623d,0.0,6-4 6-1,2026-12-15
+Futures 2026,,Rohseano L.,rohseano,1.37,2.87,3403944,2.0,11:30,Montana F.,montana-31308,0.0,6-4 6-2,2026-12-15
+Futures 2026,,Teramo D.,teramo,2.93,1.34,3404398,,14:30,Zapp L.,zapp-e41cd,,,2026-12-15
+Futures 2026,,Flores Leyton S.,flores-leyton,10.44,1.04,3404400,,15:00,Branchetti G.,branchetti,,,2026-12-15
+Futures 2026,,Beckles D.,beckles-49dd9,1.87,1.82,3404402,,15:00,Meneo T.,meneo,,,2026-12-15
+Futures 2026,,Ferrari F.,ferrari-73d72,1.03,10.53,3404404,,16:30,Gonzalez C.,gonzalez-783fa,,,2026-12-15
+Futures 2026,,Silva Sovero C.,silva-sovero,4.98,1.14,3404406,,16:30,Perez B.,perez-c33e6,,,2026-12-15
+Futures 2026,,Garay V.,garay-33ff2,1.43,2.63,3404408,,18:00,Menzel Piccioli T.,menzel-piccioli,,,2026-12-15
+Futures 2026,,Becerra Otarola I.,becerra-otarola,7.75,1.03,3404410,,18:00,Malla B.,malla,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Underwood C.,underwood,1.55,2.21,3403494,2.0,02:30,Hayduke II A.,hayduke-ii,0.0,6-3 6-0,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,O'Connell B.,o-connell-6a282,1.26,3.25,3403492,2.0,02:30,Han C.,han-45838,0.0,6-3 6-1,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Chodur A.,chodur,3.55,1.22,3403496,2.0,02:30,Nguyen A.,nguyen-ef216,1.0,7-6 3-6 10-5,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Djakouris A.,djakouris,2.48,1.44,3403498,2.0,02:35,Day J.,day-59a7d,1.0,3-6 7-6 10-6,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Chow B.,chow-7e9ce,,,3404246,,15:30,Kim A.,kim-0c34d,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Kosseifi G.,kosseifi,3.23,1.26,3404242,,16:30,Ishibashi K.,ishibashi-e16a6,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Valdes G.,valdes-620a8,1.65,2.02,3404244,,16:30,Paternostro P.,paternostro,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Gordon A.,gordon-95c75,1.99,1.67,3404604,,16:30,Paradis S.,paradis-c58b0,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Zlotnik S.,zlotnik,,,3404248,,16:40,Zhang J.,zhang-b1065,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Vinbaytel N.,vinbaytel,,,3404254,,16:40,Phoebus A.,phoebus,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Gasimov K.,gasimov,1.94,1.71,3404256,,17:00,Johnson C.,johnson-e1fe4,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Moreno A.,moreno-778be,1.1,5.22,3404258,,17:00,Renfrow N.,renfrow,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Abzhan A.,abzhan,2.53,1.42,3404250,,17:40,Baerga-Torres A.,baerga-torres,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Miller C.,miller-44850,2.03,1.64,3404252,,17:40,Correa S.,correa-7e110,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Butera L.,butera-86150,2.43,1.46,3404260,,18:10,Clark E.,clark-0707b,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Hannig B.,hannig,1.43,2.5,3404262,,18:10,Stan M.,stan-97c8a,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Li A.,li-70d7e,2.1,1.6,3404264,,19:00,Spurling N.,spurling,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Taheri K.,taheri-49dc5,1.82,1.82,3404266,,19:00,Schiffman E.,schiffman,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Brumm J.,brumm,1.45,2.45,3404268,,19:00,Jayaraman S.,jayaraman-56945,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,O'Connell B.,o-connell-6a282,1.06,6.5,3404270,,19:00,Morazzi M.,morazzi,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Hegarty T.,hegarty-91164,2.13,1.6,3404272,,20:00,Yerdilda Y.,yerdilda,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Shirur R.,shirur,1.5,2.34,3404276,,20:00,Olar J.,olar,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Lopez Cherubino N.,lopez-cherubino,,,3404274,,20:05,Rodeia A.,rodeia,,,2026-12-15
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Hamrouni Z.,hamrouni,1.74,1.85,3404278,,21:10,Santos Gava K.,santos-gava,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Kis Balazs R.,kis-balazs,3.55,1.21,3403750,,08:00,Zaorski L.,zaorski-1e824,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Hradilek O.,hradilek,2.1,1.6,3404192,,08:00,Poklemba F.,poklemba,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Smejcky J.,smejcky,3.5,1.25,3404582,,08:00,Braynin A.,braynin,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Bosse P.,bosse,2.2,1.55,3404584,,08:00,Larwig N.,larwig,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Castro Fabra M.,castro-fabra,2.4,1.45,3404088,2.0,09:00,Coman M.,coman-da99a,0.0,7-5 6-1,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Ingles Garre S.,ingles-garre,4.23,1.15,3404086,2.0,09:00,Al-Amin K.,al-amin,0.0,7-6 6-2,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Paroulek T.,paroulek,1.05,6.75,3403752,,09:35,Guzmicky D.,guzmicky,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Szymczak O.,szymczak-fd7da,2.05,1.6,3404194,,09:45,Fiala J.,fiala-e56bd,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Wassermann D.,wassermann,1.18,4.0,3404196,,10:05,Tomic R.,tomic-d3830,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Doskocil M.,doskocil,1.28,3.15,3403754,,10:30,Tsarenko P.,tsarenko,,,2026-12-15
 UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Marek W.,marek-eb437,,,3403756,,10:30,Wassermann M.,wassermann-1c33c,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Leote Prata V.,leote-prata-ca676,,,3404090,,10:30,Paardekooper S.,paardekooper,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Muhammad T.,muhammad-572d3,,,3404092,,10:30,Volz M.,volz,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Curras Abasolo T.,curras-abasolo,,,3404094,,12:00,Machado M.,machado-375b6,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Zmak D.,zmak-9e7c0,,,3404096,,13:10,Avendano Cadena M.,avendano-cadena,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Tarrio Ponte A.,tarrio-ponte,,,3404098,,13:10,Pougault A.,pougault,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Bao D.,bao-5c1fa,2.78,1.35,3403324,,00:15,Bulte A.,bulte,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Nield M.,nield-5a27e,4.22,1.17,3403326,,00:15,Gadecki T.,gadecki-acd17,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Caruana F.,caruana-9a12d,1.96,1.69,3403328,,00:15,Schreiber B.,schreiber-4f6e8,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Connaughton L.,connaughton,2.08,1.61,3403330,,01:30,Van Der Merwe W.,van-der-merwe-8126b,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Valsamis E.,valsamis,1.55,2.19,3403332,,01:30,Vuglar L.,vuglar,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Galus P.,galus,2.2,1.55,3403694,,02:30,Tumbas Kajgo K.,tumbas-kajgo,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Pawar S.,pawar-4fcc8,,,3403696,,02:30,Rajski M.,rajski,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Yashpaul N.,yashpaul,2.05,1.67,3403532,,04:00,Poulesquen M.,poulesquen,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Dillon C.,dillon-c2fe0,,,3403698,,04:00,Mikovic M.,mikovic-165f9,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Kos D.,kos-fe52d,,,3403700,,04:00,Dikkenberg E.,dikkenberg,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Bredschneijder M.,bredschneijder-ae155,1.2,4.0,3403702,,05:30,Huang J.,huang-b8e0c,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Knezevic S.,knezevic-591fa,1.25,3.5,3403704,,05:30,Franchi E.,franchi-e45df,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Collins H.,collins-f20f1,,,3403322,,23:00,Vuglar L.,vuglar,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Valsamis E.,valsamis,,,3403334,,23:00,Staley J.,staley,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Connaughton L.,connaughton,,,3403336,,23:00,Bulte A.,bulte,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Bao D.,bao-5c1fa,,,3403338,,23:00,Van Der Merwe W.,van-der-merwe-8126b,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Braund A.,braund-1ea81,,,3403340,,23:00,Bruce-Smith J.,bruce-smith,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Ferguson C.,ferguson-67223,,,3403342,,23:00,Vasiliadis E.,vasiliadis-4c114,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Nield M.,nield-5a27e,,,3403344,,23:00,Schreiber B.,schreiber-4f6e8,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Caruana F.,caruana-9a12d,,,3403346,,23:00,Gadecki T.,gadecki-acd17,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Talajka T.,talajka,1.45,2.45,3404202,,10:45,Paulovic N.,paulovic,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Leote Prata V.,leote-prata-ca676,3.28,1.25,3404090,2.0,11:35,Paardekooper S.,paardekooper,1.0,6-3 4-6 10-8,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Milosavljevic M.,milosavljevic-8f119,2.4,1.45,3404622,,12:00,Siftar J.,siftar,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Paroulek F.,paroulek-8794b,1.6,2.08,3404200,,12:05,Glarner R.,glarner,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Muhammad T.,muhammad-572d3,2.73,1.35,3402300,2.0,12:05,Volz M.,volz,0.0,6-4 6-4,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Muhammad T.,muhammad-572d3,2.5,1.4,3404092,,12:10,Volz M.,volz,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Niederle P.,niederle,2.45,1.45,3404204,,12:10,Wassermann M.,wassermann-1c33c,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Nano M.,nano,2.39,1.48,3404198,,12:30,Pel S.,pel-dd57c,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Hatton P.,hatton-321f9,4.43,1.14,3404210,,13:30,Van Tilburg R.,van-tilburg,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Curras Abasolo T.,curras-abasolo,1.19,3.88,3404094,,13:40,Machado M.,machado-375b6,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Vales V.,vales-ca4dd,1.28,3.15,3404206,,13:40,Prachar J.,prachar,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Wagenknecht V.,wagenknecht,1.35,2.73,3404208,,13:40,Musil M.,musil-25b12,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Volesky J.,volesky,3.4,1.25,3404602,,13:40,Novansky M.,novansky,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Zmak D.,zmak-9e7c0,1.05,7.0,3404096,,15:20,Avendano Cadena M.,avendano-cadena,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/atp-men/,Tarrio Ponte A.,tarrio-ponte,3.0,1.3,3404098,,16:00,Pougault A.,pougault,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Bao D.,bao-5c1fa,2.78,1.35,3403324,,00:30,Bulte A.,bulte,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Nield M.,nield-5a27e,4.22,1.17,3403326,,00:30,Gadecki T.,gadecki-acd17,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Caruana F.,caruana-9a12d,1.96,1.69,3403328,,00:30,Schreiber B.,schreiber-4f6e8,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Connaughton L.,connaughton,1.97,1.68,3403330,,02:00,Van Der Merwe W.,van-der-merwe-8126b,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Valsamis E.,valsamis,1.52,2.3,3403332,,02:00,Vuglar L.,vuglar,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Pawar S.,pawar-4fcc8,12.5,1.03,3403696,,02:30,Rajski M.,rajski,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Mochizuki K.,mochizuki-e154a,1.11,5.2,3404114,2.0,02:30,Nguyen Q.,nguyen-794a8,0.0,6-2 6-3,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Galus P.,galus,2.23,1.55,3403694,2.0,02:30,Tumbas Kajgo K.,tumbas-kajgo,0.0,7-5 6-3,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Dikkenberg E.,dikkenberg,1.38,2.67,3403700,2.0,04:25,Kos D.,kos-fe52d,1.0,2-6 7-5 10-7,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Poulesquen M.,poulesquen,1.61,2.12,3403532,2.0,04:30,Yashpaul N.,yashpaul,0.0,6-2 6-2,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Dillon C.,dillon-c2fe0,8.0,1.03,3403698,,04:47,Mikovic M.,mikovic-165f9,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Bredschneijder M.,bredschneijder-ae155,1.17,4.15,3403702,2.0,06:35,Huang J.,huang-b8e0c,0.0,6-4 6-3,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Knezevic S.,knezevic-591fa,1.23,3.5,3403704,,07:00,Franchi E.,franchi-e45df,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Collins H.,collins-f20f1,1.13,4.68,3403322,,23:00,Vuglar L.,vuglar,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Valsamis E.,valsamis,3.5,1.23,3403334,,23:00,Staley J.,staley,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Caruana F.,caruana-9a12d,2.7,1.35,3403346,,23:00,Gadecki T.,gadecki-acd17,,,2026-12-15
 World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,Diallo G.,diallo-dd116,1.6,2.2,3402010,,00:00,Lee J.,lee-b47e0,,,2026-12-15
-World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,Shapovalov D.,shapovalov,2.2,1.6,3401916,,02:00,Paul T.,paul-324c3,,,2026-12-15
-World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,McDonald M.,mcdonald-4d935,1.6,2.2,3403174,,02:40,Lee J.,lee-b47e0,,,2026-12-15
-Futures 2026,,Asylkozhaev A.,asylkozhaev,,,3403798,,,Galea E.,galea-81378,,,2026-12-15
-Futures 2026,,Marigliano A.,marigliano,,,3403802,,,Chetverikov R.,chetverikov,,,2026-12-15
-Futures 2026,,Lagasio M.,lagasio,,,3404072,,,Limani F.,limani,,,2026-12-15
-Futures 2026,,Yevdayev M.,yevdayev,,,3404074,,,Sosedkin F.,sosedkin,,,2026-12-15
-Futures 2026,,Mura M.,mura,,,3404076,,,Immler K.,immler,,,2026-12-15
-Futures 2026,,Stepanov D.,stepanov-d0d4f,,,3404078,,,Mir Anglada L.,mir-anglada,,,2026-12-15
-Futures 2026,,Colasanto F.,colasanto,,,3404080,,,Pugliese F.,pugliese-fdd63,,,2026-12-15
-Futures 2026,,Constantin A.,constantin-cfd0d,,,3404082,,,Rosenkranz Koenig T.,rosenkranz-koenig,,,2026-12-15
+World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,Shapovalov D.,shapovalov,2.2,1.6,3401916,,03:00,Paul T.,paul-324c3,,,2026-12-15
+World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,McDonald M.,mcdonald-4d935,1.6,2.2,3403174,,04:00,Lee J.,lee-b47e0,,,2026-12-15
 Futures 2026,,Kolninov O.,kolninov,,,3404084,,,Macchione S.,macchione,,,2026-12-15
+Futures 2026,,Limani F.,limani,,,3404072,2.0,,Lagasio M.,lagasio,1.0,2-6 6-1 10-8,2026-12-15
+Futures 2026,,Mir Anglada L.,mir-anglada,,,3404078,2.0,,Stepanov D.,stepanov-d0d4f,1.0,3-6 6-2 10-7,2026-12-15
 Futures 2026,,Kolninov O.,kolninov,,,3403794,2.0,,Zikic A.,zikic,0.0,6-1 6-2,2026-12-15
 Futures 2026,,Pop D.,pop-e7591,,,3403800,2.0,,Tufekci K.,tufekci-40ff7,0.0,6-2 6-2,2026-12-15
+Futures 2026,,Asylkozhaev A.,asylkozhaev,,,3403798,2.0,,Galea E.,galea-81378,0.0,6-3 6-3,2026-12-15
 Futures 2026,,Gschiel A.,gschiel-16531,,,3403796,2.0,,Elia L.,elia-6a49a,0.0,6-3 7-5,2026-12-15
+Futures 2026,,Mura M.,mura,,,3404076,2.0,,Immler K.,immler,1.0,6-4 1-6 10-7,2026-12-15
+Futures 2026,,Yevdayev M.,yevdayev,,,3404074,2.0,,Sosedkin F.,sosedkin,0.0,6-4 6-2,2026-12-15
 Futures 2026,,Rosenkranz Koenig T.,rosenkranz-koenig,,,3403792,2.0,,Abedinzadeh A.,abedinzadeh,0.0,6-4 6-3,2026-12-15
+Futures 2026,,Colasanto F.,colasanto,,,3404080,2.0,,Pugliese F.,pugliese-fdd63,0.0,6-4 6-4,2026-12-15
 Futures 2026,,Constantin A.,constantin-cfd0d,,,3403790,2.0,,Valle F.,valle-d79c4,0.0,7-5 6-0,2026-12-15
-Futures 2026,,Shah K.,shah-f263b,,,3403724,,08:30,Ward T.,ward-ae3ea,,,2026-12-15
-Futures 2026,,Manuel J.,manuel-39567,1.67,2.1,3403726,,08:30,Peranovic L.,peranovic,,,2026-12-15
-Futures 2026,,Gales R.,gales,,,3403810,,08:30,Popirlan L.,popirlan,,,2026-12-15
-Futures 2026,,Brancatelli G.,brancatelli,,,3403812,,08:30,Russell G.,russell-96f2b,,,2026-12-15
-Futures 2026,,Ambarzumjan E.,ambarzumjan,,,3403814,,09:30,Riu M.,riu,,,2026-12-15
-Futures 2026,,Antoni R.,antoni,,,3403816,,09:30,Grasso F.,grasso-abf78,,,2026-12-15
-Futures 2026,,Knani O.,knani,,,3403818,,09:30,Matas Ortega X.,matas-ortega,,,2026-12-15
-Futures 2026,,Collignon K.,collignon-f24d7,1.5,2.35,3403820,,09:30,Bazil C.,bazil,,,2026-12-15
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Ristic M.,ristic-c4968,2.3,1.57,3402378,,09:00,Iatcenko P.,iatcenko,,,2026-12-15
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,De Stefano S.,de-stefano,1.25,3.68,3402390,,10:30,Gorgodze E.,gorgodze,,,2026-12-15
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Tubello A.,tubello,2.53,1.48,3402380,,12:00,Teichmann J.,teichmann,,,2026-12-15
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Alexandrova E.,alexandrova-3181a,1.08,7.09,3402376,,15:00,Falkowska W.,falkowska,,,2026-12-15
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Friedsam A.,friedsam,1.9,1.84,3402394,,16:30,Korpatsch T.,korpatsch,,,2026-12-15
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Minnen G.,minnen,1.08,7.24,3402396,,18:00,Feistel G.,feistel-30693,,,2026-12-15
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Stevens A.,stevens-ea018,2.73,1.41,3403476,,11:00,Simes A.,simes,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Borkop S.,borkop,,,3404100,,09:00,Romanova L.,romanova-476f1,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Dzjachangirova M.,dzjachangirova,,,3404102,,10:30,Avdeeva V.,avdeeva-1c802,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Phang Ziyi N.,phang-ziyi,,,3404104,,12:00,Barendse L.,barendse,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Tomase E.,tomase,,,3404106,,12:00,Jovanovic M.,jovanovic-b73b3,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Plosnik E.,plosnik,,,3404108,,13:10,Borodulina V.,borodulina,,,2026-12-15
-UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Leykina P.,leykina,,,3404110,,13:10,Hlahola M.,hlahola,,,2026-12-15
+Futures 2026,,Brancatelli G.,brancatelli,1.04,10.5,3403812,,08:30,Russell G.,russell-96f2b,,,2026-12-15
+Futures 2026,,Shah K.,shah-f263b,1.18,4.28,3403724,2.0,08:30,Ward T.,ward-ae3ea,0.0,6-1 6-1,2026-12-15
+Futures 2026,,Gales R.,gales,1.09,6.25,3403810,2.0,08:30,Popirlan L.,popirlan,0.0,6-1 6-1,2026-12-15
+Futures 2026,,Manuel J.,manuel-39567,1.65,2.09,3403726,2.0,08:30,Peranovic L.,peranovic,0.0,6-1 6-4,2026-12-15
+Futures 2026,,Matas Ortega X.,matas-ortega,1.09,6.08,3403818,2.0,09:30,Knani O.,knani,0.0,6-0 6-2,2026-12-15
+Futures 2026,,Bazil C.,bazil,2.62,1.42,3403820,2.0,09:30,Collignon K.,collignon-f24d7,0.0,6-2 7-6,2026-12-15
+Futures 2026,,Antoni R.,antoni,1.31,3.16,3403816,2.0,09:30,Grasso F.,grasso-abf78,1.0,7-5 5-7 12-10,2026-12-15
+Futures 2026,,Ambarzumjan E.,ambarzumjan,1.44,2.56,3403814,2.0,09:30,Riu M.,riu,0.0,7-5 6-3,2026-12-15
+Futures 2026,,Rivadeneira Gallegos F.,rivadeneira-gallegos,1.44,2.53,3404166,,13:00,Fernandez Badia A.,fernandez-badia,,,2026-12-15
+Futures 2026,,Pereyra F.,pereyra-76326,4.0,1.24,3404168,,13:00,De Pellegrin V.,de-pellegrin,,,2026-12-15
+Futures 2026,,Ortiz Gamonal D.,ortiz-gamonal,2.65,1.44,3404170,,13:00,Jarvis R.,jarvis-61be3,,,2026-12-15
+Futures 2026,,Correa Beguerie L.,correa-beguerie,2.6,1.43,3404172,,13:00,Tischner T.,tischner,,,2026-12-15
+Futures 2026,,Grandinetti T.,grandinetti-258c9,2.2,1.6,3404174,,13:00,Guadagno V.,guadagno,,,2026-12-15
+Futures 2026,,Rocha L.,rocha-1d2ba,1.63,2.1,3404178,,15:02,Benoit J.,benoit-f9422,,,2026-12-15
+Futures 2026,,Vasquez Gehrke A.,vasquez-gehrke,1.05,6.88,3404176,,15:05,Barreiro J.,barreiro,,,2026-12-15
+Futures 2026,,Gay F.,gay-1d3e5,1.09,6.5,3404180,,16:21,Perez Mora B.,perez-mora-f81d3,,,2026-12-15
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Ristic M.,ristic-c4968,2.29,1.58,3402378,2.0,09:10,Iatcenko P.,iatcenko,0.0,6-2 7-5,2026-12-15
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Gorgodze E.,gorgodze,3.57,1.28,3402390,2.0,10:55,De Stefano S.,de-stefano,1.0,2-6 6-4 6-4,2026-12-15
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Tubello A.,tubello,2.62,1.45,3402380,,13:15,Teichmann J.,teichmann,,,2026-12-15
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Alexandrova E.,alexandrova-3181a,1.11,5.98,3402376,,16:45,Falkowska W.,falkowska,,,2026-12-15
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Friedsam A.,friedsam,1.95,1.81,3402394,,18:15,Korpatsch T.,korpatsch,,,2026-12-15
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Minnen G.,minnen,1.08,7.35,3402396,,19:30,Feistel G.,feistel-30693,,,2026-12-15
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Rus A.,rus-a3117,1.09,6.25,3404510,2.0,13:10,Berecoechea N.,berecoechea,0.0,6-2 6-0,2026-12-15
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Yesypchuk D.,yesypchuk,2.96,1.35,3404514,2.0,13:10,Brockmann T.,brockmann,0.0,6-2 6-3,2026-12-15
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,De La Cruz Champagne J.,de-la-cruz-champagne,10.62,1.03,3404512,,13:20,Mettraux M.,mettraux,,,2026-12-15
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Liu K.,liu-7098b,2.25,1.57,3404518,,14:45,Vaissaud D.,vaissaud-9a2c0,,,2026-12-15
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Bartashevich Y.,bartashevich,1.03,11.11,3404516,,15:15,Avramovic A.,avramovic-069e6,,,2026-12-15
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Zamburek A.,zamburek,1.88,1.82,3404520,,15:25,Ceuca A.,ceuca,,,2026-12-15
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Garcia J.,garcia-af165,1.04,9.25,3404522,,16:00,Peet F.,peet-24dd0,,,2026-12-15
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Fullana L.,fullana,1.4,2.74,3404524,,16:30,Wirges A.,wirges,,,2026-12-15
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Naito Y.,naito-77ef5,1.16,4.51,3403464,,21:00,Tse E.,tse-0eb16,,,2026-12-15
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Stevens A.,stevens-ea018,2.9,1.34,3403476,,22:30,Simes A.,simes,,,2026-12-15
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Baker Z.,baker-92b7d,6.43,1.08,3403478,,22:30,Wan I.,wan-4f657,,,2026-12-15
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Das A.,das-0158d,1.27,3.13,3403482,,22:30,Barry M.,barry-728e2,,,2026-12-15
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Kosaka R.,kosaka-1e273,1.77,1.92,3403506,,22:30,Cilek M.,cilek,,,2026-12-15
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Klys N.,klys,11.67,1.03,3404450,,14:10,Tran D.,tran-40ae7,,,2026-12-15
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Clarke S.,clarke-6ae8e,7.12,1.06,3404452,,14:10,Rodero Contreras C.,rodero-contreras,,,2026-12-15
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Xu A.,xu-ef6ba,1.04,9.87,3404454,,14:10,Sousa Salazar N.,sousa-salazar,,,2026-12-15
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Barrera Aguirre I.,barrera-aguirre,1.07,7.38,3404456,,14:10,Rain Contreras F.,rain-contreras,,,2026-12-15
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Madrid Rocca M.,madrid-rocca-92c98,20.29,1.01,3404460,,15:25,Ce G.,ce,,,2026-12-15
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Cinalli L.,cinalli,1.04,9.02,3404458,,15:30,Hernandez Miranda J.,hernandez-miranda,,,2026-12-15
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Portoman A.,portoman,10.28,1.03,3404462,,16:15,Gabriel A.,gabriel-d7af2,,,2026-12-15
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Mi L.,mi,1.02,11.53,3404464,,19:00,Luna L.,luna-27fc1,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Hlavata N.,hlavata,,,3404214,,07:30,Meszarosova E.,meszarosova-2abb8,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Vajsejtlova T.,vajsejtlova,1.66,2.05,3404212,2.0,07:30,Sevcikova L.,sevcikova-458c4,0.0,6-1 6-2,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Kajabova K.,kajabova,2.1,1.6,3404218,,09:00,Daubnerova N.,daubnerova,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Bredberg Canizares D.,bredberg-canizares,1.67,1.97,3404220,2.0,09:00,Bojica S.,bojica,1.0,4-6 6-3 10-5,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Romanova L.,romanova-476f1,1.4,2.55,3404100,2.0,09:00,Borkop S.,borkop,1.0,6-0 6-7 10-3,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Pospisilova D.,pospisilova-942c1,2.48,1.43,3404216,2.0,09:05,Kroisova A.,kroisova,1.0,0-6 6-1 6-1,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Vojcinakova I.,vojcinakova,1.82,1.82,3404222,,10:40,Matouskova B.,matouskova-8da47,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Petruzelova L.,petruzelova-71e3d,1.01,10.17,3404224,,10:40,Jelínková A.,jelinkova-b7d43,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Avdeeva V.,avdeeva-1c802,2.6,1.39,3404102,2.0,10:40,Dzjachangirova M.,dzjachangirova,0.0,7-6 6-1,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Pavkova K.,pavkova,4.78,1.12,3404228,,12:10,Mandelikova K.,mandelikova,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Nakano S.,nakano-829ee,1.56,2.17,3404226,,12:30,Popescu A.,popescu-27c7f,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Tomase E.,tomase,1.11,5.12,3404106,,13:20,Jovanovic M.,jovanovic-b73b3,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Phang Ziyi N.,phang-ziyi,3.18,1.28,3404104,,13:40,Barendse L.,barendse,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Trush Y.,trush,1.22,3.53,3404230,,13:40,Melicharova K.,melicharova-56757,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Plosnik E.,plosnik,2.53,1.42,3404108,,14:30,Borodulina V.,borodulina,,,2026-12-15
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Leykina P.,leykina,1.4,2.55,3404110,,15:45,Hlahola M.,hlahola,,,2026-12-15
 UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Cerasa B.,cerasa,,,3403392,,00:15,Ma P.,ma-e1c38,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Carbis J.,carbis,,,3403404,,00:15,Dowerah A.,dowerah,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Quigley O.,quigley-4837a,4.4,1.14,3403410,,00:15,Dodaj C.,dodaj,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Carbis J.,carbis,,,3403404,,00:20,Dowerah A.,dowerah,,,2026-12-15
 UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Mancini A.,mancini-8825d,,,3403384,,01:30,Hristov B.,hristov-4c2f6,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Desai N.,desai-f7f3a,1.1,5.0,3403412,,01:30,Nad E.,nad-d59a0,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Gvozdenovic S.,gvozdenovic,6.5,1.05,3403706,,02:30,Heinzova I.,heinzova,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Pathummakuronen M.,pathummakuronen,7.5,1.03,3403780,,02:30,Hrdinkova D.,hrdinkova,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Djokic A.,djokic-9c317,9.0,1.01,3403708,,03:30,Svatikova L.,svatikova,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Lakshmi Prabha A.,lakshmi-prabha,1.28,3.18,3403710,,04:00,Muzinic H.,muzinic,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Plakk C.,plakk,3.33,1.26,3403712,,04:00,Salibayeva A.,salibayeva,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Franchi F.,franchi,1.07,6.0,3403782,,04:00,Mateva A.,mateva,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Zabrdac N.,zabrdac,6.65,1.06,3403714,,05:30,Ozeki A.,ozeki-d58b2,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Vasilescu A.,vasilescu-c0729,1.14,4.65,3403716,,05:35,Mikhailova M.,mikhailova,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Dodaj C.,dodaj,1.11,5.05,3403410,2.0,01:30,Quigley O.,quigley-4837a,0.0,6-0 6-4,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Desai N.,desai-f7f3a,1.12,5.0,3403412,2.0,02:15,Nad E.,nad-d59a0,0.0,6-2 6-4,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Djokic A.,djokic-9c317,8.5,1.02,3403708,,02:30,Svatikova L.,svatikova,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Pathummakuronen M.,pathummakuronen,10.17,1.02,3403780,,02:30,Hrdinkova D.,hrdinkova,,,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Heinzova I.,heinzova,1.08,6.0,3403706,2.0,02:30,Gvozdenovic S.,gvozdenovic,0.0,6-0 6-1,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Plakk C.,plakk,3.22,1.28,3403712,2.0,04:00,Salibayeva A.,salibayeva,1.0,3-6 6-4 10-6,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Franchi F.,franchi,1.07,6.2,3403782,2.0,04:00,Mateva A.,mateva,0.0,6-2 7-5,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Lakshmi Prabha A.,lakshmi-prabha,1.29,3.15,3403710,2.0,04:00,Muzinic H.,muzinic,0.0,6-4 7-5,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Ozeki A.,ozeki-d58b2,1.06,7.0,3403714,2.0,06:20,Zabrdac N.,zabrdac,0.0,6-1 6-3,2026-12-15
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Vasilescu A.,vasilescu-c0729,1.15,4.47,3403716,2.0,06:35,Mikhailova M.,mikhailova,0.0,6-1 6-4,2026-12-15
 UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Mancini A.,mancini-8825d,,,3403386,,23:00,Board J.,board-76ada,,,2026-12-15
 UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Sycamore A.,sycamore,,,3403388,,23:00,Hristov B.,hristov-4c2f6,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Carbis J.,carbis,,,3403394,,23:00,Ma P.,ma-e1c38,,,2026-12-15
 UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Cerasa B.,cerasa,,,3403396,,23:00,Dowerah A.,dowerah,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Fiani I.,fiani-5e9bb,,,3403400,,23:00,Nad E.,nad-d59a0,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Desai N.,desai-f7f3a,,,3403402,,23:00,Ward R.,ward-fb35f,,,2026-12-15
-UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Quigley O.,quigley-4837a,,,3403408,,23:00,Cameron I.,cameron-abc3d,,,2026-12-15
 UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Aulia A.,aulia-627c8,,,3403414,,23:00,Dodaj C.,dodaj,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Ivanova B.,ivanova-1a172,,,3403972,,,Balan S.,balan-a5451,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Valente D.,valente-38265,,,3403974,,,Karimli A.,karimli,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Oezay M.,oezay,14.0,1.0,3403980,,09:00,Garnevska V.,garnevska-4e795,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Sviglerova P.,sviglerova,3.65,1.23,3403964,,10:00,Argyrokastriti M.,argyrokastriti,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Teixido Garcia M.,teixido-garcia-b8df4,1.18,4.31,3403966,,10:00,Spasova B.,spasova,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Zyryanova A.,zyryanova,1.35,2.93,3403968,,10:00,Ferro G.,ferro-90972,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Cavus D.,cavus,8.5,1.03,3403970,,21:00,Coppez K.,coppez,,,2026-12-15
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Onozawa N.,onozawa-5a262,1.11,5.49,3403598,,03:00,Koyama H.,koyama-3871b,,,2026-12-15
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Podgorichani L.,podgorichani,2.24,1.57,3403606,,03:00,Nishimoto S.,nishimoto-aaada,,,2026-12-15
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Tadkaew P.,tadkaew,10.07,1.02,3403608,,03:00,Lan X.,lan-f3f48,,,2026-12-15
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Chimchum Y.,chimchum,,,3403624,,03:00,Suvirdjonkova D.,suvirdjonkova,,,2026-12-15
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Soares M.,soares-600b1,,,3404000,,,Mediorreal Arias V.,mediorreal-arias,,,2026-12-15
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Dourado Zimermman J.,dourado-zimermman,,,3404008,,,Larraya Guidi S.,larraya-guidi,,,2026-12-15
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Albieri S.,albieri-1bc99,,,3404010,,,Shibata L.,shibata-f8d16,,,2026-12-15
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Dias S.,dias-54c63,,,3404012,,,Estevez J.,estevez-a9151,,,2026-12-15
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Vidal L.,vidal-57783,,,3404014,,,Schincariol Barbosa G.,schincariol-barbosa,,,2026-12-15
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Bia Bernardes B.,bia-bernardes,,,3404004,,16:00,Sigrist I.,sigrist,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Villet M.,villet,,,3404028,,,Claeys L.,claeys-5c029,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Vosloo A.,vosloo-ab976,,,3404030,,,Kujovic K.,kujovic,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Paoletti M.,paoletti-761b4,1.03,10.5,3404022,,11:30,Husar S.,husar,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Ben Ezzedine M.,ben-ezzedine,4.34,1.18,3404024,,11:30,Luciano L.,luciano-2f974,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Bendhia S.,bendhia,9.75,1.02,3404026,,11:30,Andrienko M.,andrienko-add97,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Milic E.,milic-76965,1.88,1.8,3404034,,11:30,Sakellaridi S.,sakellaridi,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Ezzat Y.,ezzat-00f23,,,3404032,,23:00,Ivanovic G.,ivanovic-2f6dc,,,2026-12-15
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Krywoj M.,krywoj,9.47,1.03,3403654,,02:30,Apisah V.,apisah,,,2026-12-15
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Shek C.,shek,1.01,6.5,3403668,,03:00,Bhandari N.,bhandari-598e1,,,2026-12-15
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Tsao C.,tsao-f5af6,,,3403644,,04:00,Giam H.,giam,,,2026-12-15
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Lin Y.,lin-7e3ba,1.09,5.81,3403652,,04:00,Suzuki M.,suzuki-77779,,,2026-12-15
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Hong Y.,hong-d2477,1.11,5.43,3403656,,04:00,Kang N.,kang-b69d9,,,2026-12-15
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Lee P.,lee-118d4,2.23,1.56,3403658,,04:00,Sun Y.,sun-a07d0,,,2026-12-15
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Desvignes E.,desvignes,1.02,10.92,3403670,,04:00,Naswardhani L.,naswardhani,,,2026-12-15
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Wu H.,wu-4a894,3.02,1.32,3403650,,06:30,Danilova O.,danilova-6f8a4,,,2026-12-15
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Aikawa M.,aikawa,1.04,8.75,3403660,,06:30,Messerli T.,messerli,,,2026-12-15
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Nordikyan K.,nordikyan,4.0,1.18,3403500,,02:30,Bernales J.,bernales,,,2026-12-15
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Lee G.,lee-74bca,,,3403600,,,Sakulvongtana N.,sakulvongtana,,,2026-12-15
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Onozawa N.,onozawa-5a262,1.12,5.36,3403598,2.0,03:00,Koyama H.,koyama-3871b,0.0,6-2 6-3,2026-12-15
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Suvirdjonkova D.,suvirdjonkova,1.7,2.05,3403624,2.0,03:00,Chimchum Y.,chimchum,0.0,6-4 6-3,2026-12-15
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Lan X.,lan-f3f48,1.02,9.89,3403608,2.0,03:00,Tadkaew P.,tadkaew,1.0,6-7 6-2,2026-12-15
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Nishimoto S.,nishimoto-aaada,1.57,2.25,3403606,2.0,03:00,Podgorichani L.,podgorichani,0.0,7-5 6-1,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Bia Bernardes B.,bia-bernardes,1.76,1.93,3404004,,16:00,Sigrist I.,sigrist,,,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Vidal L.,vidal-57783,1.38,2.81,3404014,,16:00,Schincariol Barbosa G.,schincariol-barbosa,,,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Gobbi Monllau A.,gobbi-monllau,1.04,10.3,3404016,,16:00,Higuita Barraza M.,higuita-barraza,,,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Dourado Zimermman J.,dourado-zimermman,11.07,1.02,3404008,,17:30,Larraya Guidi S.,larraya-guidi,,,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Paoletti M.,paoletti-761b4,1.02,12.94,3404022,2.0,11:30,Husar S.,husar,0.0,6-0 6-0,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Andrienko M.,andrienko-add97,1.03,11.78,3404026,2.0,11:30,Bendhia S.,bendhia,0.0,6-0 6-1,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Luciano L.,luciano-2f974,1.18,4.3,3404024,2.0,11:30,Ben Ezzedine M.,ben-ezzedine,0.0,6-1 6-3,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Sakellaridi S.,sakellaridi,1.54,2.28,3404034,2.0,11:30,Milic E.,milic-76965,0.0,6-4 6-1,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Nakao K.,nakao,,,3403646,2.0,01:30,Chen N.,chen-f3c09,0.0,6-0 6-3,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Shek C.,shek,9.5,1.06,3403668,2.0,02:30,Bhandari N.,bhandari-598e1,0.0,6-0 6-1,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Apisah V.,apisah,1.03,9.91,3403654,2.0,02:30,Krywoj M.,krywoj,0.0,6-2 6-2,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Tsao C.,tsao-f5af6,1.01,11.0,3403644,2.0,04:00,Giam H.,giam,0.0,6-0 6-0,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Sun Y.,sun-a07d0,1.49,2.41,3403658,2.0,04:00,Lee P.,lee-118d4,0.0,6-0 6-4,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Lin Y.,lin-7e3ba,1.09,5.95,3403652,2.0,04:00,Suzuki M.,suzuki-77779,0.0,6-1 6-2,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Desvignes E.,desvignes,1.02,12.82,3403670,2.0,04:00,Naswardhani L.,naswardhani,0.0,6-2 6-4,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Hong Y.,hong-d2477,1.11,5.38,3403656,2.0,04:00,Kang N.,kang-b69d9,1.0,7-6 3-2,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Aikawa M.,aikawa,1.05,8.69,3403660,2.0,06:30,Messerli T.,messerli,0.0,6-2 6-1,2026-12-15
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Danilova O.,danilova-6f8a4,1.3,3.36,3403650,2.0,06:30,Wu H.,wu-4a894,0.0,6-3 6-2,2026-12-15
 UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Kay S.,kay-e7b3c,,,3403528,,02:30,Marakhtanova P.,marakhtanova,,,2026-12-15
-UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Allegre O.,allegre-f7764,2.97,1.31,3403760,,02:30,Marakhtanova P.,marakhtanova,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Khramtsova J.,khramtsova,,,3403832,,,Azizyan M.,azizyan,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Bernales J.,bernales,1.21,3.7,3403500,2.0,02:30,Nordikyan K.,nordikyan,1.0,6-1 3-6 10-7,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Marakhtanova P.,marakhtanova,1.33,2.96,3403760,2.0,02:30,Allegre O.,allegre-f7764,0.0,6-1 6-1,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,McTorry C.,mctorry,5.22,1.1,3404288,,17:00,Fouad N.,fouad-04e39,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Grigoreva A.,grigoreva,1.56,2.22,3404290,,17:00,Fiorello M.,fiorello,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Rhoden B.,rhoden-579c7,,,3404292,,18:10,Olofson E.,olofson,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Singeorzan J.,singeorzan,1.22,3.65,3404294,,18:10,Zigliara C.,zigliara,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Nordikyan K.,nordikyan,8.25,1.02,3404296,,19:00,Khatamova S.,khatamova,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Suh S.,suh-54991,,,3404298,,19:00,McKenzie K.,mckenzie-d754d,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Huang R.,huang-aeda5,,,3404300,,19:00,Castillo Meza M.,castillo-meza,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Allegre O.,allegre-f7764,8.25,1.02,3404302,,19:00,Miroshnichenko V.,miroshnichenko-94494,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Reynoldson E.,reynoldson,3.28,1.25,3404304,,20:00,Pearce E.,pearce-58b1e,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Schafer B.,schafer-fc13a,2.28,1.5,3404306,,20:00,Webster S.,webster-5ef00,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Webster S.,webster-17fc6,5.37,1.09,3404308,,20:00,Parkhomenko A.,parkhomenko-f7bde,,,2026-12-15
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Roberts J.,roberts-a000c,4.55,1.12,3404310,,21:10,Johnson P.,johnson-096bd,,,2026-12-15
 Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Auer S.,auer-0cbba,,,3403834,,,Fenyves G.,fenyves,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Kenzhibayeva S.,kenzhibayeva,,,3403836,,,Kostova A.,kostova-54477,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Cirpanli D.,cirpanli,,,3403838,,,Shabanpour H.,shabanpour,,,2026-12-15
 Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Soulie A.,soulie-46233,,,3403840,,,Tig P.,tig,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Krastenova G.,krastenova,,,3403842,,,Brotea A.,brotea,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Kartseva A.,kartseva,,,3403844,,,Xantava T.,xantava,,,2026-12-15
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Agureeva E.,agureeva-df4cc,,,3403846,,,Stabauer T.,stabauer,,,2026-12-15
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Maia Citolino M.,maia-citolino,,,3403848,,13:00,Anghel A.,anghel-a89ed,,,2026-12-15
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Santos S.,santos-5c6b0,,,3403850,,13:00,Martins Xavier A.,martins-xavier,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Gasparini C.,gasparini-b1e8b,,,3403858,,,Anikina E.,anikina,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Ren K.,ren-c1f90,,,3403746,,08:35,Pieroni S.,pieroni-2abdf,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Boussaffir S.,boussaffir,,,3403860,,08:35,Kapcia V.,kapcia,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Pascual Montalvo I.,pascual-montalvo,1.15,4.6,3403854,,10:05,Skopintseva P.,skopintseva,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Pawelska M.,pawelska,1.15,4.5,3403856,,10:05,Dho N.,dho,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Rodriguez L.,rodriguez-af749,,,3403862,,10:05,Fiadosik K.,fiadosik,,,2026-12-15
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Horacek S.,horacek,,,3403864,,10:05,Lorrimer K.,lorrimer,,,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Santos S.,santos-5c6b0,3.48,1.27,3403850,,13:00,Martins Xavier A.,martins-xavier,,,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Zuccon V.,zuccon,1.53,2.32,3404184,,13:00,Shibata L.,shibata-541bf,,,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Zouein Yaez C.,zouein-yaez,1.04,8.25,3404186,,13:00,Liotto de Carvalho B.,liotto-de-carvalho,,,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Maia Citolino M.,maia-citolino,11.67,1.03,3403848,,14:30,Anghel A.,anghel-a89ed,,,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Gomes Ferreira G.,gomes-ferreira-c23c1,1.14,4.53,3404188,,14:30,Furlan Britzki A.,furlan-britzki,,,2026-12-15
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Rodrigues K.,rodrigues-e87ca,1.1,5.37,3404190,,14:30,De Mattos Silva I.,de-mattos-silva,,,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Gasparini C.,gasparini-b1e8b,,,3403858,,08:33,Anikina E.,anikina,,,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,De Baene R.,de-baene,2.93,1.36,3403748,2.0,08:33,Oh J.,oh-800ea,0.0,6-3 6-3,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Pieroni S.,pieroni-2abdf,3.07,1.31,3403746,2.0,08:33,Ren K.,ren-c1f90,1.0,7-5 3-6 12-10,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Boussaffir S.,boussaffir,1.45,2.5,3403860,2.0,08:35,Kapcia V.,kapcia,0.0,6-1 6-2,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Rodriguez L.,rodriguez-af749,1.02,9.75,3403862,,10:00,Fiadosik K.,fiadosik,,,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Pascual Montalvo I.,pascual-montalvo,1.09,5.77,3403854,2.0,10:11,Skopintseva P.,skopintseva,0.0,6-3 6-2,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Pawelska M.,pawelska,1.13,4.72,3403856,2.0,10:20,Dho N.,dho,0.0,6-2 6-2,2026-12-15
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Horacek S.,horacek,2.01,1.74,3403864,2.0,10:40,Lorrimer K.,lorrimer,0.0,7-6 6-4,2026-12-15
 World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/wta-women/,Stearns P.,stearns-1fdf2,2.4,1.5,3403080,,00:00,Jovic I.,jovic-19208,,,2026-12-15
-World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/wta-women/,Bouzkova M.,bouzkova,2.75,1.4,3402308,,00:40,Gauff C.,gauff,,,2026-12-15
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Travaglia S.,travaglia,1.8,1.91,3402076,,09:00,Miyoshi K.,miyoshi-1fb72,,,2026-12-16
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Ursu V.,ursu-62e97,3.11,1.31,3402088,,09:00,Ghibaudo A.,ghibaudo,,,2026-12-16
-Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Martin Manzano J.,martin-manzano,1.36,2.63,3404062,,09:00,Colombo A.,colombo-56b04,,,2026-12-16
-Futures 2026,,Fu H.,fu-061e3,2.07,1.67,3403418,,00:00,Storch S.,storch-68aa6,,,2026-12-16
-Futures 2026,,Stewart A.,stewart-f4060,,,3403420,,00:00,Sik M.,sik,,,2026-12-16
-Futures 2026,,Visaya A.,visaya,2.0,1.71,3403422,,00:00,Satara H.,satara,,,2026-12-16
-Futures 2026,,Jones H.,jones-44ce4,1.2,4.14,3403424,,00:00,Ibraimi Y.,ibraimi-bd8e2,,,2026-12-16
-Futures 2026,,Milburn K.,milburn,3.88,1.22,3403426,,00:00,Loutit J.,loutit,,,2026-12-16
-Futures 2026,,Beamish N.,beamish,3.88,1.22,3403430,,00:00,Falck R.,falck,,,2026-12-16
-Futures 2026,,Van Sambeek F.,van-sambeek,1.14,4.85,3403432,,00:00,Nicholls D.,nicholls-51063,,,2026-12-16
-Futures 2026,,Wensley S.,wensley,1.72,1.98,3403436,,00:00,Arcon A.,arcon,,,2026-12-16
-Futures 2026,,Naidoo N.,naidoo,,,3403442,,00:00,Crowther C.,crowther,,,2026-12-16
-Futures 2026,,Atkinson C.,atkinson-a95cf,1.53,2.33,3403444,,00:00,Baker N.,baker-1b882,,,2026-12-16
-Futures 2026,,Werner E.,werner-c464a,11.5,1.01,3403446,,00:00,Bradshaw J.,bradshaw-06801,,,2026-12-16
-Futures 2026,,Echeverria J.,echeverria-ef17c,1.04,9.0,3403908,,09:00,Nurlanuly Z.,nurlanuly,,,2026-12-16
-Futures 2026,,Trifi A.,trifi,2.0,1.73,3403910,,09:00,Marques D.,marques-3196d,,,2026-12-16
-Futures 2026,,Trainauskas J.,trainauskas,3.47,1.3,3403912,,09:00,Jamji A.,jamji,,,2026-12-16
-Futures 2026,,Doig C.,doig,3.47,1.3,3403914,,09:00,D'Agostino S.,d-agostino,,,2026-12-16
-Futures 2026,,Bouchelaghem C.,bouchelaghem,1.08,7.0,3403916,,09:00,Hamza Reguig S.,hamza-reguig,,,2026-12-16
-Futures 2026,,Statham M.,statham-d87cb,,,3403552,,01:30,Chang A.,chang-ddf68,,,2026-12-16
-Futures 2026,,Lee D.,lee-42da3,,,3403554,,01:30,Mueller C.,mueller-e26d8,,,2026-12-16
-Futures 2026,,Host T.,host-82934,,,3403562,,01:30,Koizumi N.,koizumi-d8ff3,,,2026-12-16
-Futures 2026,,Marterer M.,marterer,,,3403564,,01:30,Barki N.,barki-be9dc,,,2026-12-16
-Futures 2026,,Jeong Y.,jeong-d9946,,,3403566,,01:30,Jimenez M.,jimenez-a9af9,,,2026-12-16
-Futures 2026,,Karthik P.,karthik,,,3403568,,01:30,Oh C.,oh-cb240,,,2026-12-16
-Futures 2026,,Abdul Hazli I.,abdul-hazli,,,3403574,,01:30,Vishenchuk Vishenko D.,vishenchuk-vishenko,,,2026-12-16
-World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,Tiafoe F.,tiafoe,,,3401548,,00:30,Paul T.,paul-324c3,,,2026-12-16
-World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,Zheng M.,zheng-c91db,,,3401546,,02:00,Lee J.,lee-b47e0,,,2026-12-16
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Sorribes Tormo S.,sorribes-tormo,2.51,1.5,3402382,,09:00,Jacquemot E.,jacquemot,,,2026-12-16
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Zhang S.,zhang-7824a,1.18,4.49,3402384,,09:00,Avdeeva J.,avdeeva-f77e5,,,2026-12-16
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Monnot A.,monnot,4.29,1.2,3402392,,09:00,Ponchet J.,ponchet,,,2026-12-16
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Smith T.,smith-29926,3.34,1.28,3403110,,09:00,Valdmannova V.,valdmannova,,,2026-12-16
-Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Pigato L.,pigato-fbd6b,1.06,7.14,3404112,,09:00,Boulard L.,boulard,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Naito Y.,naito-77ef5,1.12,5.38,3403464,,00:00,Tse E.,tse-0eb16,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Buchnik M.,buchnik-40594,5.38,1.12,3403466,,00:00,Lahey A.,lahey,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Lu J.,lu-ce849,1.04,8.25,3403470,,00:00,Ohashi R.,ohashi-ad4ca,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Misic U.,misic-be169,10.25,1.02,3403472,,00:00,Nishimura K.,nishimura-ba5a6,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Baker Z.,baker-92b7d,5.25,1.1,3403478,,00:00,Wan I.,wan-4f657,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Das A.,das-0158d,1.22,3.93,3403482,,00:00,Barry M.,barry-728e2,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Gale L.,gale-bf9f7,13.0,1.01,3403484,,00:00,Ito A.,ito-dabf4,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Tran E.,tran-bf348,13.0,1.01,3403502,,00:00,Sharma A.,sharma-43055,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Mushika M.,mushika-0bdc0,1.35,2.95,3403504,,00:00,McKenzie N.,mckenzie-f0c9f,,,2026-12-16
-Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Kosaka R.,kosaka-1e273,1.61,2.2,3403506,,00:00,Cilek M.,cilek,,,2026-12-16
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Lekomtseva U.,lekomtseva,,,3403976,,07:00,Yoruk I.,yoruk,,,2026-12-16
-Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Eigelsbach E.,eigelsbach,,,3403978,,07:00,Pawlak L.,pawlak-ecc54,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Nepliy E.,nepliy,,,3403596,,03:00,Liu Y.,liu-a6123,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Son H.,son-95368,,,3403602,,03:00,Chanta A.,chanta-3fff8,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Naklo T.,naklo,,,3403604,,03:00,Ha S.,ha-8ce95,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Matsumoto Y.,matsumoto-c3869,,,3403610,,03:00,Desai Z.,desai-207b6,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Wu R.,wu-2e745,,,3403614,,03:00,Yoshida S.,yoshida-2d554,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Choi O.,choi-edcce,,,3403616,,03:00,Jang G.,jang-e71f6,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Varaksina A.,varaksina,,,3403618,,03:00,Cheapchandej P.,cheapchandej,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Yodpetch K.,yodpetch,,,3403620,,03:00,Yuldasheva S.,yuldasheva-2a083,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Deng T.,deng-f3056,,,3403622,,03:00,Arifullina A.,arifullina,,,2026-12-16
-Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Zhang Y.,zhang-5b163,,,3403626,,03:00,Wang J.,wang-010e0,,,2026-12-16
-Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Tona M.,tona-6576b,,,3403998,,03:00,Ibiraba Melleiro Junior C.,ibiraba-melleiro-junior,,,2026-12-16
-Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Shaikh H.,shaikh-8b6c9,,,3404018,,09:00,Hays G.,hays,,,2026-12-16
+World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/wta-women/,Bouzkova M.,bouzkova,2.75,1.4,3402308,,01:00,Gauff C.,gauff,,,2026-12-15
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Smith T.,smith-29926,3.33,1.29,3403110,,09:00,Valdmannova V.,valdmannova,,,2026-12-16
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Zhang S.,zhang-7824a,1.19,4.38,3402384,,10:30,Avdeeva J.,avdeeva-f77e5,,,2026-12-16
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Sorribes Tormo S.,sorribes-tormo,2.54,1.48,3402382,,12:00,Jacquemot E.,jacquemot,,,2026-12-16
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Monnot A.,monnot,4.24,1.2,3402392,,13:30,Ponchet J.,ponchet,,,2026-12-16
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Pigato L.,pigato-fbd6b,1.07,7.45,3404112,,16:30,Boulard L.,boulard,,,2026-12-16
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Herazo Gonzalez M.,herazo-gonzalez,2.78,1.38,3404498,,04:00,Efremova K.,efremova-e4701,,,2026-12-16
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Egorova D.,egorova-5b1bf,1.11,5.83,3404500,,04:00,Meyer Auf Der Heide L.,meyer-auf-der-heide,,,2026-12-16
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Smith R.,smith-0506a,4.19,1.2,3404502,,04:00,Bohrer Martins C.,bohrer-martins,,,2026-12-16
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Niemeier J.,niemeier,1.02,9.75,3404504,,04:00,Fu K.,fu-ccfee,,,2026-12-16
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Sharabura K.,sharabura,9.67,1.02,3404506,,04:00,Pedretti T.,pedretti,,,2026-12-16
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Burgic Bucko E.,burgic-bucko,3.9,1.22,3404508,,04:00,Zantedeschi A.,zantedeschi,,,2026-12-16
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Maduzzi G.,maduzzi,1.92,1.78,3404526,,04:00,Rouvroy M.,rouvroy,,,2026-12-16
+Punta Cana 3 ITF,https://www.tennisexplorer.com/punta-cana-3-itf/2026/wta-women/,Johnson S.,johnson-d42b6,2.75,1.41,3404528,,04:00,Gatica B.,gatica,,,2026-12-16
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Buchnik M.,buchnik-40594,6.08,1.08,3403466,,00:00,Lahey A.,lahey,,,2026-12-16
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Lu J.,lu-ce849,1.04,8.28,3403470,,00:00,Ohashi R.,ohashi-ad4ca,,,2026-12-16
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Misic U.,misic-be169,13.08,1.02,3403472,,00:00,Nishimura K.,nishimura-ba5a6,,,2026-12-16
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Gale L.,gale-bf9f7,10.51,1.02,3403484,,00:00,Ito A.,ito-dabf4,,,2026-12-16
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Tran E.,tran-bf348,13.02,1.02,3403502,,00:00,Sharma A.,sharma-43055,,,2026-12-16
+Tauranga ITF,https://www.tennisexplorer.com/tauranga-itf/2026/wta-women/,Mushika M.,mushika-0bdc0,1.35,2.83,3403504,,01:30,McKenzie N.,mckenzie-f0c9f,,,2026-12-16
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Sanchez A.,sanchez-e4e94,1.02,11.0,3404434,,05:00,Zharkikh M.,zharkikh,,,2026-12-16
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Lizarazo Y.,lizarazo,1.3,3.33,3404438,,05:00,Fernandez B.,fernandez-5ed6d,,,2026-12-16
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Korpanec Davies A.,korpanec-davies,2.2,1.6,3404440,,05:00,Moyano L.,moyano-bbc21,,,2026-12-16
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Fajardo S.,fajardo-74af0,1.28,3.25,3404442,,05:00,Garcia Rojas V.,garcia-rojas,,,2026-12-16
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Rodriguez V.,rodriguez-21567,1.04,8.25,3404446,,05:00,Castro Zunino M.,castro-zunino,,,2026-12-16
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Rodriguez A.,rodriguez-87f94,1.78,1.9,3404448,,05:00,Maguina Bunikowska F.,maguina-bunikowska,,,2026-12-16
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Wagner O.,wagner-14d85,4.5,1.2,3404436,,15:00,O'Brien I.,o-brien-cb8ff,,,2026-12-16
+Lima 14 ITF,https://www.tennisexplorer.com/lima-14-itf/2026/wta-women/,Pestana Gonzales M.,pestana-gonzales,26.0,1.0,3404444,,15:00,Vogt M.,vogt-100dc,,,2026-12-16
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Vojcinakova I.,vojcinakova,3.5,1.25,3404648,,07:30,Marcinkevica D.,marcinkevica,,,2026-12-16
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Petruzelova L.,petruzelova-71e3d,,,3404650,,07:30,Matouskova B.,matouskova-8da47,,,2026-12-16
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Pavkova K.,pavkova,,,3404654,,10:00,Melicharova K.,melicharova-56757,,,2026-12-16
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Hlavata N.,hlavata,,,3404656,,10:00,Vajsejtlova T.,vajsejtlova,,,2026-12-16
+UTR Pro Tennis Series 5,https://www.tennisexplorer.com/utr-pro-tennis-series-5/2026/wta-women/,Trush Y.,trush,,,3404652,,11:30,Nesmianovych A.,nesmianovych,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Carbis J.,carbis,,,3403394,,00:15,Ma P.,ma-e1c38,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Fiani I.,fiani-5e9bb,,,3403400,,00:15,Nad E.,nad-d59a0,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Desai N.,desai-f7f3a,1.9,1.78,3403402,,01:30,Ward R.,ward-fb35f,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Quigley O.,quigley-4837a,,,3403408,,01:30,Cameron I.,cameron-abc3d,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Plakk C.,plakk,1.67,1.99,3404628,,02:30,Kuparev A.,kuparev,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Vasilescu A.,vasilescu-c0729,2.24,1.55,3404630,,02:30,Pankratova M.,pankratova,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Zabrdac N.,zabrdac,6.75,1.06,3404626,,03:30,Mikhailova M.,mikhailova,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Franchi F.,franchi,,,3404620,,04:00,Veldman K.,veldman,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Djokic A.,djokic-9c317,1.29,3.2,3404632,,04:00,Muzinic H.,muzinic,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Lakshmi Prabha A.,lakshmi-prabha,,,3404662,,04:00,Ishii A.,ishii-f1801,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Gvozdenovic S.,gvozdenovic,,,3404664,,05:30,Mateva A.,mateva,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/wta-women/,Deepoem V.,deepoem,,,3404666,,07:00,Salibayeva A.,salibayeva,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Sviglerova P.,sviglerova,3.62,1.24,3403964,,09:30,Argyrokastriti M.,argyrokastriti,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Teixido Garcia M.,teixido-garcia-b8df4,1.17,4.43,3403966,,09:30,Spasova B.,spasova,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Zyryanova A.,zyryanova,1.31,3.14,3403968,,09:30,Ferro G.,ferro-90972,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Cavus D.,cavus,13.25,1.02,3403970,,09:30,Coppez K.,coppez,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Ivanova B.,ivanova-1a172,2.38,1.5,3403972,,09:30,Balan S.,balan-a5451,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Valente D.,valente-38265,1.02,13.0,3403974,,09:30,Karimli A.,karimli,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Lekomtseva U.,lekomtseva,5.5,1.12,3403976,,09:30,Yoruk I.,yoruk,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Oezay M.,oezay,15.25,1.02,3403980,,09:30,Garnevska V.,garnevska-4e795,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Eigelsbach E.,eigelsbach,1.68,2.06,3403978,,10:00,Pawlak L.,pawlak-ecc54,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Son H.,son-95368,4.44,1.16,3403602,,03:00,Chanta A.,chanta-3fff8,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Naklo T.,naklo,1.03,9.56,3403604,,03:00,Ha S.,ha-8ce95,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Varaksina A.,varaksina,5.74,1.1,3403618,,03:00,Cheapchandej P.,cheapchandej,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Yodpetch K.,yodpetch,1.05,8.25,3403620,,03:00,Yuldasheva S.,yuldasheva-2a083,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Hoedt M.,hoedt,,,3403612,,04:30,Meshcheryakova K.,meshcheryakova,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Wu R.,wu-2e745,2.44,1.49,3403614,,04:30,Yoshida S.,yoshida-2d554,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Deng T.,deng-f3056,1.38,2.82,3403622,,04:30,Arifullina A.,arifullina,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Matsumoto Y.,matsumoto-c3869,2.21,1.6,3403610,,05:30,Desai Z.,desai-207b6,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Choi O.,choi-edcce,2.37,1.53,3403616,,05:30,Jang G.,jang-e71f6,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Zhang Y.,zhang-5b163,2.58,1.44,3403626,,05:30,Wang J.,wang-010e0,,,2026-12-16
+Hua Hin 7 ITF,https://www.tennisexplorer.com/hua-hin-7-itf/2026/wta-women/,Nepliy E.,nepliy,1.42,2.68,3403596,,06:00,Liu Y.,liu-a6123,,,2026-12-16
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Tona M.,tona-6576b,7.0,1.12,3403998,,13:00,Ibiraba Melleiro Junior C.,ibiraba-melleiro-junior,,,2026-12-16
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Soares M.,soares-600b1,1.83,1.83,3404000,,13:00,Mediorreal Arias V.,mediorreal-arias,,,2026-12-16
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Albieri S.,albieri-1bc99,1.08,5.75,3404010,,13:00,Shibata L.,shibata-f8d16,,,2026-12-16
+Mogi Das Cruzes 2 ITF,https://www.tennisexplorer.com/mogi-das-cruzes-2-itf/2026/wta-women/,Dias S.,dias-54c63,7.0,1.12,3404012,,13:00,Estevez J.,estevez-a9151,,,2026-12-16
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Shaikh H.,shaikh-8b6c9,1.05,7.0,3404018,,09:00,Hays G.,hays,,,2026-12-16
 Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Artemeva V.,artemeva,,,3404020,,09:00,Lukosiute A.,lukosiute,,,2026-12-16
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Uchijima M.,uchijima-39346,1.16,4.0,3403648,,01:30,Wang Y.,wang-63cd1,,,2026-12-16
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Miyata M.,miyata-d16b2,1.85,1.85,3403662,,01:30,Shin J.,shin-79862,,,2026-12-16
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Lim L.,lim-fbb0c,10.0,1.01,3403664,,01:30,Arakawa H.,arakawa-ac77f,,,2026-12-16
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Prashant Rajendrabhai S.,prashant-rajendrabhai,10.0,1.02,3403666,,01:30,Shao Y.,shao-5417f,,,2026-12-16
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Ng K.,ng-7856e,1.4,2.7,3403672,,01:30,Jani V.,jani-016ff,,,2026-12-16
-Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Easwaramurthi A.,easwaramurthi,,,3403674,,01:30,Yang Y.,yang-7c89b,,,2026-12-16
-World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/wta-women/,Pegula J.,pegula,,,3401550,,00:00,Gauff C.,gauff,,,2026-12-16
-World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/wta-women/,Osorio C.,osorio-16592,,,3401552,,01:30,Jovic I.,jovic-19208,,,2026-12-16
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Villet M.,villet,,,3404028,,09:00,Claeys L.,claeys-5c029,,,2026-12-16
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Vosloo A.,vosloo-ab976,1.5,2.3,3404030,,09:00,Kujovic K.,kujovic,,,2026-12-16
+Monastir 63 ITF,https://www.tennisexplorer.com/monastir-63-itf/2026/wta-women/,Ezzat Y.,ezzat-00f23,1.5,2.3,3404032,,09:00,Ivanovic G.,ivanovic-2f6dc,,,2026-12-16
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Uchijima M.,uchijima-39346,1.12,5.19,3403648,,01:30,Wang Y.,wang-63cd1,,,2026-12-16
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Prashant Rajendrabhai S.,prashant-rajendrabhai,9.5,1.03,3403666,,01:30,Shao Y.,shao-5417f,,,2026-12-16
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Ng K.,ng-7856e,1.29,3.2,3403672,,01:30,Jani V.,jani-016ff,,,2026-12-16
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Miyata M.,miyata-d16b2,1.83,1.84,3403662,,02:30,Shin J.,shin-79862,,,2026-12-16
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Easwaramurthi A.,easwaramurthi,9.5,1.02,3403674,,03:00,Yang Y.,yang-7c89b,,,2026-12-16
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Lim L.,lim-fbb0c,12.1,1.01,3403664,,06:30,Arakawa H.,arakawa-ac77f,,,2026-12-16
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Marakhtanova P.,marakhtanova,3.0,1.3,3404312,,02:30,Shannon A.,shannon-a445d,,,2026-12-16
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Lutkemeyer Obregon A.,lutkemeyer-obregon,1.02,8.0,3404314,,02:30,Morgan E.,morgan-9735f,,,2026-12-16
+UTR Pro Match Series,https://www.tennisexplorer.com/utr-pro-match-series/2026/wta-women/,Bernales J.,bernales,1.8,1.8,3404658,,02:30,Giribalan K.,giribalan,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Khramtsova J.,khramtsova,1.53,2.34,3403832,,06:35,Azizyan M.,azizyan,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Kenzhibayeva S.,kenzhibayeva,1.2,4.15,3403836,,06:35,Kostova A.,kostova-54477,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Cirpanli D.,cirpanli,1.09,6.05,3403838,,06:35,Shabanpour H.,shabanpour,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Krastenova G.,krastenova,1.04,8.67,3403842,,06:35,Brotea A.,brotea,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Kartseva A.,kartseva,1.21,3.9,3403844,,06:35,Xantava T.,xantava,,,2026-12-16
+Antalya 38 ITF,https://www.tennisexplorer.com/antalya-38-itf/2026/wta-women/,Agureeva E.,agureeva-df4cc,1.46,2.52,3403846,,06:35,Stabauer T.,stabauer,,,2026-12-16
+World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/wta-women/,Osorio C.,osorio-16592,2.68,1.42,3401552,,00:00,Jovic I.,jovic-19208,,,2026-12-16
+World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/wta-women/,Pegula J.,pegula,1.99,1.74,3401550,,01:30,Gauff C.,gauff,,,2026-12-16
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Roca Batalla O.,roca-batalla,1.15,4.68,3402408,,13:00,Oliveira N.,oliveira-7b451,,,2026-12-16
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Villanueva G.,villanueva-55ff0,1.16,4.82,3402424,,13:00,Zanellato N.,zanellato,,,2026-12-16
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Goncalves dos Santos M.,goncalves-dos-santos,6.41,1.09,3404556,,13:00,Chabalgoity P.,chabalgoity,,,2026-12-16
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Goncalves Ceolin J.,goncalves-ceolin,2.64,1.43,3404558,,13:00,De La Fuente S.,de-la-fuente-32aa6,,,2026-12-16
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Martinez T.,martinez-d0cfb,1.68,2.09,3404560,,13:00,Ribero F.,ribero-096ef,,,2026-12-16
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Ortenblad Nogueira H.,ortenblad-nogueira,4.12,1.21,3404562,,13:00,Fontes Damorim F.,fontes-damorim,,,2026-12-16
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Cigarran T.,cigarran,1.05,8.78,3404564,,13:00,Wong T.,wong-5f28c,,,2026-12-16
+Blumenau challenger,https://www.tennisexplorer.com/blumenau-challenger/2026/atp-men/,Malacarne B.,malacarne,17.05,1.01,3404566,,13:00,Ribeiro E.,ribeiro-a7963,,,2026-12-16
+La Paz 2 challenger,https://www.tennisexplorer.com/la-paz-2-challenger/2026/atp-men/,Chepelev A.,chepelev-1d3cb,1.41,2.64,3404128,,15:00,Fernandez B.,fernandez-b86eb,,,2026-12-16
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Hong S.,hong-0ce56,2.24,1.58,3404136,,03:30,Sharipov M.,sharipov-a3d0a,,,2026-12-16
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Boogaard T.,boogaard,1.64,2.11,3404574,,03:30,Castelnuovo L.,castelnuovo,,,2026-12-16
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Trotter J.,trotter,2.12,1.65,3404576,,03:30,Demin Y.,demin,,,2026-12-16
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Strombachs R.,strombachs,1.38,2.84,3404134,,05:00,M Rifki F.,m-rifki,,,2026-12-16
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Travaglia S.,travaglia,1.84,1.87,3402076,,09:00,Miyoshi K.,miyoshi-1fb72,,,2026-12-16
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Ursu V.,ursu-62e97,2.93,1.37,3402088,,09:00,Ghibaudo A.,ghibaudo,,,2026-12-16
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Martin Manzano J.,martin-manzano,1.56,2.29,3404062,,09:00,Colombo A.,colombo-56b04,,,2026-12-16
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Willwerth B.,willwerth,3.31,1.29,3404638,,09:00,Gadamauri B.,gadamauri-10965,,,2026-12-16
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Massard L.,massard,2.91,1.35,3404640,,09:00,Tabacco G.,tabacco-3fc98,,,2026-12-16
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Gulin S.,gulin-1ef00,1.44,2.51,3404674,,09:00,Makk P.,makk,,,2026-12-16
+Guanzate challenger,https://www.tennisexplorer.com/guanzate-challenger/2026/atp-men/,Debru G.,debru-5353d,1.37,2.72,3404676,,09:00,Bobichon M.,bobichon,,,2026-12-16
+Futures 2026,,Milburn K.,milburn,5.01,1.13,3403426,,00:00,Loutit J.,loutit,,,2026-12-16
+Futures 2026,,Shearer M.,shearer-bda35,4.66,1.16,3403438,,01:00,Brown O.,brown-59d07,,,2026-12-16
+Futures 2026,,Visaya A.,visaya,1.84,1.86,3403422,,01:30,Satara H.,satara,,,2026-12-16
+Futures 2026,,Wensley S.,wensley,1.45,2.54,3403436,,01:30,Arcon A.,arcon,,,2026-12-16
+Futures 2026,,Werner E.,werner-c464a,10.58,1.02,3403446,,01:30,Bradshaw J.,bradshaw-06801,,,2026-12-16
+Futures 2026,,Nagel A.,nagel-eaef3,1.04,8.67,3404350,,04:00,Lefevre R.,lefevre-d83eb,,,2026-12-16
+Futures 2026,,Cox N.,cox-485bd,5.25,1.13,3404352,,04:00,Dlimi Y.,dlimi,,,2026-12-16
+Futures 2026,,Markovski O.,markovski-cb5e4,6.25,1.09,3404358,,04:00,Johns G.,johns-b2ed0,,,2026-12-16
+Futures 2026,,Weis A.,weis-6ba1c,1.28,3.39,3404360,,04:00,Liu L.,liu-02071,,,2026-12-16
+Futures 2026,,Figl M.,figl,1.14,4.93,3404362,,04:00,Angeloni L.,angeloni,,,2026-12-16
+Futures 2026,,Davidov T.,davidov,4.4,1.18,3404364,,04:00,Mashtakov M.,mashtakov,,,2026-12-16
+Futures 2026,,Connel J.,connel,1.04,8.25,3404328,,05:00,Sanchez Rojas C.,sanchez-rojas-a13c0,,,2026-12-16
+Futures 2026,,Nakamine L.,nakamine,4.24,1.2,3404330,,05:00,Plunger M.,plunger,,,2026-12-16
+Futures 2026,,Crivellaro G.,crivellaro,1.18,4.34,3404332,,05:00,Rubini Garcia Belaunde A.,rubini-garcia-belaunde,,,2026-12-16
+Futures 2026,,Gakhov I.,gakhov,1.0,21.0,3404354,,14:00,Weber J.,weber-bfa63,,,2026-12-16
+Futures 2026,,Alonso J.,alonso-1d5f3,1.56,2.18,3404356,,14:00,Bertran P.,bertran,,,2026-12-16
+Futures 2026,,Rico Arias N.,rico-arias,12.0,1.01,3404316,,15:00,Lopez N.,lopez-f2d4a,,,2026-12-16
+Futures 2026,,Peniston R.,peniston,,,3404646,,,Herrmann T.,herrmann-6dbf7,,,2026-12-16
+Futures 2026,,Dugardin R.,dugardin,,,3404670,,,Berkieta T.,berkieta,,,2026-12-16
+Futures 2026,,Heinrich S.,heinrich-5733d,,,3404672,,,Bosio G.,bosio-f82d1,,,2026-12-16
+Futures 2026,,Jones R.,jones-189e5,,,3404680,,,Rohseano L.,rohseano,,,2026-12-16
+Futures 2026,,Kukasian A.,kukasian,,,3404682,,,Livet Novkirichka F.,livet-novkirichka,,,2026-12-16
+Futures 2026,,Lee D.,lee-42da3,3.13,1.31,3403554,,01:30,Mueller C.,mueller-e26d8,,,2026-12-16
+Futures 2026,,Jeong Y.,jeong-d9946,1.07,6.71,3403566,,01:30,Jimenez M.,jimenez-a9af9,,,2026-12-16
+Futures 2026,,Statham M.,statham-d87cb,3.05,1.33,3403552,,02:30,Chang A.,chang-ddf68,,,2026-12-16
+Futures 2026,,Host T.,host-82934,1.72,1.98,3403562,,02:30,Koizumi N.,koizumi-d8ff3,,,2026-12-16
+Futures 2026,,Marterer M.,marterer,1.05,8.03,3403564,,02:30,Barki N.,barki-be9dc,,,2026-12-16
+Futures 2026,,Karthik P.,karthik,4.05,1.2,3403568,,04:00,Oh C.,oh-cb240,,,2026-12-16
+Futures 2026,,Car H.,car,1.62,2.16,3403570,,04:00,Funk A.,funk-5f672,,,2026-12-16
+Futures 2026,,Bailly P.,bailly-c4bbc,1.0,21.0,3403572,,04:00,Wong M.,wong-3dc03,,,2026-12-16
+Futures 2026,,Abdul Hazli I.,abdul-hazli,1.11,5.7,3403574,,04:00,Vishenchuk Vishenko D.,vishenchuk-vishenko,,,2026-12-16
+Futures 2026,,Tepmahc N.,tepmahc,,,3404642,,08:30,Nortey I.,nortey-0c11d,,,2026-12-16
+Futures 2026,,Hooper L.,hooper-6823d,,,3404644,,08:30,Picard M.,picard-9ff55,,,2026-12-16
+Futures 2026,,Radjenovic V.,radjenovic,1.6,2.17,3403876,,10:00,Perez Socas R.,perez-socas,,,2026-12-16
+Futures 2026,,Jovic N.,jovic-b2796,9.0,1.03,3403878,,10:00,Mazza M.,mazza,,,2026-12-16
+Futures 2026,,Jianu F.,jianu-c67fb,1.02,10.5,3403866,,11:00,Tufekci C.,tufekci,,,2026-12-16
+Futures 2026,,Spadola A.,spadola,2.14,1.63,3403868,,11:00,Misasi G.,misasi,,,2026-12-16
+Futures 2026,,Cazacu D.,cazacu-fcce2,1.59,2.22,3403870,,11:00,Yazdani A.,yazdani,,,2026-12-16
+Futures 2026,,Sancilio R.,sancilio-865dd,2.6,1.44,3403872,,11:00,Noce G.,noce-0a1e1,,,2026-12-16
+Futures 2026,,Duran C.,duran-77e40,2.63,1.43,3403874,,11:00,Hausberger G.,hausberger-7587c,,,2026-12-16
+Futures 2026,,Shylov H.,shylov,4.65,1.14,3403882,,11:00,Madaras D.,madaras,,,2026-12-16
+Futures 2026,,Ujvary M.,ujvary,1.26,3.53,3403880,,12:30,Verbeek D.,verbeek-64a5b,,,2026-12-16
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Han C.,han-45838,,,3404280,,02:30,Day J.,day-59a7d,,,2026-12-16
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Nguyen A.,nguyen-ef216,,,3404282,,02:30,Grumet G.,grumet,,,2026-12-16
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Chodur A.,chodur,,,3404284,,02:30,Underwood C.,underwood,,,2026-12-16
+UTR Pro Tennis Series 3,https://www.tennisexplorer.com/utr-pro-tennis-series-3/2026/atp-men/,Hoffmann N.,hoffmann-40f10,1.89,1.79,3404286,,02:30,Chinlund C.,chinlund,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Bao D.,bao-5c1fa,1.63,2.1,3403338,,00:15,Van Der Merwe W.,van-der-merwe-8126b,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Ferguson C.,ferguson-67223,1.05,6.5,3403342,,00:15,Vasiliadis E.,vasiliadis-4c114,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Nield M.,nield-5a27e,3.5,1.22,3403344,,00:15,Schreiber B.,schreiber-4f6e8,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Connaughton L.,connaughton,6.5,1.05,3403336,,01:30,Bulte A.,bulte,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Braund A.,braund-1ea81,4.6,1.12,3403340,,01:30,Bruce-Smith J.,bruce-smith,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Yashpaul N.,yashpaul,,,3404608,,02:30,De Jager J.,de-jager-e07b9,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Galus P.,galus,,,3404610,,02:30,Park J.,park-98044,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Knezevic S.,knezevic-591fa,,,3404624,,02:35,Perchicot M.,perchicot,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Bredschneijder M.,bredschneijder-ae155,1.17,4.3,3404612,,04:00,Poulesquen M.,poulesquen,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Kos D.,kos-fe52d,,,3404614,,04:00,Rajski M.,rajski,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Pawar S.,pawar-4fcc8,,,3404616,,04:00,Grandke S.,grandke,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Dillon C.,dillon-c2fe0,,,3404618,,05:30,Tumbas Kajgo K.,tumbas-kajgo,,,2026-12-16
+UTR Pro Tennis Series 9,https://www.tennisexplorer.com/utr-pro-tennis-series-9/2026/atp-men/,Nguyen Q.,nguyen-794a8,,,3404660,,07:00,Franchi E.,franchi-e45df,,,2026-12-16
+World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,Zheng M.,zheng-c91db,1.6,2.23,3401546,,00:30,Lee J.,lee-b47e0,,,2026-12-16
+World TeamTennis,https://www.tennisexplorer.com/world-teamtennis/2026/atp-men/,Tiafoe F.,tiafoe,1.95,1.78,3401548,,02:00,Paul T.,paul-324c3,,,2026-12-16
+Futures 2026,,Marigliano A.,marigliano,1.44,2.53,3403802,,08:05,Chetverikov R.,chetverikov,,,2026-12-16
+Futures 2026,,Constantin A.,constantin-cfd0d,6.0,1.09,3404082,,08:05,Rosenkranz Koenig T.,rosenkranz-koenig,,,2026-12-16
+Futures 2026,,Gschiel A.,gschiel-16531,1.16,4.4,3404146,,08:05,Asylkozhaev A.,asylkozhaev,,,2026-12-16
+Futures 2026,,Limani F.,limani,6.5,1.07,3404148,,08:05,Spinolo R.,spinolo-5590f,,,2026-12-16
+Futures 2026,,Baldisserri E.,baldisserri,1.05,7.67,3404150,,08:05,Yevdayev M.,yevdayev,,,2026-12-16
+Futures 2026,,Mura M.,mura,1.84,1.83,3404152,,08:05,Pop D.,pop-e7591,,,2026-12-16
+Futures 2026,,Mir Anglada L.,mir-anglada,3.58,1.23,3404154,,08:05,Colasanto F.,colasanto,,,2026-12-16
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Kucmova A.,kucmova,2.64,1.44,3404116,,09:00,Lim J.,lim-1b6f4,,,2026-12-17
+Limoges,https://www.tennisexplorer.com/limoges/2026/wta-women/,Garland J.,garland-472f9,1.13,5.1,3404668,,09:00,Gorgodze E.,gorgodze,,,2026-12-17
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Lin Y.,lin-7e3ba,1.65,2.05,3404572,,01:30,Apisah V.,apisah,,,2026-12-17
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Shek C.,shek,1.35,2.9,3404590,,01:30,Desvignes E.,desvignes,,,2026-12-17
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Tsao C.,tsao-f5af6,,,3404570,,02:00,Nakao K.,nakao,,,2026-12-17
+Singapore 9 ITF,https://www.tennisexplorer.com/singapore-9-itf/2026/wta-women/,Hong Y.,hong-d2477,1.7,2.0,3404588,,16:00,Sun Y.,sun-a07d0,,,2026-12-17
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Moriya H.,moriya,1.22,3.87,3404592,,04:00,Dev S.,dev,,,2026-12-17
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Matsuoka H.,matsuoka-5fe86,3.06,1.28,3404634,,04:00,Purcell M.,purcell-e05cf,,,2026-12-17
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Sornlaksup P.,sornlaksup,2.49,1.35,3404678,,04:00,Cui J.,cui-f99f9,,,2026-12-17
+Nonthaburi 4 challenger,https://www.tennisexplorer.com/nonthaburi-4-challenger/2026/atp-men/,Harris B.,harris-5a94c,1.57,1.89,3404684,,04:00,Milic O.,milic-b10f4,,,2026-12-17
+Futures 2026,,Matsuoka S.,matsuoka-70764,,,3404138,,01:30,Mukund S.,mukund,,,2026-12-17
+Futures 2026,,Weber A.,weber-173d1,1.07,6.25,3404428,,01:30,Inui Y.,inui-6648b,,,2026-12-17
+Futures 2026,,Gogineni V.,gogineni,,,3404430,,01:30,Taguchi R.,taguchi-3e3f3,,,2026-12-17
