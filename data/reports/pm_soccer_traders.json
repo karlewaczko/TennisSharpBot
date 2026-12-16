@@ -1,73 +1,73 @@
 {
- "measured_at": "2026-12-14T21:38:44+00:00",
+ "measured_at": "2026-12-16T00:57:17+00:00",
  "sport": "soccer",
  "window_days": 30,
  "tours": null,
- "markets": 3623,
- "matches": 1671,
- "wallets": 39725,
- "ranked_wallets": 649,
+ "markets": 3611,
+ "matches": 1661,
+ "wallets": 39497,
+ "ranked_wallets": 652,
  "significant_wallets": 1,
- "candidate_wallets": 2,
+ "candidate_wallets": 1,
  "maker_baseline": 0.0,
- "maker_baseline_match_median": 0.00073,
+ "maker_baseline_match_median": 0.0008,
  "elite_wallets": 0,
  "markets_trimmed_to_bigger_trades": 0,
  "market_structure": {
-  "stake_usd": 400303171,
+  "stake_usd": 398770760,
   "in_play_share": 0.648,
   "top20_share": 0.368,
-  "top20_pre_match_share": 0.377
+  "top20_pre_match_share": 0.378
  },
  "skill_persistence": {
-  "wallets": 1518,
-  "corr": 0.48,
-  "rank_corr": 0.435,
-  "top_decile_next": 0.0023,
-  "bottom_decile_next": -0.0224,
-  "all_next": -0.0116
+  "wallets": 1499,
+  "corr": 0.482,
+  "rank_corr": 0.438,
+  "top_decile_next": 0.003,
+  "bottom_decile_next": -0.0214,
+  "all_next": -0.0114
  },
  "polymarket_closing_calibration": {
-  "n": 3616,
-  "brier": 0.208,
-  "log_loss": 0.6004,
+  "n": 3604,
+  "brier": 0.2085,
+  "log_loss": 0.6014,
   "favourite_won": 0.674,
   "bins": [
    {
     "range": "(-0.001, 0.2]",
-    "n": 806,
+    "n": 809,
     "price": 0.126,
-    "won": 0.16
+    "won": 0.162
    },
    {
     "range": "(0.2, 0.35]",
-    "n": 1257,
+    "n": 1254,
     "price": 0.271,
-    "won": 0.34
+    "won": 0.343
    },
    {
     "range": "(0.35, 0.5]",
-    "n": 690,
+    "n": 686,
     "price": 0.431,
-    "won": 0.443
+    "won": 0.439
    },
    {
     "range": "(0.5, 0.65]",
-    "n": 466,
+    "n": 459,
     "price": 0.575,
-    "won": 0.552
+    "won": 0.551
    },
    {
     "range": "(0.65, 0.8]",
     "n": 260,
     "price": 0.713,
-    "won": 0.638
+    "won": 0.635
    },
    {
     "range": "(0.8, 1.0]",
-    "n": 137,
-    "price": 0.876,
-    "won": 0.876
+    "n": 136,
+    "price": 0.877,
+    "won": 0.875
    }
   ]
  },
