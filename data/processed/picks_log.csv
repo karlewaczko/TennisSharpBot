@@ -868,3 +868,4 @@ taken_at,match_id,date,tournament,player,venue,kind,source,odds,fair_prob,ev,ref
 2026-12-15T15:28:57+00:00,3403476,2026-12-15,Tauranga ITF,Simes A.,William Hill,book,value,1.36,0.7408,0.0075,Betfair
 2026-12-15T15:28:57+00:00,3403476,2026-12-15,Tauranga ITF,Simes A.,Polymarket,prediction,value,1.388,0.7408,0.0285,Betfair
 2026-12-15T15:28:57+00:00,3403476,2026-12-15,Tauranga ITF,Simes A.,Kalshi,prediction,value,1.399,0.7408,0.0365,Betfair
+2026-12-16T02:40:53+00:00,3403622,2026-12-16,Hua Hin 7 ITF,Arifullina A.,Kalshi,prediction,value,3.285,0.305,0.0019,Polymarket Mid
