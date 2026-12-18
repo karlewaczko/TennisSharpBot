@@ -658,3 +658,5 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-18T02:13:06+00:00,nba,kalshi KXNBAGAME-26DEC17ATLDEN,Denver,Kalshi,0.615,0.675,,0.675,1.52,2026-12-18T02:30+00:00,printed
 2026-12-18T13:19:20+00:00,nba,nba-hou-mem-2026-12-18,Rockets,Polymarket,0.615,0.645,Kalshi=0.6250,0.635,1.61,2026-12-19T01:00+00:00,printed
 2026-12-18T13:49:20+00:00,nba,nba-orl-bkn-2026-12-18,Magic,Kalshi,0.595,0.625,Polymarket=0.6150,0.62,1.65,2026-12-19T00:30+00:00,printed
+2026-12-18T16:52:46+00:00,nba,nba-gsw-tor-2026-12-18,Warriors,Polymarket,0.495,0.525,Kalshi=0.5150,0.52,1.97,2026-12-19T00:00+00:00,printed
+2026-12-18T18:07:26+00:00,nba,nba-lac-mia-2026-12-18,Clippers,Kalshi,0.185,0.215,Polymarket=0.2050,0.21,4.86,2026-12-19T01:00+00:00,printed
