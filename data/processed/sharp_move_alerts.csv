@@ -687,3 +687,8 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-19T01:23:24+00:00,nba,kalshi KXNBAGAME-26DEC18CHISAS,San Antonio,Kalshi,0.825,0.855,,0.855,1.2,2026-12-19T01:30+00:00,printed
 2026-12-19T01:26:24+00:00,nba,kalshi KXNBAGAME-26DEC18SACNOP,Sacramento,Kalshi,0.265,0.315,,0.315,3.24,2026-12-19T01:30+00:00,printed
 2026-12-19T01:32:24+00:00,nba,nba-chi-dal-2026-12-19,Mavericks,Polymarket,0.635,0.675,Kalshi=0.6650,0.67,1.53,2026-12-20T01:00+00:00,printed
+2026-12-19T02:53:30+00:00,nba,nba-orl-atl-2026-12-19,Magic,Polymarket,0.365,0.395,Kalshi=0.3800,0.3875,2.64,2026-12-20T00:00+00:00,printed
+2026-12-19T02:54:30+00:00,nba,nba-lal-den-2026-12-19,Lakers,Polymarket,0.375,0.405,Kalshi=0.3900,0.3975,2.57,2026-12-20T02:00+00:00,printed
+2026-12-19T03:25:30+00:00,nba,nba-lal-den-2026-12-19,Nuggets,Polymarket,0.6,0.63,Kalshi=0.6250,0.6275,1.63,2026-12-20T02:00+00:00,printed
+2026-12-19T03:59:10+00:00,nba,nba-por-cha-2026-12-19,Trail Blazers,Polymarket,0.575,0.605,Kalshi=0.6100,0.6075,1.68,2026-12-19T23:00+00:00,printed
+2026-12-19T04:00:50+00:00,nba,nba-orl-atl-2026-12-19,Hawks,Polymarket,0.595,0.635,Kalshi=0.6050,0.62,1.65,2026-12-20T00:00+00:00,printed
