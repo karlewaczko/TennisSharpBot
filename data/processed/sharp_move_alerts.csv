@@ -711,3 +711,9 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-20T01:17:40+00:00,nba,nba-ind-lac-2026-12-20,Pacers,Polymarket,0.575,0.605,Kalshi=0.5950,0.6,1.7,2026-12-21T03:00+00:00,printed
 2026-12-20T02:12:40+00:00,nba,kalshi KXNBAGAME-26DEC19LALDEN,Denver,Kalshi,0.685,0.715,,0.715,1.43,2026-12-20T02:30+00:00,printed
 2026-12-20T02:16:00+00:00,nba,kalshi KXNBAGAME-26DEC19LALDEN,Los Angeles L,Kalshi,0.315,0.345,,0.345,2.96,2026-12-20T02:30+00:00,printed
+2026-12-20T14:36:02+00:00,nba,nba-ind-lac-2026-12-20,Pacers,Kalshi,0.615,0.645,Polymarket=0.6450,0.645,1.59,2026-12-21T03:00+00:00,printed
+2026-12-20T16:34:14+00:00,nba,nba-okc-atl-2026-12-20,Thunder,Kalshi,0.495,0.525,Polymarket=0.5150,0.52,1.97,2026-12-21T00:00+00:00,printed
+2026-12-20T16:51:34+00:00,nba,nba-det-bos-2026-12-20,Celtics,Kalshi,0.735,0.765,Polymarket=0.7550,0.76,1.35,2026-12-21T01:00+00:00,printed
+2026-12-20T17:11:14+00:00,nba,nba-phi-cha-2026-12-21,Hornets,Polymarket,0.385,0.415,Kalshi=0.3950,0.405,2.52,2026-12-22T00:00+00:00,printed
+2026-12-20T17:34:34+00:00,nba,nba-gsw-mil-2026-12-20,Bucks,Polymarket,0.365,0.395,Kalshi=0.3550,0.375,2.72,2026-12-21T01:00+00:00,printed
+2026-12-20T19:00:14+00:00,nba,nba-was-bkn-2026-12-20,Wizards,Polymarket,0.455,0.495,Kalshi=0.4650,0.48,2.13,2026-12-20T20:00+00:00,printed
