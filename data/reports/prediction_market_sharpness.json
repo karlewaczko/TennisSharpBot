@@ -1,74 +1,74 @@
 {
- "measured_at": "2026-12-19T10:17:35+00:00",
+ "measured_at": "2026-12-20T10:25:59+00:00",
  "sport": "tennis",
  "window_days": 30,
  "tours": [
   "atp",
   "wta"
  ],
- "markets": 1275,
- "matches": 1275,
- "wallets": 17205,
- "ranked_wallets": 101,
+ "markets": 1247,
+ "matches": 1247,
+ "wallets": 16735,
+ "ranked_wallets": 102,
  "significant_wallets": 3,
  "candidate_wallets": 0,
  "maker_baseline": 0.0,
- "maker_baseline_match_median": 0.00141,
+ "maker_baseline_match_median": 0.00135,
  "elite_wallets": 1,
  "markets_trimmed_to_bigger_trades": 0,
  "market_structure": {
-  "stake_usd": 217033403,
-  "in_play_share": 0.945,
-  "top20_share": 0.433,
-  "top20_pre_match_share": 0.337
+  "stake_usd": 204942599,
+  "in_play_share": 0.947,
+  "top20_share": 0.434,
+  "top20_pre_match_share": 0.345
  },
  "skill_persistence": {
   "wallets": 295,
-  "corr": 0.354,
-  "rank_corr": 0.43,
-  "top_decile_next": 0.0058,
-  "bottom_decile_next": -0.0108,
-  "all_next": -0.0027
+  "corr": 0.338,
+  "rank_corr": 0.392,
+  "top_decile_next": 0.0044,
+  "bottom_decile_next": -0.0103,
+  "all_next": -0.0028
  },
  "polymarket_closing_calibration": {
-  "n": 1273,
-  "brier": 0.1773,
-  "log_loss": 0.528,
-  "favourite_won": 0.726,
+  "n": 1245,
+  "brier": 0.1768,
+  "log_loss": 0.5268,
+  "favourite_won": 0.727,
   "bins": [
    {
     "range": "(-0.001, 0.2]",
-    "n": 173,
+    "n": 171,
     "price": 0.117,
-    "won": 0.11
+    "won": 0.111
    },
    {
     "range": "(0.2, 0.35]",
-    "n": 204,
+    "n": 194,
     "price": 0.276,
     "won": 0.304
    },
    {
     "range": "(0.35, 0.5]",
-    "n": 222,
+    "n": 217,
     "price": 0.425,
-    "won": 0.428
+    "won": 0.429
    },
    {
     "range": "(0.5, 0.65]",
-    "n": 215,
+    "n": 209,
     "price": 0.585,
-    "won": 0.572
+    "won": 0.569
    },
    {
     "range": "(0.65, 0.8]",
-    "n": 237,
-    "price": 0.722,
-    "won": 0.768
+    "n": 234,
+    "price": 0.723,
+    "won": 0.774
    },
    {
     "range": "(0.8, 1.0]",
-    "n": 222,
+    "n": 220,
     "price": 0.891,
     "won": 0.905
    }
@@ -80,34 +80,34 @@
    "name": "mymilly",
    "wallet": "0xf393a3f0a34a0a3c082fb999d80ee7d049029f39",
    "elite": true,
-   "markets": 473,
-   "pre_markets": 473,
-   "stake": 2274.5193,
-   "pnl": 332.9982,
-   "roi": 0.1464,
-   "fees": 5.6912,
-   "clv_edge_mean": 0.016,
-   "clv_edge_t": 5.2105,
+   "markets": 465,
+   "pre_markets": 465,
+   "stake": 2246.5531,
+   "pnl": 344.7853,
+   "roi": 0.1535,
+   "fees": 5.9636,
+   "clv_edge_mean": 0.0161,
+   "clv_edge_t": 5.2462,
    "significant": true,
    "candidate": false,
-   "clv_net_first": 0.0207,
-   "clv_net_second": 0.0116,
+   "clv_net_first": 0.0199,
+   "clv_net_second": 0.0125,
    "consistent": true,
-   "alltime_pnl": 1462.3299,
-   "alltime_vol": 59646.3529,
-   "pi_pnl": 1460.2942,
-   "pi_win_rate": 51.7566,
-   "pi_closed": 8511.0,
-   "clv_net_mean": 0.0213,
-   "clv_net_t": 6.9233,
-   "clv_mean": 0.0229,
-   "clv_t": 7.472,
-   "win_share": 0.5455,
+   "alltime_pnl": 1430.2062,
+   "alltime_vol": 59865.9696,
+   "pi_pnl": 1433.9113,
+   "pi_win_rate": 51.7245,
+   "pi_closed": 8524.0,
+   "clv_net_mean": 0.0214,
+   "clv_net_t": 6.961,
+   "clv_mean": 0.023,
+   "clv_t": 7.5421,
+   "win_share": 0.5505,
    "live_share": 0.0,
-   "taker_share": 0.1081,
-   "maker_share": 0.8919,
-   "two_sided_share": 0.0254,
-   "directional": 0.9848
+   "taker_share": 0.1131,
+   "maker_share": 0.8869,
+   "two_sided_share": 0.0258,
+   "directional": 0.9845
   }
  ],
  "gap_to_sharp": {
