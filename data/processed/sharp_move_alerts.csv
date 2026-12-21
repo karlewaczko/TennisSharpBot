@@ -717,3 +717,18 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-20T17:11:14+00:00,nba,nba-phi-cha-2026-12-21,Hornets,Polymarket,0.385,0.415,Kalshi=0.3950,0.405,2.52,2026-12-22T00:00+00:00,printed
 2026-12-20T17:34:34+00:00,nba,nba-gsw-mil-2026-12-20,Bucks,Polymarket,0.365,0.395,Kalshi=0.3550,0.375,2.72,2026-12-21T01:00+00:00,printed
 2026-12-20T19:00:14+00:00,nba,nba-was-bkn-2026-12-20,Wizards,Polymarket,0.455,0.495,Kalshi=0.4650,0.48,2.13,2026-12-20T20:00+00:00,printed
+2026-12-20T20:27:46+00:00,nba,nba-ind-lac-2026-12-20,Clippers,Kalshi,0.355,0.385,Polymarket=0.3750,0.38,2.69,2026-12-21T03:00+00:00,printed
+2026-12-20T20:43:46+00:00,nba,kalshi KXNBAGAME-26DEC20HOUTOR,Toronto,Kalshi,0.255,0.305,,0.305,3.35,2026-12-20T21:00+00:00,printed
+2026-12-20T21:11:06+00:00,nba,kalshi KXNBAGAME-26DEC20PHXMEM,Memphis,Kalshi,0.645,0.675,,0.675,1.52,2026-12-20T21:30+00:00,printed
+2026-12-20T21:24:06+00:00,nba,kalshi KXNBAGAME-26DEC20PHXMEM,Phoenix,Kalshi,0.365,0.405,,0.405,2.52,2026-12-20T21:30+00:00,printed
+2026-12-20T21:56:26+00:00,nba,nba-phi-cha-2026-12-21,Hornets,Polymarket,0.435,0.465,Kalshi=0.4450,0.455,2.25,2026-12-22T00:00+00:00,printed
+2026-12-20T22:37:46+00:00,nba,nba-nyk-cle-2026-12-21,Cavaliers,Polymarket,0.425,0.465,Kalshi=0.4300,0.4475,2.28,2026-12-22T00:00+00:00,printed
+2026-12-20T22:47:26+00:00,nba,nba-phi-cha-2026-12-21,76ers,Polymarket,0.485,0.515,Kalshi=0.5050,0.51,2.0,2026-12-22T00:00+00:00,printed
+2026-12-20T23:13:26+00:00,nba,kalshi KXNBAGAME-26DEC20UTACLE,Utah,Kalshi,0.275,0.325,,0.325,3.14,2026-12-20T23:30+00:00,printed
+2026-12-20T23:16:46+00:00,nba,nba-ind-lal-2026-12-21,Lakers,Polymarket,0.745,0.775,Kalshi=0.7700,0.7725,1.33,2026-12-22T03:00+00:00,printed
+2026-12-20T23:16:46+00:00,nba,kalshi KXNBAGAME-26DEC20SACMIA,Miami,Kalshi,0.865,0.895,,0.895,1.14,2026-12-20T23:30+00:00,printed
+2026-12-20T23:17:46+00:00,nba,nba-gsw-mil-2026-12-20,Warriors,Polymarket,0.605,0.645,Kalshi=0.6350,0.64,1.6,2026-12-21T01:00+00:00,printed
+2026-12-20T23:22:26+00:00,nba,nba-nyk-cle-2026-12-21,Knicks,Kalshi,0.365,0.41,Polymarket=0.3950,0.4025,2.54,2026-12-22T00:00+00:00,printed
+2026-12-21T00:13:46+00:00,nba,kalshi KXNBAGAME-26DEC20OKCATL,Oklahoma City,Kalshi,0.495,0.535,,0.535,1.91,2026-12-21T00:30+00:00,printed
+2026-12-21T00:19:26+00:00,nba,kalshi KXNBAGAME-26DEC20SASNOP,New Orleans,Kalshi,0.205,0.235,,0.235,4.35,2026-12-21T00:30+00:00,printed
+2026-12-21T00:56:26+00:00,nba,nba-phi-cha-2026-12-21,Hornets,Polymarket,0.455,0.485,Kalshi=0.4850,0.485,2.11,2026-12-22T00:00+00:00,printed
