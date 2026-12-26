@@ -831,3 +831,7 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-26T01:55:26+00:00,nba,nba-mem-lac-2026-12-26,Clippers,Polymarket,0.205,0.245,Kalshi=0.2450,0.245,4.17,2026-12-27T03:30+00:00,printed
 2026-12-26T01:56:26+00:00,nba,nba-den-gsw-2026-12-25,Warriors,Polymarket,0.375,0.405,Kalshi=0.3950,0.4,2.55,2026-12-26T03:30+00:00,printed
 2026-12-26T14:49:10+00:00,nba,nba-det-chi-2026-12-26,Pistons,Polymarket,0.585,0.615,Kalshi=0.6050,0.61,1.68,2026-12-27T01:00+00:00,printed
+2026-12-26T17:00:14+00:00,nba,nba-por-was-2026-12-26,Trail Blazers,Polymarket,0.675,0.715,Kalshi=0.6700,0.6925,1.48,2026-12-26T18:00+00:00,printed
+2026-12-26T17:31:54+00:00,nba,nba-por-was-2026-12-26,Wizards,Kalshi,0.255,0.285,Polymarket=0.2850,0.285,3.58,2026-12-26T18:00+00:00,printed
+2026-12-26T19:14:14+00:00,nba,nba-ind-den-2026-12-27,Nuggets,Polymarket,0.685,0.715,Kalshi=0.7050,0.71,1.44,2026-12-28T01:00+00:00,printed
+2026-12-26T20:41:34+00:00,nba,kalshi KXNBAGAME-26DEC26CHAATL,Atlanta,Kalshi,0.665,0.715,,0.715,1.43,2026-12-26T21:00+00:00,printed
