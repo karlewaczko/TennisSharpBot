@@ -818,3 +818,15 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-25T19:36:28+00:00,nba,nba-phx-dal-2026-12-26,Mavericks,Kalshi,0.605,0.635,Polymarket=0.6250,0.63,1.62,2026-12-27T01:00+00:00,printed
 2026-12-25T19:53:08+00:00,nba,kalshi KXNBAGAME-26DEC25MIABOS,Boston,Kalshi,0.675,0.725,,0.725,1.41,2026-12-25T20:00+00:00,printed
 2026-12-25T20:35:08+00:00,nba,nba-cha-atl-2026-12-26,Hornets,Polymarket,0.345,0.375,Kalshi=0.3550,0.365,2.8,2026-12-26T20:30+00:00,printed
+2026-12-25T22:05:26+00:00,nba,nba-por-was-2026-12-26,Trail Blazers,Kalshi,0.665,0.7,Polymarket=0.6850,0.6925,1.48,2026-12-26T18:00+00:00,printed
+2026-12-25T22:08:26+00:00,nba,nba-cha-atl-2026-12-26,Hawks,Kalshi,0.585,0.615,Polymarket=0.6050,0.61,1.68,2026-12-26T20:30+00:00,printed
+2026-12-25T22:09:46+00:00,nba,nba-ind-uta-2026-12-26,Jazz,Kalshi,0.415,0.46,Polymarket=0.4650,0.4625,2.21,2026-12-26T22:00+00:00,printed
+2026-12-25T22:14:06+00:00,nba,kalshi KXNBAGAME-26DEC25PHILAL,Los Angeles L,Kalshi,0.545,0.595,,0.595,1.72,2026-12-25T22:30+00:00,printed
+2026-12-25T23:58:26+00:00,nba,nba-ind-uta-2026-12-26,Pacers,Polymarket,0.545,0.585,Kalshi=0.6050,0.595,1.72,2026-12-26T22:00+00:00,printed
+2026-12-26T00:23:26+00:00,nba,nba-mem-lac-2026-12-26,Grizzlies,Polymarket,0.725,0.76,Kalshi=0.7500,0.755,1.36,2026-12-27T03:30+00:00,printed
+2026-12-26T01:08:26+00:00,nba,nba-det-chi-2026-12-26,Pistons,Polymarket,0.575,0.605,Kalshi=0.5900,0.5975,1.71,2026-12-27T01:00+00:00,printed
+2026-12-26T01:11:06+00:00,nba,nba-phx-dal-2026-12-26,Suns,Polymarket,0.365,0.395,Kalshi=0.3650,0.38,2.69,2026-12-27T01:00+00:00,printed
+2026-12-26T01:15:06+00:00,nba,kalshi KXNBAGAME-26DEC25OKCMIN,Minnesota,Kalshi,0.605,0.665,,0.665,1.54,2026-12-26T01:30+00:00,printed
+2026-12-26T01:18:26+00:00,nba,kalshi KXNBAGAME-26DEC25OKCMIN,Oklahoma City,Kalshi,0.385,0.415,,0.415,2.46,2026-12-26T01:30+00:00,printed
+2026-12-26T01:55:26+00:00,nba,nba-mem-lac-2026-12-26,Clippers,Polymarket,0.205,0.245,Kalshi=0.2450,0.245,4.17,2026-12-27T03:30+00:00,printed
+2026-12-26T01:56:26+00:00,nba,nba-den-gsw-2026-12-25,Warriors,Polymarket,0.375,0.405,Kalshi=0.3950,0.4,2.55,2026-12-26T03:30+00:00,printed
