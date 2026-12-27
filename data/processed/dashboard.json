@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:27:01+00:00",
+ "generated_at": "2026-12-27T00:53:04+00:00",
  "threshold": 0.05,
  "n_scheduled": 0,
  "n_finished": 0,
@@ -24,14 +24,14 @@
   "status": {
    "Polymarket": {
     "ok": true,
-    "n_markets": 75
+    "n_markets": 107
    },
    "Kalshi": {
     "ok": true,
     "n_markets": 6
    }
   },
-  "n_markets": 81,
+  "n_markets": 113,
   "n_matched": 0,
   "n_itf_added": 0
  },
@@ -66,8 +66,8 @@
     "clv_net_first": 0.01908638018031048,
     "clv_net_second": 0.027531256170851948,
     "consistent": true,
-    "alltime_pnl": 160802.39462899967,
-    "alltime_vol": 3737702.1040069927,
+    "alltime_pnl": 159793.43730399967,
+    "alltime_vol": 3738944.061923997,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -100,8 +100,8 @@
     "clv_net_first": 0.02238657648697406,
     "clv_net_second": 0.011511596022680511,
     "consistent": true,
-    "alltime_pnl": 178445.253777,
-    "alltime_vol": 8621022.9507064,
+    "alltime_pnl": 180062.592475,
+    "alltime_vol": 8638176.729601793,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -135,7 +135,7 @@
     "clv_net_second": 0.017117956588186344,
     "consistent": true,
     "alltime_pnl": 1348.494248,
-    "alltime_vol": 47792.918571,
+    "alltime_vol": 47792.918570999995,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -168,8 +168,8 @@
     "clv_net_first": 0.0025909974512548146,
     "clv_net_second": 0.00956204900258286,
     "consistent": true,
-    "alltime_pnl": 134215.164607,
-    "alltime_vol": 11880570.868163941,
+    "alltime_pnl": 148868.558551,
+    "alltime_vol": 11895409.043781957,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -203,7 +203,7 @@
     "clv_net_second": 0.022806902759889374,
     "consistent": true,
     "alltime_pnl": 30152.660535,
-    "alltime_vol": 9763718.879631013,
+    "alltime_vol": 9763718.87963101,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -236,8 +236,8 @@
     "clv_net_first": 0.019069014042607326,
     "clv_net_second": 0.010329310001300248,
     "consistent": true,
-    "alltime_pnl": 63600.299085,
-    "alltime_vol": 9779954.231414005,
+    "alltime_pnl": 63563.557821,
+    "alltime_vol": 9780956.994842006,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -270,8 +270,8 @@
     "clv_net_first": 0.008831503592287987,
     "clv_net_second": 0.003777621887447216,
     "consistent": true,
-    "alltime_pnl": 10176.054187,
-    "alltime_vol": 523165.16964999976,
+    "alltime_pnl": 10484.9858,
+    "alltime_vol": 524427.5806149999,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -304,8 +304,8 @@
     "clv_net_first": 0.0024531279138853726,
     "clv_net_second": 0.0010099744681518928,
     "consistent": true,
-    "alltime_pnl": 37824.079836,
-    "alltime_vol": 42021739.90005911,
+    "alltime_pnl": 37713.282352,
+    "alltime_vol": 42117495.04365494,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -338,8 +338,8 @@
     "clv_net_first": 0.01299036254933586,
     "clv_net_second": -0.00233344126893912,
     "consistent": false,
-    "alltime_pnl": 316707.019209,
-    "alltime_vol": 189236032.4490021,
+    "alltime_pnl": 347171.555187,
+    "alltime_vol": 189814523.48952633,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -372,8 +372,8 @@
     "clv_net_first": 0.0017207549420710658,
     "clv_net_second": 0.003344040601841823,
     "consistent": true,
-    "alltime_pnl": 11561.950579,
-    "alltime_vol": 834083.6268129998,
+    "alltime_pnl": 11900.263397,
+    "alltime_vol": 835130.1168129998,
     "pi_pnl": NaN,
     "pi_win_rate": NaN,
     "pi_closed": NaN,
@@ -400,7 +400,7 @@
     "title": "W15 Antalya: Andreea Prisacariu vs Sara Victoria Balan",
     "outcome": "Andreea Prisacariu",
     "avg_price": 0.4851,
-    "cur_price": 0.495,
+    "cur_price": 0.56,
     "size": 98.0,
     "initial_value": 47.5398
    },
@@ -414,9 +414,23 @@
     "title": "M15 Antalya: Filip Cristian Jianu vs Nikita Mashtakov",
     "outcome": "Nikita Mashtakov",
     "avg_price": 0.3222,
-    "cur_price": 0.305,
+    "cur_price": 0.33,
     "size": 54.0,
     "initial_value": 17.398799999999998
+   },
+   {
+    "rank": 11,
+    "name": "Pan9X",
+    "wallet": "0x3ca9089f59d506a6773a4d68227a1ac97806424a",
+    "clv_mean": 0.0017277600698827307,
+    "clv_t": 0.9373398640794012,
+    "slug": "itf-boogaa1-stromb2-2026-12-27",
+    "title": "M15 Bali: Thijs Boogaard vs Robert Strombachs",
+    "outcome": "Robert Strombachs",
+    "avg_price": 0.4936,
+    "cur_price": 0.51,
+    "size": 68.0,
+    "initial_value": 33.5648
    },
    {
     "rank": 16,
@@ -428,7 +442,7 @@
     "title": "W15 Antalya: Andreea Prisacariu vs Sara Victoria Balan",
     "outcome": "Andreea Prisacariu",
     "avg_price": 0.48,
-    "cur_price": 0.495,
+    "cur_price": 0.56,
     "size": 9.5,
     "initial_value": 4.56
    }
@@ -536,7 +550,7 @@
  "all_matches": {
   "days": [
    {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "n": 0,
     "n_upcoming": 0,
     "n_profiled": 0,
@@ -546,7 +560,7 @@
     "n_signals": 0
    },
    {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "n": 0,
     "n_upcoming": 0,
     "n_profiled": 0,
