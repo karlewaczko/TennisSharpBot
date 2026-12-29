@@ -1,72 +1,72 @@
 {
- "measured_at": "2026-12-28T14:25:17+00:00",
+ "measured_at": "2026-12-29T13:35:14+00:00",
  "sport": "football",
  "window_days": 30,
  "tours": null,
- "markets": 174,
- "matches": 174,
- "wallets": 17101,
- "ranked_wallets": 71,
+ "markets": 124,
+ "matches": 124,
+ "wallets": 16605,
+ "ranked_wallets": 69,
  "significant_wallets": 0,
  "candidate_wallets": 0,
  "maker_baseline": 0.0,
- "maker_baseline_match_median": 0.0001,
+ "maker_baseline_match_median": 0.00013,
  "elite_wallets": 0,
  "markets_trimmed_to_bigger_trades": 0,
  "market_structure": {
-  "stake_usd": 179399596,
-  "in_play_share": 0.71,
-  "top20_share": 0.521,
-  "top20_pre_match_share": 0.644
+  "stake_usd": 170185688,
+  "in_play_share": 0.696,
+  "top20_share": 0.524,
+  "top20_pre_match_share": 0.655
  },
  "skill_persistence": {
-  "wallets": 107,
-  "corr": 0.653,
-  "rank_corr": 0.649,
-  "top_decile_next": 0.0002,
-  "bottom_decile_next": -0.0147,
-  "all_next": -0.0073
+  "wallets": 155,
+  "corr": 0.527,
+  "rank_corr": 0.55,
+  "top_decile_next": 0.0025,
+  "bottom_decile_next": -0.0125,
+  "all_next": -0.0081
  },
  "polymarket_closing_calibration": {
-  "n": 174,
-  "brier": 0.1861,
-  "log_loss": 0.5507,
+  "n": 124,
+  "brier": 0.185,
+  "log_loss": 0.5502,
   "favourite_won": 0.718,
   "bins": [
    {
     "range": "(-0.001, 0.2]",
-    "n": 26,
-    "price": 0.138,
-    "won": 0.154
+    "n": 18,
+    "price": 0.152,
+    "won": 0.111
    },
    {
     "range": "(0.2, 0.35]",
-    "n": 39,
-    "price": 0.279,
-    "won": 0.179
+    "n": 32,
+    "price": 0.274,
+    "won": 0.219
    },
    {
     "range": "(0.35, 0.5]",
-    "n": 45,
-    "price": 0.42,
-    "won": 0.422
+    "n": 29,
+    "price": 0.419,
+    "won": 0.414
    },
    {
     "range": "(0.5, 0.65]",
-    "n": 27,
-    "price": 0.594,
-    "won": 0.63
+    "n": 20,
+    "price": 0.591,
+    "won": 0.55
    },
    {
     "range": "(0.65, 0.8]",
-    "n": 25,
-    "price": 0.723,
-    "won": 0.64
+    "n": 19,
+    "price": 0.722,
+    "won": 0.737
    },
    {
     "range": "(0.8, 1.0]",
-    "n": 12,
-    "price": 0.862,
+    "n": 6,
+    "price": 0.835,
     "won": 1.0
    }
   ]
