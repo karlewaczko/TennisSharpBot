@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:37:22+00:00",
+ "generated_at": "2026-12-29T05:54:26+00:00",
  "ta_elo_last_update": {
   "atp": null,
   "wta": null
@@ -9,23 +9,23 @@
   "wta": "2026-12-14"
  },
  "stats_window": {
-  "from": "2025-12-22",
-  "to": "2026-12-22"
+  "from": "2025-12-29",
+  "to": "2026-12-29"
  },
  "stats_last_match": {
-  "atp": "2026-12-14",
+  "atp": "2026-12-20",
   "wta": "2026-11-22"
  },
  "players": {
   "atp": {
-   "total": 1180,
+   "total": 1175,
    "with_elo": 100,
    "with_yelo": 621,
-   "with_stats": 1174,
+   "with_stats": 1168,
    "with_elo_and_stats": 100
   },
   "wta": {
-   "total": 644,
+   "total": 645,
    "with_elo": 100,
    "with_yelo": 618,
    "with_stats": 342,
@@ -36,9 +36,9 @@
   "Tennis Abstract yElo nicht aktualisiert: ['yelo']"
  ],
  "ta_fetched_at": {
-  "elo": "2026-12-22T14:37:06+00:00",
+  "elo": "2026-12-29T05:53:56+00:00",
   "yelo": "2026-12-16T02:39:11+00:00",
-  "surface_speed": "2026-12-22T05:53:49+00:00"
+  "surface_speed": "2026-12-29T05:53:56+00:00"
  },
  "statistics_ok": true
 }
