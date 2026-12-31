@@ -957,3 +957,4 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2026-12-31T02:27:46+00:00,nba,kalshi KXNBAGAME-26DEC30PHIPHX,Philadelphia,Kalshi,0.405,0.455,,0.455,2.25,2026-12-31T02:30+00:00,printed
 2026-12-31T02:30:06+00:00,nba,nba-hou-gsw-2026-12-30,Rockets,Polymarket,0.635,0.665,Kalshi=0.6350,0.65,1.57,2026-12-31T03:00+00:00,printed
 2026-12-31T03:12:06+00:00,nba,kalshi KXNBAGAME-26DEC30HOUGSW,Golden State,Kalshi,0.335,0.375,,0.375,2.72,2026-12-31T03:30+00:00,printed
+2026-12-31T07:38:53+00:00,nba,nba-bkn-sac-2026-12-31,Nets,Kalshi,0.625,0.655,Polymarket=0.6550,0.655,1.56,2026-12-31T23:00+00:00,printed
