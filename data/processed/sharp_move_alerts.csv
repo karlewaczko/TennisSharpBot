@@ -988,3 +988,10 @@ alerted_at,league,game,team,venue,before,now,others,fair,min_odds,start,sent
 2027-01-01T02:19:10+00:00,nba,nba-orl-det-2027-01-01,Magic,Polymarket,0.315,0.345,Kalshi=0.3400,0.3425,2.98,2027-01-02T00:30+00:00,printed
 2027-01-01T02:33:10+00:00,nba,nba-lac-tor-2027-01-01,Clippers,Polymarket,0.23,0.265,Kalshi=0.2600,0.2625,3.89,2027-01-02T00:30+00:00,printed
 2027-01-01T17:15:14+00:00,nba,nba-sas-was-2027-01-01,Wizards,Polymarket,0.145,0.185,Kalshi=0.1750,0.18,5.67,2027-01-01T22:00+00:00,printed
+2027-01-01T19:07:08+00:00,nba,nba-bos-uta-2027-01-01,Jazz,Polymarket,0.225,0.265,Kalshi=0.2300,0.2475,4.13,2027-01-02T02:30+00:00,printed
+2027-01-01T19:08:28+00:00,nba,nba-phi-mil-2027-01-01,Bucks,Polymarket,0.145,0.175,Kalshi=0.1450,0.16,6.38,2027-01-02T01:00+00:00,printed
+2027-01-01T21:04:08+00:00,nba,nba-bos-por-2027-01-02,Celtics,Polymarket,0.595,0.625,Kalshi=0.6200,0.6225,1.64,2027-01-03T03:00+00:00,printed
+2027-01-01T22:01:08+00:00,nba,nba-lal-chi-2027-01-02,Lakers,Kalshi,0.72,0.75,Polymarket=0.7400,0.745,1.37,2027-01-03T01:00+00:00,printed
+2027-01-01T22:13:48+00:00,nba,kalshi KXNBAGAME-27JAN01SASWAS,Washington,Kalshi,0.155,0.21,,0.21,4.86,2027-01-01T22:30+00:00,printed
+2027-01-01T22:26:08+00:00,nba,kalshi KXNBAGAME-27JAN01SASWAS,San Antonio,Kalshi,0.84,0.875,,0.875,1.17,2027-01-01T22:30+00:00,printed
+2027-01-01T22:45:08+00:00,nba,nba-mia-nop-2027-01-02,Pelicans,Polymarket,0.255,0.29,Kalshi=0.2500,0.27,3.78,2027-01-03T00:00+00:00,printed
